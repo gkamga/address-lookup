@@ -1,0 +1,814 @@
+{
+  "paulding-ga": {
+    "key": "paulding-ga",
+    "name": "Paulding County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PauldingCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Koffi",
+    "source": "verified live 2026-11-28 (full pipeline)"
+  },
+  "jackson-ga": {
+    "key": "jackson-ga",
+    "name": "Jackson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JacksonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "county official site menu (qpublic.net/ga/jackson), 2026-11-29"
+  },
+  "walker-ga": {
+    "key": "walker-ga",
+    "name": "Walker County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WalkerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "county official site menu (qpublic.net/ga/walker), 2026-11-29"
+  },
+  "bacon-ga": {
+    "key": "bacon-ga",
+    "name": "Bacon County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "baldwin-ga": {
+    "key": "baldwin-ga",
+    "name": "Baldwin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "barrow-ga": {
+    "key": "barrow-ga",
+    "name": "Barrow County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BarrowCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "berrien-ga": {
+    "key": "berrien-ga",
+    "name": "Berrien County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BerrienCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "bibb-ga": {
+    "key": "bibb-ga",
+    "name": "Bibb County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BibbCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "bleckley-ga": {
+    "key": "bleckley-ga",
+    "name": "Bleckley County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BleckleyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "brantley-ga": {
+    "key": "brantley-ga",
+    "name": "Brantley County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "brooks-ga": {
+    "key": "brooks-ga",
+    "name": "Brooks County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrooksCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "bulloch-ga": {
+    "key": "bulloch-ga",
+    "name": "Bulloch County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BullochCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "calhoun-ga": {
+    "key": "calhoun-ga",
+    "name": "Calhoun County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "candler-ga": {
+    "key": "candler-ga",
+    "name": "Candler County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CandlerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "carroll-ga": {
+    "key": "carroll-ga",
+    "name": "Carroll County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CarrollCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "charlton-ga": {
+    "key": "charlton-ga",
+    "name": "Charlton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "clarke-ga": {
+    "key": "clarke-ga",
+    "name": "Clarke County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClarkeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "clay-ga": {
+    "key": "clay-ga",
+    "name": "Clay County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClayCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "colquitt-ga": {
+    "key": "colquitt-ga",
+    "name": "Colquitt County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ColquittCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "cook-ga": {
+    "key": "cook-ga",
+    "name": "Cook County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CookCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "crawford-ga": {
+    "key": "crawford-ga",
+    "name": "Crawford County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CrawfordCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "dodge-ga": {
+    "key": "dodge-ga",
+    "name": "Dodge County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DodgeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "dooly-ga": {
+    "key": "dooly-ga",
+    "name": "Dooly County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoolyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "echols-ga": {
+    "key": "echols-ga",
+    "name": "Echols County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EcholsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "elbert-ga": {
+    "key": "elbert-ga",
+    "name": "Elbert County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ElbertCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "emanuel-ga": {
+    "key": "emanuel-ga",
+    "name": "Emanuel County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EmanuelCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "evans-ga": {
+    "key": "evans-ga",
+    "name": "Evans County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EvansCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "fannin-ga": {
+    "key": "fannin-ga",
+    "name": "Fannin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=FanninCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "franklin-ga": {
+    "key": "franklin-ga",
+    "name": "Franklin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=FranklinCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "glascock-ga": {
+    "key": "glascock-ga",
+    "name": "Glascock County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GlascockCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "grady-ga": {
+    "key": "grady-ga",
+    "name": "Grady County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "greene-ga": {
+    "key": "greene-ga",
+    "name": "Greene County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GreeneCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "hall-ga": {
+    "key": "hall-ga",
+    "name": "Hall County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "hancock-ga": {
+    "key": "hancock-ga",
+    "name": "Hancock County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HancockCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "haralson-ga": {
+    "key": "haralson-ga",
+    "name": "Haralson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "harris-ga": {
+    "key": "harris-ga",
+    "name": "Harris County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HarrisCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "hart-ga": {
+    "key": "hart-ga",
+    "name": "Hart County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HartCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "houston-ga": {
+    "key": "houston-ga",
+    "name": "Houston County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "jeff-davis-ga": {
+    "key": "jeff-davis-ga",
+    "name": "Jeff Davis County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffdavisCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "johnson-ga": {
+    "key": "johnson-ga",
+    "name": "Johnson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JohnsonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "lanier-ga": {
+    "key": "lanier-ga",
+    "name": "Lanier County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LanierCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "laurens-ga": {
+    "key": "laurens-ga",
+    "name": "Laurens County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LaurensCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "lowndes-ga": {
+    "key": "lowndes-ga",
+    "name": "Lowndes County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LowndesCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "macon-ga": {
+    "key": "macon-ga",
+    "name": "Macon County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MaconCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "madison-ga": {
+    "key": "madison-ga",
+    "name": "Madison County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MadisonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "mcduffie-ga": {
+    "key": "mcduffie-ga",
+    "name": "McDuffie County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=McduffieCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "meriwether-ga": {
+    "key": "meriwether-ga",
+    "name": "Meriwether County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MeriwetherCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "miller-ga": {
+    "key": "miller-ga",
+    "name": "Miller County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MillerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "monroe-ga": {
+    "key": "monroe-ga",
+    "name": "Monroe County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MonroeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "montgomery-ga": {
+    "key": "montgomery-ga",
+    "name": "Montgomery County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MontgomeryCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "morgan-ga": {
+    "key": "morgan-ga",
+    "name": "Morgan County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "newton-ga": {
+    "key": "newton-ga",
+    "name": "Newton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=NewtonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "oconee-ga": {
+    "key": "oconee-ga",
+    "name": "Oconee County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=OconeeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "oglethorpe-ga": {
+    "key": "oglethorpe-ga",
+    "name": "Oglethorpe County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=OglethorpeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "peach-ga": {
+    "key": "peach-ga",
+    "name": "Peach County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PeachCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "pike-ga": {
+    "key": "pike-ga",
+    "name": "Pike County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PikeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "polk-ga": {
+    "key": "polk-ga",
+    "name": "Polk County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PolkCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "pulaski-ga": {
+    "key": "pulaski-ga",
+    "name": "Pulaski County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PulaskiCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "putnam-ga": {
+    "key": "putnam-ga",
+    "name": "Putnam County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PutnamCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "rabun-ga": {
+    "key": "rabun-ga",
+    "name": "Rabun County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RabunCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "rockdale-ga": {
+    "key": "rockdale-ga",
+    "name": "Rockdale County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "schley-ga": {
+    "key": "schley-ga",
+    "name": "Schley County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SchleyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "seminole-ga": {
+    "key": "seminole-ga",
+    "name": "Seminole County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SeminoleCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "taylor-ga": {
+    "key": "taylor-ga",
+    "name": "Taylor County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TaylorCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "terrell-ga": {
+    "key": "terrell-ga",
+    "name": "Terrell County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TerrellCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "thomas-ga": {
+    "key": "thomas-ga",
+    "name": "Thomas County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ThomasCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "tift-ga": {
+    "key": "tift-ga",
+    "name": "Tift County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TiftCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "toombs-ga": {
+    "key": "toombs-ga",
+    "name": "Toombs County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ToombsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "treutlen-ga": {
+    "key": "treutlen-ga",
+    "name": "Treutlen County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TreutlenCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "troup-ga": {
+    "key": "troup-ga",
+    "name": "Troup County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TroupCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "twiggs-ga": {
+    "key": "twiggs-ga",
+    "name": "Twiggs County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TwiggsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "walton-ga": {
+    "key": "walton-ga",
+    "name": "Walton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "ware-ga": {
+    "key": "ware-ga",
+    "name": "Ware County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WareCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "warren-ga": {
+    "key": "warren-ga",
+    "name": "Warren County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WarrenCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "washington-ga": {
+    "key": "washington-ga",
+    "name": "Washington County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WashingtonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "wheeler-ga": {
+    "key": "wheeler-ga",
+    "name": "Wheeler County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WheelerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "wilkes-ga": {
+    "key": "wilkes-ga",
+    "name": "Wilkes County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkesCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "worth-ga": {
+    "key": "worth-ga",
+    "name": "Worth County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WorthCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "forsyth-ga": {
+    "key": "forsyth-ga",
+    "name": "Forsyth County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ForsythCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "glynn-ga": {
+    "key": "glynn-ga",
+    "name": "Glynn County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GlynnCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "lumpkin-ga": {
+    "key": "lumpkin-ga",
+    "name": "Lumpkin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "chatham-ga": {
+    "key": "chatham-ga",
+    "name": "Chatham County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ChathamCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic GA assessor directory; live probe passed for Smith"
+  },
+  "appling-ga": {
+    "key": "appling-ga",
+    "name": "Appling County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ApplingCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "banks-ga": {
+    "key": "banks-ga",
+    "name": "Banks County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BanksCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "dade-ga": {
+    "key": "dade-ga",
+    "name": "Dade County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DadeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "dawson-ga": {
+    "key": "dawson-ga",
+    "name": "Dawson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "jasper-ga": {
+    "key": "jasper-ga",
+    "name": "Jasper County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JasperCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "jefferson-ga": {
+    "key": "jefferson-ga",
+    "name": "Jefferson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "jones-ga": {
+    "key": "jones-ga",
+    "name": "Jones County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "lamar-ga": {
+    "key": "lamar-ga",
+    "name": "Lamar County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LamarCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "lee-ga": {
+    "key": "lee-ga",
+    "name": "Lee County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LeeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "lincoln-ga": {
+    "key": "lincoln-ga",
+    "name": "Lincoln County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "pierce-ga": {
+    "key": "pierce-ga",
+    "name": "Pierce County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PierceCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "screven-ga": {
+    "key": "screven-ga",
+    "name": "Screven County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ScrevenCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "wilkinson-ga": {
+    "key": "wilkinson-ga",
+    "name": "Wilkinson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkinsonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "Georgia DOR Property Records Online; live probe passed for Smith"
+  },
+  "bartow-ga": {
+    "key": "bartow-ga",
+    "name": "Bartow County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BartowCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "butts-ga": {
+    "key": "butts-ga",
+    "name": "Butts County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ButtsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "chattooga-ga": {
+    "key": "chattooga-ga",
+    "name": "Chattooga County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ChattoogaCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "irwin-ga": {
+    "key": "irwin-ga",
+    "name": "Irwin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=IrwinCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "tattnall-ga": {
+    "key": "tattnall-ga",
+    "name": "Tattnall County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TattnallCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "baker-ga": {
+    "key": "baker-ga",
+    "name": "Baker County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=713&LayerID=11418&PageTypeID=2&PageID=4892",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "chattahoochee-ga": {
+    "key": "chattahoochee-ga",
+    "name": "Chattahoochee County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=788&LayerID=11820&PageTypeID=2&PageID=5699",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "coffee-ga": {
+    "key": "coffee-ga",
+    "name": "Coffee County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=737&LayerID=11775&PageTypeID=2&PageID=5474",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "crisp-ga": {
+    "key": "crisp-ga",
+    "name": "Crisp County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=778&LayerID=11814&PageTypeID=2&PageID=5669",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "habersham-ga": {
+    "key": "habersham-ga",
+    "name": "Habersham County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1010&LayerID=20413&PageTypeID=2&PageID=8924",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "stephens-ga": {
+    "key": "stephens-ga",
+    "name": "Stephens County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=779&LayerID=11815&PageTypeID=2&PageID=5674",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "webster-ga": {
+    "key": "webster-ga",
+    "name": "Webster County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=774&LayerID=11810&PageTypeID=2&PageID=5649",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "white-ga": {
+    "key": "white-ga",
+    "name": "White County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=982&LayerID=19945&PageTypeID=2&PageID=8692",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  },
+  "decatur-ga": {
+    "key": "decatur-ga",
+    "name": "Decatur County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=914&LayerID=17623&PageTypeID=2&PageID=7902",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "floyd-ga": {
+    "key": "floyd-ga",
+    "name": "Floyd County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=802&LayerID=13374&PageTypeID=2&PageID=6037",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "marion-ga": {
+    "key": "marion-ga",
+    "name": "Marion County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=990&LayerID=20167&PageTypeID=2&PageID=8776",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "wilcox-ga": {
+    "key": "wilcox-ga",
+    "name": "Wilcox County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=939&LayerID=18333&PageTypeID=2&PageID=8178",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "atkinson-ga": {
+    "key": "atkinson-ga",
+    "name": "Atkinson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "ben-hill-ga": {
+    "key": "ben-hill-ga",
+    "name": "Ben Hill County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=725&LayerID=11766&PageTypeID=2&PageID=5429",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "early-ga": {
+    "key": "early-ga",
+    "name": "Early County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=2&PageID=5489",
+    "sample_name": "Smith",
+    "source": "qPublic county search link; live probe passed for Smith"
+  },
+  "upson-ga": {
+    "key": "upson-ga",
+    "name": "Upson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=562&LayerID=8423&PageTypeID=2&PageID=4079&preview=405357",
+    "sample_name": "Smith",
+    "source": "qPublic county Search Records link; live probe passed for Smith"
+  }
+}

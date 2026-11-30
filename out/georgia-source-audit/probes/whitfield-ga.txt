@@ -1,0 +1,21 @@
+[probe] county: Whitfield County, GA (whitfield-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=1049&LayerID=23759&PageTypeID=2&PageID=9914
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   08-002-02-017  |  SMITH ROY  |  4523 SHELBY DR
+   09-004-03-000  |  SMITH PHILLIP L  |  1724 NE BOYLES MILL RD
+   09-036-02-000  |  SMITH DALE E & FLORA CHARLENE  |  1935 BOWERS RD
+[probe] detail '08-002-02-017' -> 4221B text, extracted:
+   owners       : SMITH ROY
+   address      : 4523 SHELBY DR
+   city/state   : DALTON, GA
+   zip          : 30721
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Whitfield County, GA

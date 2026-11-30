@@ -1,0 +1,8 @@
+Fulton County, GA — shared extractor follow-up
+Checked: 2026-11-30T13:39:30-05:00
+Live query: kamga
+Result: PASS; 3 parcel records, 0 failed names.
+Field review: all three rows have one clean owner entry, a property address, and city/state/ZIP from the owner mailing line.
+Subdivision: not shown in the captured Summary fields; left as Not shown on site.
+Run log: out/kamga-fulton-fixed-20261130/run_log.md
+Results: out/kamga-fulton-fixed-20261130/results.csv

@@ -1,0 +1,21 @@
+[probe] county: Grady County, GA (grady-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 224 parcel(s) (1 page(s))
+   00010002  |  TRUITT ROSALYN JOHNSON  |  COUNTY LINE RD
+   00070033  |  JOHNSON CAROLYN  |  686 JOWERS RD
+   00070041007  |  JOHNSON NANCY G  |  438 JOWERS RD
+[probe] detail '00010002' -> 2609B text, extracted:
+   owners       : TRUITT ROSALYN JOHNSON
+   address      : COUNTY LINE RD
+   city/state   : SAVANNAH, GA
+   zip          : 31405-1096
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Grady County, GA

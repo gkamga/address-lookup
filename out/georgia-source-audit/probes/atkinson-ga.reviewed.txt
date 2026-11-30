@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Atkinson County, GA (atkinson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 121 parcel(s) (1 page(s))
+   0006 016002  |  SMITH DEBORAH FLANDERS  |  240 COLONEL FLANDERS LN
+   0009 017  |  PURVIS ROXIE SMITH  |  535 YOUNGBLOOD RD
+   0009 029  |  VINING JULIA SMITH  |  204 C J CIRCLE
+[probe] detail '0006 016002' -> 2898B text, extracted:
+   owners       : SMITH DEBORAH FLANDERS
+   address      : 240 COLONEL FLANDERS LN
+   city/state   : PEARSON, GA
+   zip          : 31642
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Atkinson County, GA

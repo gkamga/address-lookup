@@ -1,0 +1,21 @@
+[probe] county: Jasper County, GA (jasper-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JasperCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 185 parcel(s) (1 page(s))
+   002 065  |  SMITH CHARLES R & MARSHA  |  12301 HWY 142
+   002 067A  |  SMITH CHARLES R & MARSHA M PO BOX 162  |  2281 MEADOWS RD
+   002 085 10A  |  SMITH MILLS HARPER & JORDON VICTORIA BLACKMON  |  11625 HWY 142
+[probe] detail '002 065' -> 4017B text, extracted:
+   owners       : SMITH CHARLES R & MARSHA
+   address      : 12301 HWY 142
+   city/state   : NEWBORN, GA
+   zip          : 30056
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jasper County, GA

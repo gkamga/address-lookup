@@ -1,0 +1,12 @@
+[probe] county: Stewart County, GA (stewart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Gordon'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Gordon' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Stewart County, GA

@@ -1,0 +1,21 @@
+[probe] county: Madison County, GA (madison-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MadisonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 344 parcel(s) (1 page(s))
+   0001 007  |  SMITHERMAN BILLY E & MARIE A  |  45 DYER RD
+   0001 031  |  SMITH RACHEL WOODLE & BELINDA CATLETT JTWROS  |  525 MIZE RD
+   0001 031 01  |  SMITH RALPH EDWARD & JASON EDWARD  |  806 D WILLIAMS RD
+[probe] detail '0001 031' -> 3356B text, extracted:
+   owners       : SMITH RACHEL WOODLE & BELINDA CATLETT
+   address      : 525 MIZE RD
+   city/state   : COMMERCE, GA
+   zip          : 30530
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Madison County, GA

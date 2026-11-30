@@ -1,0 +1,12 @@
+[probe] county: Long County, GA (long-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=2&PageID=5891
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtMarketValue
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Long County, GA

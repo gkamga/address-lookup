@@ -1,0 +1,21 @@
+[probe] county: Evans County, GA (evans-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EvansCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 190 parcel(s) (1 page(s))
+   002 001  |  SMITH DAWN K MARY ODOM WATERS LE  |  22 HILLVIEW RD
+   002 020  |  SMITH LEON R & SHIRLEY A  |  22100 GA HWY 129 N
+   004 015 009  |  SMITH GENE NELSON C/O WILLIAM J SMITH  |  CABIN RD
+[probe] detail '002 001' -> 4061B text, extracted:
+   owners       : SMITH DAWN K
+   address      : 22 HILLVIEW RD
+   city/state   : CLAXTON, GA
+   zip          : 30417
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Evans County, GA

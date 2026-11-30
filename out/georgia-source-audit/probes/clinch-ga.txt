@@ -1,0 +1,21 @@
+[probe] county: Clinch County, GA (clinch-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 205 parcel(s) (1 page(s))
+   001 005 MIN  |  SMITH SARAH FRANCES EXEMPT TRUST ET AL C/O HERITAGE TRUST CO OF N M  |  
+   006 003  |  SMITH D TERRY  |  
+   007 002  |  SMITH DANNY TERRY  |  
+[probe] detail '017 001' -> 3884B text, extracted:
+   owners       : WARREN & PATRICIA SMITH REVOC LIVING TR
+   address      : 76 BUCK RD
+   city/state   : YULEE, FL
+   zip          : 32097
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Clinch County, GA

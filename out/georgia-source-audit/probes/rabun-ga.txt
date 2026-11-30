@@ -1,0 +1,21 @@
+[probe] county: Rabun County, GA (rabun-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=RabunCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 276 parcel(s) (1 page(s))
+   005 002A  |  PARKER GREGORY A & LORA REMONA SMITH  |  6772 PLUM ORCHARD
+   013 047  |  SMITH LORI ANNETTE  |  CAT GAP
+   014C 102  |  SMITH JAY PAUL & ANGELA  |  WATERFALL
+[probe] detail '005 002A' -> 2909B text, extracted:
+   owners       : PARKER GREGORY A & LORA REMONA SMITH
+   address      : 6772 PLUM ORCHARD
+   city/state   : CLAYTON, GA
+   zip          : 30525
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Rabun County, GA

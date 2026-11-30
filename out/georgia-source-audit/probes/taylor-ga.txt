@@ -1,0 +1,21 @@
+[probe] county: Taylor County, GA (taylor-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TaylorCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 82 parcel(s) (1 page(s))
+   002 031  |  SMITH GEROLD GREGORY ETAL A/K/A GREG SMITH  |  1414 HENRY CURRINGTON RD
+   007 048  |  SMITH LIVINING TRUST  |  159 BROWN RD
+   007 048 002  |  SMITH LIVING TRUST  |  191 BROWN RD
+[probe] detail '002 031' -> 2716B text, extracted:
+   owners       : SMITH GEROLD GREGORY ETAL
+   address      : 1414 HENRY CURRINGTON RD
+   city/state   : MAUK, GA
+   zip          : 31058
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Taylor County, GA

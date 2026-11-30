@@ -1,0 +1,21 @@
+[probe] county: Harris County, GA (harris-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HarrisCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 330 parcel(s) (1 page(s))
+   001A008  |  SMITH AARON JR & ANITA K  |  906 CEDAR ST
+   001A013  |  SMITH RONALD G & SUE H  |  
+   001A014  |  SMITH RONALD G  |  203 CRESTVIEW DR
+[probe] detail '001A008' -> 3918B text, extracted:
+   owners       : SMITH AARON JR & ANITA K
+   address      : 906 CEDAR ST
+   city/state   : WEST POINT, GA
+   zip          : 31833
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Harris County, GA

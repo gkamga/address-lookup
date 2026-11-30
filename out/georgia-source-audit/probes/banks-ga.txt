@@ -1,0 +1,21 @@
+[probe] county: Banks County, GA (banks-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BanksCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 176 parcel(s) (1 page(s))
+   B01 045  |  SMITH JESSIE C & MARISSA J SMITH  |  CAUDELL DR
+   B02 019  |  SMITH MARY RUTH REVOCABLE LIVING TRUST  |  5417 HWY 51 S
+   B02 033  |  SMITH TONYA  |  244 AYERS CIR
+[probe] detail 'B01 045' -> 2865B text, extracted:
+   owners       : SMITH JESSIE C & MARISSA J SMITH
+   address      : CAUDELL DR
+   city/state   : LULA, GA
+   zip          : 30554
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Banks County, GA

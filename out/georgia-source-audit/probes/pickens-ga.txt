@@ -1,0 +1,21 @@
+[probe] county: Pickens County, GA (pickens-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 240 parcel(s) (1 page(s))
+   001 MIN038  |  SMITH W F MRS c%o THE GEORGIA MARBLE CO  |  
+   002 005  |  SMITH MARTHA SUE  |  JONES MOUNTAIN RD
+   002 005 001  |  SMITH MARTHA SUE BOBO KENNETH B  |  JONES MOUNTAIN RD
+[probe] detail '002 005' -> 2726B text, extracted:
+   owners       : SMITH MARTHA SUE
+   address      : JONES MOUNTAIN RD
+   city/state   : TALKING ROCK, GA
+   zip          : 30175
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pickens County, GA

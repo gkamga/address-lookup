@@ -1,0 +1,21 @@
+[probe] county: Stephens County, GA (stephens-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=779&LayerID=11815&PageTypeID=2&PageID=5674
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 348 parcel(s) (1 page(s))
+   008 015  |  SMITH MARVIN JAMES ESTATE ATTN: BRANDIE HUNTER  |  72 TRAILS END DR
+   008 027B  |  SMITH PATRICIA FARRIS  |  2011 BEND N HICKORY RD
+   014 002  |  SMITH JOHN D  |  125 SADDLEBRED LN
+[probe] detail '008 015' -> 3170B text, extracted:
+   owners       : SMITH MARVIN JAMES ESTATE
+   address      : 72 TRAILS END DR
+   city/state   : HATTIESBURG, MS
+   zip          : 39402
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Stephens County, GA

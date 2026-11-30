@@ -1,0 +1,21 @@
+[probe] county: Muscogee County, GA (muscogee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=2&PageID=10850
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 918 parcel(s) (1 page(s))
+   002 014 001  |  SMITH MARSHA JO & TRUSTEE  |  409 2ND AVE
+   002 014 002  |  SMITH RICHARD A & MARSHA J  |  415 2ND AVE
+   002 014 003  |  SMITH RICHARD A & MARSHA J  |  417 2ND AVE
+[probe] detail '002 014 001' -> 2182B text, extracted:
+   owners       : Smith Marsha Jo & Trustee; 119 4TH ST; COLUMBUS GA 31901; As of January 1, 2026; Land; Land TypeLand CodeDescriptionSquare FeetAcresPrice; S202Undeveloped10,8900.2500$39,200; Total Acres:; 0.2500; Total Land-Value:; $39,200
+   address      : 409 2ND AVE COLUMBUS GA
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Muscogee County, GA

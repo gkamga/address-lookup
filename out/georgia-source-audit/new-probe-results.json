@@ -1,0 +1,791 @@
+{
+  "bryan-ga": {
+    "name": "Bryan County, GA",
+    "search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:06:32-05:00",
+    "transcript": "out/georgia-source-audit/probes/bryan-ga.txt",
+    "detail_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=4&PageID=4636&Q=1380778003&KeyValue=002++++060",
+    "record": {
+      "parcel_id": "002 060",
+      "owners": [
+        "SMITH WILLIAM KELLY & SMITH RUTH ANN"
+      ],
+      "property_address": "7636 W HWY 280",
+      "city": "PEMBROKE",
+      "state": "GA",
+      "zip_code": "31321",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "burke-ga": {
+    "name": "Burke County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:06:38-05:00",
+    "transcript": "out/georgia-source-audit/probes/burke-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=640&LayerID=11304&PageTypeID=4&PageID=4639&Q=2139695335&KeyValue=002++++004",
+    "record": {
+      "parcel_id": "002 004",
+      "owners": [
+        "SMITH WYNDER C"
+      ],
+      "property_address": "229 ROBERT JOHNSON ROAD",
+      "city": "WADLEY",
+      "state": "GA",
+      "zip_code": "30477",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "camden-ga": {
+    "name": "Camden County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CamdenCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:06:44-05:00",
+    "transcript": "out/georgia-source-audit/probes/camden-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=641&LayerID=11309&PageTypeID=4&PageID=4644&Q=1301852442&KeyValue=003++++029",
+    "record": {
+      "parcel_id": "003 029",
+      "owners": [
+        "SMITH SHANE D & KAREN G"
+      ],
+      "property_address": "PETTYJOHN DR",
+      "city": "WHITE OAK",
+      "state": "GA",
+      "zip_code": "31568",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "catoosa-ga": {
+    "name": "Catoosa County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=2&PageID=4755",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:06:53-05:00",
+    "transcript": "out/georgia-source-audit/probes/catoosa-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=4&PageID=4757&Q=596859199&KeyValue=0001A029",
+    "record": {
+      "parcel_id": "0001A029",
+      "owners": [
+        "SMITH PAMELA E DAVIS & SMITH GARY W"
+      ],
+      "property_address": "56 EAST LAKEVIEW DRIVE",
+      "city": "ROSSVILLE",
+      "state": "GA",
+      "zip_code": "30741",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "cherokee-ga": {
+    "name": "Cherokee County, GA",
+    "search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=992&LayerID=20191&PageTypeID=2&PageID=8794",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:00-05:00",
+    "transcript": "out/georgia-source-audit/probes/cherokee-ga.txt",
+    "detail_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=992&LayerID=20191&PageTypeID=4&PageID=10493&Q=127803537&KeyValue=02N01++++++001++D",
+    "record": {
+      "parcel_id": "02N01 001 D",
+      "owners": [
+        "SMITH CHERYL GWEN BLANKINSHIP"
+      ],
+      "property_address": "THOMAS RD",
+      "city": "Not shown on site",
+      "state": "Not shown on site",
+      "zip_code": "Not shown on site",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Owner card block not found",
+        "city/state not found: no 'CITY, ST ZIP' line in the owner card"
+      ],
+      "source_url": ""
+    }
+  },
+  "clinch-ga": {
+    "name": "Clinch County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:06-05:00",
+    "transcript": "out/georgia-source-audit/probes/clinch-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=734&LayerID=11773&PageTypeID=4&PageID=5463&Q=1530670256&KeyValue=017++++001",
+    "record": {
+      "parcel_id": "017 001",
+      "owners": [
+        "WARREN & PATRICIA SMITH REVOC LIVING TR"
+      ],
+      "property_address": "76 BUCK RD",
+      "city": "YULEE",
+      "state": "FL",
+      "zip_code": "32097",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "dougherty-ga": {
+    "name": "Dougherty County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoughertyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:13-05:00",
+    "transcript": "out/georgia-source-audit/probes/dougherty-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=762&LayerID=11798&PageTypeID=4&PageID=5588&Q=499568335&KeyValue=00001%2f00008%2f008",
+    "record": {
+      "parcel_id": "00001/00008/008",
+      "owners": [
+        "SMITH MELVIN L & ANNIE"
+      ],
+      "property_address": "301 MITCHELL AVE",
+      "city": "ALBANY",
+      "state": "GA",
+      "zip_code": "31705",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "douglas-ga": {
+    "name": "Douglas County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "needs_review",
+    "issues": [
+      "Owner extraction includes a page label or notice."
+    ],
+    "checked_at": "2026-11-29T23:07:19-05:00",
+    "transcript": "out/georgia-source-audit/probes/douglas-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=4&PageID=8762&Q=218719973&KeyValue=00010350019",
+    "record": {
+      "parcel_id": "00010350019",
+      "owners": [
+        "Primary Owner",
+        "SMITH, ANNETTE M. & PERKINS, KIM I."
+      ],
+      "property_address": "RIVER RIDGE DR OFF",
+      "city": "DOUGLASVILLE",
+      "state": "GA",
+      "zip_code": "30135",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "effingham-ga": {
+    "name": "Effingham County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:27-05:00",
+    "transcript": "out/georgia-source-audit/probes/effingham-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=666&LayerID=11348&PageTypeID=4&PageID=4716&Q=30799575&KeyValue=02190008",
+    "record": {
+      "parcel_id": "02190008",
+      "owners": [
+        "SMITH DAVID E AND TRICIA M"
+      ],
+      "property_address": "176 PRYOR RD",
+      "city": "NEWINGTON",
+      "state": "GA",
+      "zip_code": "30446",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "gordon-ga": {
+    "name": "Gordon County, GA",
+    "search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=629&LayerID=11198&PageTypeID=2&PageID=4596",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:34-05:00",
+    "transcript": "out/georgia-source-audit/probes/gordon-ga.txt",
+    "detail_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=629&LayerID=11198&PageTypeID=4&PageID=4598&Q=1508709486&KeyValue=002+++++++037",
+    "record": {
+      "parcel_id": "002 037",
+      "owners": [
+        "Smith William P Jr"
+      ],
+      "property_address": "702 W LINE ST",
+      "city": "Adairsville",
+      "state": "GA",
+      "zip_code": "30103",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "heard-ga": {
+    "name": "Heard County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HeardCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:39-05:00",
+    "transcript": "out/georgia-source-audit/probes/heard-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=701&LayerID=11409&PageTypeID=4&PageID=4864&Q=378587098&KeyValue=0001+++0012",
+    "record": {
+      "parcel_id": "0001 0012",
+      "owners": [
+        "SMITH JULIAN C"
+      ],
+      "property_address": "25994 GA HWY 100",
+      "city": "BOWDON",
+      "state": "GA",
+      "zip_code": "30108",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "henry-ga": {
+    "name": "Henry County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HenryCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 1,
+    "status": "needs_review",
+    "issues": [
+      "Owner extraction includes a page label or notice."
+    ],
+    "checked_at": "2026-11-29T23:07:47-05:00",
+    "transcript": "out/georgia-source-audit/probes/henry-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1035&LayerID=22139&PageTypeID=4&PageID=15803&Q=801312835&KeyValue=003-01002000",
+    "record": {
+      "parcel_id": "003-01002000",
+      "owners": [
+        "Property",
+        "Select export file format:",
+        "Address labels (5160)",
+        "Excel (.xlsx)",
+        "Comma Separated Values (.csv)",
+        "Tab delimited Values (.tab)",
+        "International mailing labels that exceed 5 lines are not supported on the Address labels (5160). For international addresses, please use the xlsx, csv or tab download formats.",
+        "Show All Owners",
+        "Show Parcel ID on Label",
+        "Skip Labels",
+        "Sketches"
+      ],
+      "property_address": "1830 UPPER WOOLSEY RD",
+      "city": "Not shown on site",
+      "state": "Not shown on site",
+      "zip_code": "Not shown on site",
+      "subdivision": "Lot / Block",
+      "matched_names": [],
+      "notes": [
+        "owner card: no 'CITY, ST ZIP' mailing line found; city/state/zip may be missing",
+        "city/state not found: no 'CITY, ST ZIP' line in the owner card",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "jenkins-ga": {
+    "name": "Jenkins County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:53-05:00",
+    "transcript": "out/georgia-source-audit/probes/jenkins-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=745&LayerID=11782&PageTypeID=4&PageID=5508&Q=1420741532&KeyValue=001+038",
+    "record": {
+      "parcel_id": "001 038",
+      "owners": [
+        "SMITH WOODROW WILSON &"
+      ],
+      "property_address": "2263 HWY 17/N HERNDON RD",
+      "city": "MILLEN",
+      "state": "GA",
+      "zip_code": "30442",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "long-ga": {
+    "name": "Long County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=2&PageID=5891",
+    "sample_name": "Smith",
+    "exit_code": 1,
+    "status": "needs_review",
+    "issues": [],
+    "checked_at": "2026-11-29T23:07:58-05:00",
+    "transcript": "out/georgia-source-audit/probes/long-ga.txt"
+  },
+  "mcintosh-ga": {
+    "name": "McIntosh County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=McintoshCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:05-05:00",
+    "transcript": "out/georgia-source-audit/probes/mcintosh-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=717&LayerID=11430&PageTypeID=4&PageID=4915&Q=248279884&KeyValue=0015+++0002003",
+    "record": {
+      "parcel_id": "0015 0002003",
+      "owners": [
+        "SMITH SHAWN & JACI THOMAS"
+      ],
+      "property_address": "1039 PARNELL RD SW",
+      "city": "TOWNSEND",
+      "state": "GA",
+      "zip_code": "31331",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "mitchell-ga": {
+    "name": "Mitchell County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MitchellCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:10-05:00",
+    "transcript": "out/georgia-source-audit/probes/mitchell-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=937&LayerID=18309&PageTypeID=4&PageID=8171&Q=1863562175&KeyValue=00210053",
+    "record": {
+      "parcel_id": "00210053",
+      "owners": [
+        "JOHNSON CLEVELAND"
+      ],
+      "property_address": "751 CHURCH RD",
+      "city": "ATLANTA",
+      "state": "GA",
+      "zip_code": "30305",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "murray-ga": {
+    "name": "Murray County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=756&LayerID=11792&PageTypeID=2&PageID=5559",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:21-05:00",
+    "transcript": "out/georgia-source-audit/probes/murray-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=756&LayerID=11792&PageTypeID=4&PageID=5558&Q=1172883753&KeyValue=0010B++003",
+    "record": {
+      "parcel_id": "0010B 003",
+      "owners": [
+        "SMITH WILLARD H"
+      ],
+      "property_address": "286 HWY",
+      "city": "CHATSWORTH",
+      "state": "GA",
+      "zip_code": "30705",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "pickens-ga": {
+    "name": "Pickens County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:27-05:00",
+    "transcript": "out/georgia-source-audit/probes/pickens-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=627&LayerID=11193&PageTypeID=4&PageID=4592&Q=162248973&KeyValue=002++++005",
+    "record": {
+      "parcel_id": "002 005",
+      "owners": [
+        "SMITH MARTHA SUE"
+      ],
+      "property_address": "JONES MOUNTAIN RD",
+      "city": "TALKING ROCK",
+      "state": "GA",
+      "zip_code": "30175",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "spalding-ga": {
+    "name": "Spalding County, GA",
+    "search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=766&LayerID=11802&PageTypeID=2&PageID=5609",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:34-05:00",
+    "transcript": "out/georgia-source-audit/probes/spalding-ga.txt",
+    "detail_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=766&LayerID=11802&PageTypeID=4&PageID=5608&Q=1648080134&KeyValue=003C05002",
+    "record": {
+      "parcel_id": "003C05002",
+      "owners": [
+        "SMITH BRITNEY C"
+      ],
+      "property_address": "118 ELLA ST",
+      "city": "GRIFFIN",
+      "state": "GA",
+      "zip_code": "30223",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "stewart-ga": {
+    "name": "Stewart County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:40-05:00",
+    "transcript": "out/georgia-source-audit/probes/stewart-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=767&LayerID=11803&PageTypeID=4&PageID=5613&Q=334557011&KeyValue=040++++018",
+    "record": {
+      "parcel_id": "040 018",
+      "owners": [
+        "SMITH G ANSLEY &"
+      ],
+      "property_address": "491 PHILADELPHIA CHURCH RD",
+      "city": "CAMILLA",
+      "state": "GA",
+      "zip_code": "31730",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "sumter-ga": {
+    "name": "Sumter County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SumterCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:46-05:00",
+    "transcript": "out/georgia-source-audit/probes/sumter-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=849&LayerID=15775&PageTypeID=4&PageID=7043&Q=216642243&KeyValue=1++2+++1",
+    "record": {
+      "parcel_id": "1 2 1",
+      "owners": [
+        "CHARLES E SMITH RENTALS LLC"
+      ],
+      "property_address": "131 W FORSYTH ST",
+      "city": "AMERICUS",
+      "state": "GA",
+      "zip_code": "31709",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "talbot-ga": {
+    "name": "Talbot County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TalbotCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "needs_review",
+    "issues": [
+      "Owner extraction includes a page label or notice."
+    ],
+    "checked_at": "2026-11-29T23:08:52-05:00",
+    "transcript": "out/georgia-source-audit/probes/talbot-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=680&LayerID=11370&PageTypeID=4&PageID=4768&Q=25849256&KeyValue=005+00348",
+    "record": {
+      "parcel_id": "005 00348",
+      "owners": [
+        "If an ownership transfer took place after January 1, the owner showing below reflects information for the upcoming year.All correspondence for the current year is only sent to the January 1 owner.",
+        "SMITH ANGELA B & ETAL"
+      ],
+      "property_address": "7338 COLUMBUS HWY",
+      "city": "POWDER SPRINGS",
+      "state": "GA",
+      "zip_code": "30127",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "telfair-ga": {
+    "name": "Telfair County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:08:58-05:00",
+    "transcript": "out/georgia-source-audit/probes/telfair-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=809&LayerID=14326&PageTypeID=4&PageID=6224&Q=106168194&KeyValue=005+00+008",
+    "record": {
+      "parcel_id": "005 00 008",
+      "owners": [
+        "TOMBERLIN BRENT REGAN & SHELLEY SMITH"
+      ],
+      "property_address": "TELFAIR LINE RD",
+      "city": "RHINE",
+      "state": "GA",
+      "zip_code": "31077",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "towns-ga": {
+    "name": "Towns County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:09:04-05:00",
+    "transcript": "out/georgia-source-audit/probes/towns-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=846&LayerID=15440&PageTypeID=4&PageID=7010&Q=1513253257&KeyValue=0007+010",
+    "record": {
+      "parcel_id": "0007 010",
+      "owners": [
+        "SMITH EARL S"
+      ],
+      "property_address": "7738 GUMLOG RD",
+      "city": "YOUNG HARRIS",
+      "state": "GA",
+      "zip_code": "30582",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "turner-ga": {
+    "name": "Turner County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:09:09-05:00",
+    "transcript": "out/georgia-source-audit/probes/turner-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=771&LayerID=11807&PageTypeID=4&PageID=5633&Q=874747729&KeyValue=002++++002",
+    "record": {
+      "parcel_id": "002 002",
+      "owners": [
+        "SMITH LARRY J"
+      ],
+      "property_address": "SHIVER RD",
+      "city": "TWIN CITY",
+      "state": "GA",
+      "zip_code": "30471",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "union-ga": {
+    "name": "Union County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:09:15-05:00",
+    "transcript": "out/georgia-source-audit/probes/union-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=773&LayerID=11809&PageTypeID=4&PageID=5643&Q=945103145&KeyValue=002++++012+A",
+    "record": {
+      "parcel_id": "002 012 A",
+      "owners": [
+        "SMITH DAVID & KARLA"
+      ],
+      "property_address": "214 MULL VALLEY RD",
+      "city": "MORGANTON",
+      "state": "GA",
+      "zip_code": "30560",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "wayne-ga": {
+    "name": "Wayne County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:09:22-05:00",
+    "transcript": "out/georgia-source-audit/probes/wayne-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=850&LayerID=15800&PageTypeID=4&PageID=7064&Q=304023029&KeyValue=10-11-1",
+    "record": {
+      "parcel_id": "10-11-1",
+      "owners": [
+        "SMITH JR BENNY ANTHONY"
+      ],
+      "property_address": "311 A B SMITH RD",
+      "city": "ORANGE PARK",
+      "state": "FL",
+      "zip_code": "32065",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "muscogee-ga": {
+    "name": "Muscogee County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=2&PageID=10850",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:09:30-05:00",
+    "transcript": "out/georgia-source-audit/probes/muscogee-ga.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=4&PageID=10852&Q=2002557270&KeyValue=002+014+001",
+    "record": {
+      "parcel_id": "002 014 001",
+      "owners": [
+        "Smith Marsha Jo & Trustee",
+        "119 4TH ST",
+        "COLUMBUS GA 31901",
+        "As of January 1, 2026",
+        "Land",
+        "Land TypeLand CodeDescriptionSquare FeetAcresPrice",
+        "S202Undeveloped10,8900.2500$39,200",
+        "Total Acres:",
+        "0.2500",
+        "Total Land-Value:",
+        "$39,200"
+      ],
+      "property_address": "409 2ND AVE COLUMBUS GA",
+      "city": "Not shown on site",
+      "state": "Not shown on site",
+      "zip_code": "Not shown on site",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "owner card: no 'CITY, ST ZIP' mailing line found; city/state/zip may be missing",
+        "city/state not found: no 'CITY, ST ZIP' line in the owner card",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  }
+}

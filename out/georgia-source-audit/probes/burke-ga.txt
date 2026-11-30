@@ -1,0 +1,21 @@
+[probe] county: Burke County, GA (burke-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 256 parcel(s) (1 page(s))
+   001 001A  |  SMITH W CLINTON JR  |  
+   002 004  |  SMITH WYNDER C  |  229 ROBERT JOHNSON ROAD
+   006 013  |  SMITH PATRICIA R  |  
+[probe] detail '002 004' -> 5275B text, extracted:
+   owners       : SMITH WYNDER C
+   address      : 229 ROBERT JOHNSON ROAD
+   city/state   : WADLEY, GA
+   zip          : 30477
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Burke County, GA

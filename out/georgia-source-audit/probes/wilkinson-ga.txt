@@ -1,0 +1,21 @@
+[probe] county: Wilkinson County, GA (wilkinson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WilkinsonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 250 parcel(s) (1 page(s))
+   003 015  |  SMITH EDWARD  |  2501 TURKEY CREEK RD
+   003 026  |  SMITH TROY C & REBECCA D  |  405 MAIN ST
+   003 031  |  SMITH JIMMY L III & ROBERT E  |  299 RAILROAD ST
+[probe] detail '003 015' -> 2752B text, extracted:
+   owners       : SMITH EDWARD
+   address      : 2501 TURKEY CREEK RD
+   city/state   : LUTZ, FL
+   zip          : 33558
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wilkinson County, GA

@@ -1,0 +1,21 @@
+[probe] county: Lumpkin County, GA (lumpkin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 257 parcel(s) (1 page(s))
+   003 004  |  CHEVES, JAMES PARKS III SMITH, ELIZABETH ANN & CHEVES, THOMAS G.  |  370 OVR-TH-HILL PLACE
+   004 050  |  SMITH LESLIE & WANDA  |  9063 HIGHWAY 52 WEST
+   004 114  |  SMITH JANET S & FLETCHER WADE  |  118 AUTUMN HARVEST LANE
+[probe] detail '003 004' -> 4637B text, extracted:
+   owners       : CHEVES, JAMES PARKS III
+   address      : 370 OVR-TH-HILL PLACE
+   city/state   : DAHLONEGA, GA
+   zip          : 30533
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Lumpkin County, GA

@@ -1,0 +1,21 @@
+[probe] county: Calhoun County, GA (calhoun-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 41 parcel(s) (1 page(s))
+   0023 012  |  BROWN ROZELL JOHNSON  |  2640 HWY 41
+   0026 004  |  JOHNSON SHERRY ANN T  |  WILDMEADE RD
+   0054 012  |  JOHNSON KATHERINE & BURT L JOHNSON &  |  22130 THOMAS GROVE CH RD
+[probe] detail '0023 012' -> 3030B text, extracted:
+   owners       : BROWN ROZELL JOHNSON
+   address      : 2640 HWY 41
+   city/state   : MORGAN, GA
+   zip          : 39866-2615
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Calhoun County, GA

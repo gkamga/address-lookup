@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-11-29T23:28:44-05:00",
+  "source_counties": 159,
+  "schneider_endpoint_checks": 158,
+  "public_owner_search_endpoints": 153,
+  "unit_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q -p no:cacheprovider tests",
+    "passed": 32,
+    "exit_code": 0
+  },
+  "offline_selftest": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m lookup selftest",
+    "passed": 16,
+    "exit_code": 0
+  },
+  "probe_save_sample_name_check": "passed in a temporary data directory; --name sample value is saved",
+  "cli_samples": {
+    "effingham-ga": {
+      "records": 1,
+      "owners": [
+        "SMITH DAVID E AND TRICIA M"
+      ],
+      "address": "176 PRYOR RD",
+      "city": "NEWINGTON",
+      "state": "GA",
+      "zip_code": "30446",
+      "results": "out/registry-validation-effingham-ga/results.csv"
+    },
+    "gilmer-ga": {
+      "records": 1,
+      "owners": [
+        "SMITH FAMILY REVOCABLE TRUST"
+      ],
+      "address": "168 LOGAN ST",
+      "city": "ELLIJAY",
+      "state": "GA",
+      "zip_code": "30540",
+      "results": "out/registry-validation-gilmer-ga/results.csv"
+    },
+    "whitfield-ga": {
+      "records": 1,
+      "owners": [
+        "SMITH ROY"
+      ],
+      "address": "4523 SHELBY DR",
+      "city": "DALTON",
+      "state": "GA",
+      "zip_code": "30721",
+      "results": "out/registry-validation-whitfield-ga/results.csv"
+    }
+  },
+  "existing_cli_issue": {
+    "option": "--no-resume",
+    "location": "lookup/runner.py:_load_checkpoint",
+    "error": "AttributeError: 'list' object has no attribute 'get'",
+    "cause": "The no-resume branch initializes checkpoint state as a list instead of a dict.",
+    "verification_path": "All three CLI sample lookups passed using the default checkpoint setting."
+  },
+  "post_registry_expansion_2026-11-30": {
+    "docker_image_build": "passed",
+    "packaged_cli_registry_count": 153,
+    "sample_field_review_count": 18,
+    "cli_list_examples": {
+      "cobb-ga": "listed with needs review marker",
+      "fulton-ga": "listed with needs review marker",
+      "dekalb-ga": "not listed; official source uses another platform"
+    },
+    "scope_note": "Registry now includes all 153 public qPublic/Beacon owner-search endpoints. Earlier unit and live county checks in this file predate this registry expansion."
+  },
+  "builtin_counties_listed_by_packaged_cli_before_registry_expansion": 135,
+  "county_source_reconciliation_before_registry_expansion": "passed; every built-in entry has an official source, passed sample, and captured detail evidence"
+}

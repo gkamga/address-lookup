@@ -1,0 +1,21 @@
+[probe] county: Echols County, GA (echols-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EcholsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 18 parcel(s) (1 page(s))
+   005 010A  |  SMITH DEIDRE D  |  255 ELLIS LN
+   006 030D  |  COGLON DIANE C SMITH  |  198 CARTER RD
+   007 003B  |  SMITH THOMAS W.  |  
+[probe] detail '005 010A' -> 3435B text, extracted:
+   owners       : SMITH DEIDRE D
+   address      : 255 ELLIS LN
+   city/state   : LAKE PARK, GA
+   zip          : 31636
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Echols County, GA

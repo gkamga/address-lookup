@@ -1,0 +1,21 @@
+[probe] county: Hall County, GA (hall-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 1032 parcel(s) (1 page(s))
+   00062 001004  |  RICKY E SMITH  |  3 TERRACE ST
+   00093 001030  |  GAINES, WOODS AND SMITH, LLC  |  107 NE RANDALL ST
+   00093 001031  |  GAINES, WOODS AND SMITH, LLC C/O ATLANTA BOTANICAL GARDENS  |  109 NE RANDALL ST
+[probe] detail '00062 001004' -> 5591B text, extracted:
+   owners       : RICKY E SMITH
+   address      : 3 TERRACE ST
+   city/state   : GAINESVILLE, GA
+   zip          : 30506
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Hall County, GA

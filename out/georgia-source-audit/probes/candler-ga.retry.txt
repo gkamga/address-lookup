@@ -1,0 +1,21 @@
+[probe] county: Candler County, GA (candler-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CandlerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 125 parcel(s) (1 page(s))
+   005 035  |  SMITH, EUGENE  |  2223 COOL SPRINGS CHURCH RD
+   005 037  |  SMITH, EUGENE F JR  |  2405 COOL SPRINGS CHURCH RD
+   010 047  |  SMITH, JULIAN B JR & CAROL S  |  STILLMORE HWY
+[probe] detail '005 035' -> 3466B text, extracted:
+   owners       : SMITH, EUGENE
+   address      : 2223 COOL SPRINGS CHURCH RD
+   city/state   : METTER, GA
+   zip          : 30439-0064
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Candler County, GA

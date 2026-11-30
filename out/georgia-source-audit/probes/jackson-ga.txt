@@ -1,0 +1,21 @@
+[probe] county: Jackson County, GA (jackson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JacksonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 489 parcel(s) (1 page(s))
+   001A 007B  |  SMITH JODY & ZOE  |  705 CLUB DRIVE
+   004 015A  |  SMITH TERRY M & MARTHA HOPE  |  463 SEAGRAVES MILL ROAD
+   005 021B  |  SMITH THOMAS E & KELSIE L SMITH  |  3894 SANFORD ROAD
+[probe] detail '001A 007B' -> 3384B text, extracted:
+   owners       : SMITH JODY & ZOE
+   address      : 705 CLUB DRIVE
+   city/state   : COMMERCE, GA
+   zip          : 30530
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jackson County, GA

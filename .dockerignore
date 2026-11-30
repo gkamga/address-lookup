@@ -1,0 +1,9 @@
+out/
+data/cache/
+data/jobs/
+.env
+.venv/
+**/__pycache__/
+.pytest_cache/
+tests/
+.git/

@@ -1,0 +1,21 @@
+[probe] county: Greene County, GA (greene-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GreeneCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 268 parcel(s) (1 page(s))
+   0050000160  |  BROWN WAYNE & CELESTINE SMITH BROWN  |  5251 C M COPELAN RD
+   008000007X  |  TIPPENS DAVID J SMITH DOLORES (LIFE ESTATE)  |  3070 FARMINGTON RD
+   0080000250  |  SMITH C W JR  |  2491 FARMINGTON RD
+[probe] detail '0050000160' -> 5273B text, extracted:
+   owners       : BROWN WAYNE & CELESTINE SMITH BROWN
+   address      : 5251 C M COPELAN RD
+   city/state   : WATKINSVILLE, GA
+   zip          : 30677
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Greene County, GA

@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Morgan County, GA (morgan-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 198 parcel(s) (1 page(s))
+   007 001  |  SMITH BESSIE L.  |  1010 REHOBOTH RD
+   007 014 A  |  SMITH DAVID A  |  1410 ECHOLS RD
+   007 014 AZ  |  SMITH DAVID A  |  1410 ECHOLS RD
+[probe] detail '007 001' -> 3451B text, extracted:
+   owners       : SMITH BESSIE L.
+   address      : 1010 REHOBOTH RD
+   city/state   : BISHOP, GA
+   zip          : 30621
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Morgan County, GA

@@ -1,0 +1,21 @@
+[probe] county: Johnson County, GA (johnson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JohnsonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 96 parcel(s) (1 page(s))
+   010 029  |  SMITH VERNON E II & KRISTINA W  |  441 MACK PAUL RD
+   012 019 A  |  JACKSON PATRICIA SMITH  |  1575 OHOOPEE RIVER RD.
+   013 044  |  SMITH LAUREN P  |  1449 JIM UNDERWOOD RD
+[probe] detail '010 029' -> 3209B text, extracted:
+   owners       : SMITH VERNON E II & KRISTINA W
+   address      : 441 MACK PAUL RD
+   city/state   : WRIGHTSVILLE, GA
+   zip          : 31096
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Johnson County, GA

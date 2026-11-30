@@ -1,0 +1,21 @@
+[probe] county: Fayette County, GA (fayette-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=942&LayerID=18406&PageTypeID=2&PageID=8204
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 490 parcel(s) (1 page(s))
+   0403 012  |  SMITH JOSEPH M SMITH MONIQUE SCHOONOVER  |  474 BROOKS RD
+   0407 054  |  SMITH DANA C SMITH GREGORY E  |  238 MCINTOSH RD
+   0407 073  |  SMITH WILLIAM F SMITH JULIE A  |  HARDY RD
+[probe] detail '0403 012' -> 3701B text, extracted:
+   owners       : SMITH JOSEPH M SMITH MONIQUE SCHOONOVER
+   address      : 474 BROOKS RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Fayette County, GA

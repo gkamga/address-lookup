@@ -1,0 +1,21 @@
+[probe] county: Columbia County, GA (columbia-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ColumbiaCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   001A001  |  SMITH WESLEY  |  7350 LAKESIDE DR
+   001A114  |  SMITH H MICHAEL  |  3730 WHITE LN
+   001A226  |  SMITH GERRY GORDON  |  3809 JOHNS RD
+[probe] detail '001A001' -> 4011B text, extracted:
+   owners       : Property; Select export file format:; Address labels (5160); Excel (.xlsx); Comma Separated Values (.csv); Tab delimited Values (.tab); International mailing labels that exceed 5 lines are not supported on the Address labels (5160). For international addresses, please use the xlsx, csv or tab download formats.; Show All Owners; Show Parcel ID on Label; Skip Labels; Sketches
+   address      : 7350 LAKESIDE DR
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Columbia County, GA

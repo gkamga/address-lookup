@@ -1,0 +1,21 @@
+[probe] county: Clayton County, GA (clayton-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=1234&LayerID=39180&PageTypeID=2&PageID=14578
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 998 parcel(s) (1 page(s))
+   04236 238032  |  SMITH WOODROW  |  13846 PANHANDLE LN
+   04236 238032Y  |  SMITH WOODROW  |  13846 PANHANDLE LN
+   04243D B002  |  SMITH KENNETH A OR CASSAUNDRA L  |  13831 PANHANDLE RD
+[probe] detail '04236 238032' -> 4155B text, extracted:
+   owners       : SMITH WOODROW
+   address      : 13846 PANHANDLE LN
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Clayton County, GA

@@ -1,0 +1,21 @@
+[probe] county: Charlton County, GA (charlton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 95 parcel(s) (1 page(s))
+   0009B 004  |  ROBERT & JOHNSON PATRICIA ANN CARTER  |  123 OAK RIDGE DR
+   0029 003002  |  ROBERT & JOHNSON SANDRA JOYCE  |  479 SWAMP PERIMETER RD
+   0029 003003  |  NATHAN N JOHNSON  |  770 RALPH DAVIS RD
+[probe] detail '0009B 004' -> 3408B text, extracted:
+   owners       : ROBERT & JOHNSON
+   address      : 123 OAK RIDGE DR
+   city/state   : ST GEORGE, GA
+   zip          : 31562
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Charlton County, GA

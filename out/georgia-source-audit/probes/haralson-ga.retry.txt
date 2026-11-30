@@ -1,0 +1,21 @@
+[probe] county: Haralson County, GA (haralson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 149 parcel(s) (1 page(s))
+   0003 0006  |  JOHNSON VIRGINIA D & RUNION WAYNE RUSSEL  |  856 CROSSROADS CH RD
+   0012 0026  |  JOHNSON DONNIE HEATH  |  1505 CROSSROADS CH RD
+   0012 0065  |  JOHNSON RODNEY & MYLINDA  |  POPE LAKE RD
+[probe] detail '0003 0006' -> 4187B text, extracted:
+   owners       : JOHNSON VIRGINIA D & RUNION WAYNE RUSSEL
+   address      : 856 CROSSROADS CH RD
+   city/state   : TALLAPOOSA, GA
+   zip          : 30176
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Haralson County, GA

@@ -1,0 +1,3044 @@
+{
+  "Appling": {
+    "directory_url": "http://www.qpublic.net/ga/appling/index.html",
+    "assessor_url": "https://qpublic.net/ga/appling/index.html",
+    "assessor_resolved_url": "https://qpublic.net/ga/appling/index.html",
+    "title": "Appling County Assessor's Website",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ApplingCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/appling/index.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ApplingCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/appling/index.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/appling/index.html",
+      "about:blank"
+    ],
+    "checked_at": "2026-11-29T23:01:11-05:00"
+  },
+  "Atkinson": {
+    "directory_url": "http://www.qpublic.net/ga/atkinson/index.html",
+    "assessor_url": "https://qpublic.net/ga/atkinson/index.html",
+    "assessor_resolved_url": "https://qpublic.net/ga/atkinson/index.html",
+    "title": "Atkinson County Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611",
+    "link_source_url": "https://qpublic.net/ga/atkinson/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611",
+        "source_url": "https://qpublic.net/ga/atkinson/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/atkinson/index.html",
+      "https://qpublic.net/ga/atkinson/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:13-05:00"
+  },
+  "Bacon": {
+    "directory_url": "http://qpublic.net/ga/bacon/",
+    "assessor_url": "https://qpublic.net/ga/bacon/",
+    "assessor_resolved_url": "https://qpublic.net/ga/bacon/",
+    "title": "Bacon County Tax Assessor Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/bacon/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/bacon/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/bacon/"
+    ],
+    "checked_at": "2026-11-29T23:01:15-05:00"
+  },
+  "Baker": {
+    "directory_url": "http://qpublic.net/ga/baker/",
+    "assessor_url": "https://qpublic.net/ga/baker/",
+    "assessor_resolved_url": "https://qpublic.net/ga/baker/",
+    "title": "Baker County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=713&LayerID=11418&PageTypeID=2&PageID=4892",
+    "link_source_url": "https://qpublic.net/ga/baker/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=713&LayerID=11418&PageTypeID=2&PageID=4892",
+        "source_url": "https://qpublic.net/ga/baker/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/baker/"
+    ],
+    "checked_at": "2026-11-29T23:01:16-05:00"
+  },
+  "Baldwin": {
+    "directory_url": "http://qpublic.net/ga/baldwin/",
+    "assessor_url": "https://qpublic.net/ga/baldwin/",
+    "assessor_resolved_url": "https://qpublic.net/ga/baldwin/",
+    "title": "Baldwin County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/baldwin/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/baldwin/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/baldwin/"
+    ],
+    "checked_at": "2026-11-29T23:01:18-05:00"
+  },
+  "Barrow": {
+    "directory_url": "http://www.qpublic.net/ga/barrow/",
+    "assessor_url": "https://qpublic.net/ga/barrow/",
+    "assessor_resolved_url": "https://barrowassessor.org/",
+    "title": "Barrow Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BarrowCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://barrowassessor.org/",
+    "link_text": "Property Records",
+    "search_links": [
+      {
+        "text": "here",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BarrowCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://barrowassessor.org/"
+      }
+    ],
+    "page_urls": [
+      "https://barrowassessor.org/",
+      "https://www.youtube-nocookie.com/embed/YYAHNv7l-IQ?start=35",
+      "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcKzvYbAAAAAEduo_w7nABb7JiMb_B3mr6XV3x-&co=aHR0cHM6Ly9iYXJyb3dhc3Nlc3Nvci5vcmc6NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=ikilorp91v5c",
+      "about:blank",
+      "https://www.google.com/recaptcha/api2/bframe?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LcKzvYbAAAAAEduo_w7nABb7JiMb_B3mr6XV3x-&bft=0dAFcWeA5m_BlajmbAiVXn-HHZR5caHIs1hIE0ibQIrz-AuRW7Uvz4HjtVcnNvVvjgYnMWcDmpRZSGFMmoFhJfeL80m4FiivKrrA"
+    ],
+    "checked_at": "2026-11-29T23:01:20-05:00"
+  },
+  "Bartow": {
+    "directory_url": "http://www.qpublic.net/ga/bartow/",
+    "assessor_url": "https://qpublic.net/ga/bartow/",
+    "assessor_resolved_url": "https://qpublic.net/ga/bartow/",
+    "title": "Bartow County Board of Assessors Web Site | Bartow County, Georgia",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BartowCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/bartow/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BartowCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/bartow/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/bartow/",
+      "https://qpublic.net/ga/bartow/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:22-05:00"
+  },
+  "Ben Hill": {
+    "directory_url": "http://www.qpublic.net/ga/benhill/",
+    "assessor_url": "https://qpublic.net/ga/benhill/",
+    "assessor_resolved_url": "https://qpublic.net/ga/benhill/",
+    "title": "Ben Hill County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=725&LayerID=11766&PageTypeID=2&PageID=5429",
+    "link_source_url": "https://qpublic.net/ga/benhill/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=725&LayerID=11766&PageTypeID=2&PageID=5429",
+        "source_url": "https://qpublic.net/ga/benhill/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/benhill/",
+      "https://qpublic.net/ga/benhill/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:24-05:00"
+  },
+  "Berrien": {
+    "directory_url": "http://qpublic.net/ga/berrien/",
+    "assessor_url": "https://qpublic.net/ga/berrien/",
+    "assessor_resolved_url": "https://qpublic.net/ga/berrien/",
+    "title": "Berrien County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BerrienCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/berrien/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BerrienCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/berrien/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/berrien/"
+    ],
+    "checked_at": "2026-11-29T23:01:26-05:00"
+  },
+  "Bleckley": {
+    "directory_url": "http://www.qpublic.net/ga/bleckley/",
+    "assessor_url": "https://qpublic.net/ga/bleckley/",
+    "assessor_resolved_url": "https://qpublic.net/ga/bleckley/",
+    "title": "Bleckley County Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BleckleyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/bleckley/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BleckleyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/bleckley/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/bleckley/"
+    ],
+    "checked_at": "2026-11-29T23:01:27-05:00"
+  },
+  "Brantley": {
+    "directory_url": "http://qpublic.net/ga/brantley/",
+    "assessor_url": "https://qpublic.net/ga/brantley/",
+    "assessor_resolved_url": "https://qpublic.net/ga/brantley/",
+    "title": "Brantley County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/brantley/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/brantley/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/brantley/"
+    ],
+    "checked_at": "2026-11-29T23:01:29-05:00"
+  },
+  "Brooks": {
+    "directory_url": "http://qpublic.net/ga/brooks/",
+    "assessor_url": "https://qpublic.net/ga/brooks/",
+    "assessor_resolved_url": "https://qpublic.net/ga/brooks/",
+    "title": "Brooks County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrooksCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/brooks/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrooksCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/brooks/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/brooks/"
+    ],
+    "checked_at": "2026-11-29T23:01:30-05:00"
+  },
+  "Bryan": {
+    "directory_url": "http://qpublic.net/ga/bryan/",
+    "assessor_url": "https://qpublic.net/ga/bryan/",
+    "assessor_resolved_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+    "title": "Beacon - Bryan County, GA - Search",
+    "http_status": 200,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+    "link_source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+        "source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634"
+      }
+    ],
+    "page_urls": [
+      "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634"
+    ],
+    "checked_at": "2026-11-29T23:01:32-05:00"
+  },
+  "Burke": {
+    "directory_url": "http://qpublic.net/ga/burke/",
+    "assessor_url": "https://qpublic.net/ga/burke/",
+    "assessor_resolved_url": "https://qpublic.net/ga/burke/",
+    "title": "Burke County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/burke/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/burke/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/burke/"
+    ],
+    "checked_at": "2026-11-29T23:01:33-05:00"
+  },
+  "Butts": {
+    "directory_url": "http://www.qpublic.net/ga/butts/",
+    "assessor_url": "https://qpublic.net/ga/butts/",
+    "assessor_resolved_url": "https://qpublic.net/ga/butts/",
+    "title": "Butts County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ButtsCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/butts/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ButtsCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/butts/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/butts/",
+      "https://qpublic.net/ga/butts/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:36-05:00"
+  },
+  "Calhoun": {
+    "directory_url": "http://qpublic.net/ga/calhoun/",
+    "assessor_url": "https://qpublic.net/ga/calhoun/",
+    "assessor_resolved_url": "https://qpublic.net/ga/calhoun/",
+    "title": "Calhoun County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/calhoun/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/calhoun/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/calhoun/"
+    ],
+    "checked_at": "2026-11-29T23:01:37-05:00"
+  },
+  "Camden": {
+    "directory_url": "http://qpublic.net/ga/camden/",
+    "assessor_url": "https://qpublic.net/ga/camden/",
+    "assessor_resolved_url": "https://camdencountymaps.com/",
+    "title": "CAMDEN COUNTY BOARD OF TAX ASSESSORS",
+    "http_status": 403,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CamdenCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://camdencountymaps.com/",
+    "link_text": "Beacon Icon PROPERTY SEARCH",
+    "search_links": [
+      {
+        "text": "Beacon Icon PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CamdenCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://camdencountymaps.com/"
+      }
+    ],
+    "page_urls": [
+      "https://camdencountymaps.com/"
+    ],
+    "checked_at": "2026-11-29T23:01:42-05:00"
+  },
+  "Candler": {
+    "directory_url": "http://qpublic.net/ga/candler/",
+    "assessor_url": "https://qpublic.net/ga/candler/",
+    "assessor_resolved_url": "https://qpublic.net/ga/candler/",
+    "title": "Candler County Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CandlerCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/candler/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CandlerCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/candler/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/candler/"
+    ],
+    "checked_at": "2026-11-29T23:01:43-05:00"
+  },
+  "Carroll": {
+    "directory_url": "http://qpublic.net/ga/carroll/",
+    "assessor_url": "https://qpublic.net/ga/carroll/",
+    "assessor_resolved_url": "https://qpublic.net/ga/carroll/",
+    "title": "Carroll County Board of Tax Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CarrollCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/carroll/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CarrollCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/carroll/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/carroll/"
+    ],
+    "checked_at": "2026-11-29T23:01:45-05:00"
+  },
+  "Catoosa": {
+    "directory_url": "http://qpublic.net/ga/catoosa/",
+    "assessor_url": "https://qpublic.net/ga/catoosa/",
+    "assessor_resolved_url": "https://catoosaassessor.com/",
+    "title": "Catoosa County Board of Assessors",
+    "http_status": 403,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=2&PageID=4755",
+    "link_source_url": "https://catoosaassessor.com/",
+    "link_text": "PROPERTY SEARCH",
+    "search_links": [
+      {
+        "text": "PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=2&PageID=4755",
+        "source_url": "https://catoosaassessor.com/"
+      },
+      {
+        "text": "PROPERTY SEARCH Beacon Icon",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CatoosaCountyGA&PageType=Search",
+        "source_url": "https://catoosaassessor.com/"
+      },
+      {
+        "text": "COMP SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=2&PageID=10938",
+        "source_url": "https://catoosaassessor.com/"
+      }
+    ],
+    "page_urls": [
+      "https://catoosaassessor.com/"
+    ],
+    "checked_at": "2026-11-29T23:01:49-05:00"
+  },
+  "Charlton": {
+    "directory_url": "http://qpublic.net/ga/charlton/",
+    "assessor_url": "https://qpublic.net/ga/charlton/",
+    "assessor_resolved_url": "https://qpublic.net/ga/charlton/",
+    "title": "Charlton County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/charlton/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/charlton/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/charlton/"
+    ],
+    "checked_at": "2026-11-29T23:01:51-05:00"
+  },
+  "Chattooga": {
+    "directory_url": "http://qpublic.net/ga/chattooga/",
+    "assessor_url": "https://qpublic.net/ga/chattooga/",
+    "assessor_resolved_url": "https://qpublic.net/ga/chattooga/",
+    "title": "Chattooga County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ChattoogaCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/chattooga/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ChattoogaCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/chattooga/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/chattooga/",
+      "https://qpublic.net/ga/chattooga/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:53-05:00"
+  },
+  "Cherokee": {
+    "directory_url": "https://www.qpublic.net/ga/cherokee/",
+    "assessor_url": "https://qpublic.net/ga/cherokee/",
+    "assessor_resolved_url": "https://qpublic.net/ga/cherokee/",
+    "title": "Cherokee County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=992&LayerID=20191&PageTypeID=2&PageID=8794",
+    "link_source_url": "https://qpublic.net/ga/cherokee/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=992&LayerID=20191&PageTypeID=2&PageID=8794",
+        "source_url": "https://qpublic.net/ga/cherokee/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/cherokee/",
+      "https://qpublic.net/ga/cherokee/search.html"
+    ],
+    "checked_at": "2026-11-29T23:01:55-05:00"
+  },
+  "Clarke": {
+    "directory_url": "http://www.qpublic.net/ga/clarke/",
+    "assessor_url": "https://qpublic.net/ga/clarke/",
+    "assessor_resolved_url": "https://qpublic.net/ga/clarke/",
+    "title": "Athens-Clarke County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClarkeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/clarke/",
+    "link_text": "",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClarkeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/clarke/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/clarke/"
+    ],
+    "checked_at": "2026-11-29T23:01:57-05:00"
+  },
+  "Clay": {
+    "directory_url": "http://qpublic.net/ga/clay/",
+    "assessor_url": "https://qpublic.net/ga/clay/",
+    "assessor_resolved_url": "https://qpublic.net/ga/clay/",
+    "title": "Clay County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClayCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/clay/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClayCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/clay/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/clay/"
+    ],
+    "checked_at": "2026-11-29T23:01:58-05:00"
+  },
+  "Clinch": {
+    "directory_url": "http://qpublic.net/ga/clinch/",
+    "assessor_url": "https://qpublic.net/ga/clinch/",
+    "assessor_resolved_url": "https://qpublic.net/ga/clinch/",
+    "title": "Clinch County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/clinch/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/clinch/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/clinch/"
+    ],
+    "checked_at": "2026-11-29T23:02:00-05:00"
+  },
+  "Colquitt": {
+    "directory_url": "http://qpublic.net/ga/colquitt/",
+    "assessor_url": "https://qpublic.net/ga/colquitt/",
+    "assessor_resolved_url": "https://qpublic.net/ga/colquitt/",
+    "title": "Colquitt County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ColquittCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/colquitt/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ColquittCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/colquitt/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/colquitt/"
+    ],
+    "checked_at": "2026-11-29T23:02:01-05:00"
+  },
+  "Cook": {
+    "directory_url": "http://qpublic.net/ga/cook/",
+    "assessor_url": "https://qpublic.net/ga/cook/",
+    "assessor_resolved_url": "https://qpublic.net/ga/cook/",
+    "title": "Cook County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CookCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/cook/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CookCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/cook/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/cook/"
+    ],
+    "checked_at": "2026-11-29T23:02:03-05:00"
+  },
+  "Crawford": {
+    "directory_url": "http://www.qpublic.net/ga/crawford/",
+    "assessor_url": "https://qpublic.net/ga/crawford/",
+    "assessor_resolved_url": "https://qpublic.net/ga/crawford/",
+    "title": "Crawford County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CrawfordCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/crawford/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=CrawfordCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/crawford/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/crawford/"
+    ],
+    "checked_at": "2026-11-29T23:02:04-05:00"
+  },
+  "Crisp": {
+    "directory_url": "http://qpublic.net/ga/crisp/",
+    "assessor_url": "https://qpublic.net/ga/crisp/",
+    "assessor_resolved_url": "https://qpublic.net/ga/crisp/",
+    "title": "Crisp County Tax Assessor Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=778&LayerID=11814&PageTypeID=2&PageID=5669",
+    "link_source_url": "https://qpublic.net/ga/crisp/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=778&LayerID=11814&PageTypeID=2&PageID=5669",
+        "source_url": "https://qpublic.net/ga/crisp/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/crisp/"
+    ],
+    "checked_at": "2026-11-29T23:02:05-05:00"
+  },
+  "Dade": {
+    "directory_url": "http://qpublic.net/ga/dade/",
+    "assessor_url": "https://qpublic.net/ga/dade/",
+    "assessor_resolved_url": "https://qpublic.net/ga/dade/",
+    "title": "Dade County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DadeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/dade/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=DadeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/dade/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/dade/"
+    ],
+    "checked_at": "2026-11-29T23:02:07-05:00"
+  },
+  "Dawson": {
+    "directory_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search",
+    "title": "qPublic - Dawson County, GA - Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=676&LayerID=11636&PageTypeID=2&PageID=5340",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=676&LayerID=11636&PageTypeID=2&PageID=5340",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:02:09-05:00"
+  },
+  "Decatur": {
+    "directory_url": "http://qpublic.net/ga/decatur/",
+    "assessor_url": "https://qpublic.net/ga/decatur/",
+    "assessor_resolved_url": "https://qpublic.net/ga/decatur/",
+    "title": "Decatur County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=914&LayerID=17623&PageTypeID=2&PageID=7902",
+    "link_source_url": "https://qpublic.net/ga/decatur/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=914&LayerID=17623&PageTypeID=2&PageID=7902",
+        "source_url": "https://qpublic.net/ga/decatur/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/decatur/",
+      "https://qpublic.net/ga/decatur/search.html"
+    ],
+    "checked_at": "2026-11-29T23:02:11-05:00"
+  },
+  "Dodge": {
+    "directory_url": "http://www.qpublic.net/ga/dodge/",
+    "assessor_url": "https://qpublic.net/ga/dodge/",
+    "assessor_resolved_url": "https://qpublic.net/ga/dodge/",
+    "title": "Dodge County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DodgeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/dodge/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=DodgeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/dodge/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/dodge/"
+    ],
+    "checked_at": "2026-11-29T23:02:12-05:00"
+  },
+  "Dooly": {
+    "directory_url": "http://www.qpublic.net/ga/dooly/",
+    "assessor_url": "https://qpublic.net/ga/dooly/",
+    "assessor_resolved_url": "https://qpublic.net/ga/dooly/",
+    "title": "Dooly County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoolyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/dooly/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoolyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/dooly/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/dooly/"
+    ],
+    "checked_at": "2026-11-29T23:02:14-05:00"
+  },
+  "Dougherty": {
+    "directory_url": "http://www.qpublic.net/ga/dougherty/",
+    "assessor_url": "https://qpublic.net/ga/dougherty/",
+    "assessor_resolved_url": "https://www.dougherty.ga.us/Government/Dougherty-County-Departments/Board-of-Assessors%20?",
+    "title": "Dougherty County Board of Assessors Dougherty County, GA",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoughertyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://www.dougherty.ga.us/Government/Dougherty-County-Departments/Board-of-Assessors%20?",
+    "link_text": "Search Property Records",
+    "search_links": [
+      {
+        "text": "HERE",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=DoughertyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://www.dougherty.ga.us/Government/Dougherty-County-Departments/Board-of-Assessors%20?"
+      }
+    ],
+    "page_urls": [
+      "https://www.dougherty.ga.us/Government/Dougherty-County-Departments/Board-of-Assessors%20?",
+      "https://outlook.cloud.microsoft/calendar/published/201ace4bc78548ed926de68f7eb7b837@dougherty.ga.us/b0692f3947c947009418d350d18925f910597424281781624509/calendar.html"
+    ],
+    "checked_at": "2026-11-29T23:02:16-05:00"
+  },
+  "Douglas": {
+    "directory_url": "http://qpublic.net/ga/douglas/",
+    "assessor_url": "https://qpublic.net/ga/douglas/",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760",
+    "title": "qPublic - Douglas County, GA - Real Property Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760",
+    "link_text": "Property Search",
+    "search_links": [
+      {
+        "text": "Real Property Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760"
+      },
+      {
+        "text": "Comp Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=12715",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760"
+    ],
+    "checked_at": "2026-11-29T23:02:17-05:00"
+  },
+  "Early": {
+    "directory_url": "http://qpublic.net/ga/early/",
+    "assessor_url": "https://qpublic.net/ga/early/",
+    "assessor_resolved_url": "https://qpublic.net/ga/early/",
+    "title": "Early County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=2&PageID=5489",
+    "link_source_url": "https://qpublic.net/ga/early/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=2&PageID=5489",
+        "source_url": "https://qpublic.net/ga/early/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/early/",
+      "https://qpublic.net/ga/early/search.html"
+    ],
+    "checked_at": "2026-11-29T23:02:20-05:00"
+  },
+  "Echols": {
+    "directory_url": "http://qpublic.net/ga/echols/",
+    "assessor_url": "https://qpublic.net/ga/echols/",
+    "assessor_resolved_url": "https://qpublic.net/ga/echols/",
+    "title": "Echols County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EcholsCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/echols/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=EcholsCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/echols/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/echols/"
+    ],
+    "checked_at": "2026-11-29T23:02:21-05:00"
+  },
+  "Effingham": {
+    "directory_url": "http://www.qpublic.net/ga/effingham/",
+    "assessor_url": "https://qpublic.net/ga/effingham/",
+    "assessor_resolved_url": "https://qpublic.net/ga/effingham/",
+    "title": "Effingham County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/effingham/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "CLICK HERE",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/effingham/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/effingham/"
+    ],
+    "checked_at": "2026-11-29T23:02:22-05:00"
+  },
+  "Elbert": {
+    "directory_url": "http://qpublic.net/ga/elbert/",
+    "assessor_url": "https://qpublic.net/ga/elbert/",
+    "assessor_resolved_url": "https://qpublic.net/ga/elbert/",
+    "title": "Elbert County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ElbertCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/elbert/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ElbertCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/elbert/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/elbert/"
+    ],
+    "checked_at": "2026-11-29T23:02:24-05:00"
+  },
+  "Emanuel": {
+    "directory_url": "http://www.qpublic.net/ga/emanuel/",
+    "assessor_url": "https://qpublic.net/ga/emanuel/",
+    "assessor_resolved_url": "https://qpublic.net/ga/emanuel/",
+    "title": "Emanuel County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EmanuelCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/emanuel/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=EmanuelCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/emanuel/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/emanuel/"
+    ],
+    "checked_at": "2026-11-29T23:02:25-05:00"
+  },
+  "Evans": {
+    "directory_url": "http://www.qpublic.net/ga/evans/",
+    "assessor_url": "https://qpublic.net/ga/evans/",
+    "assessor_resolved_url": "https://qpublic.net/ga/evans/",
+    "title": "Evans County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=EvansCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/evans/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=EvansCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/evans/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/evans/"
+    ],
+    "checked_at": "2026-11-29T23:02:27-05:00"
+  },
+  "Fannin": {
+    "directory_url": "http://www.qpublic.net/ga/fannin/",
+    "assessor_url": "https://qpublic.net/ga/fannin/",
+    "assessor_resolved_url": "https://qpublic.net/ga/fannin/",
+    "title": "Fannin County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=FanninCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/fannin/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=FanninCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/fannin/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/fannin/"
+    ],
+    "checked_at": "2026-11-29T23:02:28-05:00"
+  },
+  "Forsyth": {
+    "directory_url": "http://www.qpublic.net/ga/forsyth/",
+    "assessor_url": "https://qpublic.net/ga/forsyth/",
+    "assessor_resolved_url": "https://qpublic.net/ga/forsyth/",
+    "title": "Forsyth County Georgia | Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ForsythCountyGA&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/forsyth/",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ForsythCountyGA&PageType=Search",
+        "source_url": "https://qpublic.net/ga/forsyth/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/forsyth/"
+    ],
+    "checked_at": "2026-11-29T23:02:30-05:00"
+  },
+  "Franklin": {
+    "directory_url": "http://www.qpublic.net/ga/franklin/",
+    "assessor_url": "https://qpublic.net/ga/franklin/",
+    "assessor_resolved_url": "https://qpublic.net/ga/franklin/",
+    "title": "Franklin County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=FranklinCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/franklin/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=FranklinCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/franklin/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/franklin/"
+    ],
+    "checked_at": "2026-11-29T23:02:31-05:00"
+  },
+  "Glascock": {
+    "directory_url": "http://qpublic.net/ga/glascock/",
+    "assessor_url": "https://qpublic.net/ga/glascock/",
+    "assessor_resolved_url": "https://qpublic.net/ga/glascock/",
+    "title": "Glascock County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GlascockCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/glascock/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GlascockCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/glascock/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/glascock/"
+    ],
+    "checked_at": "2026-11-29T23:02:33-05:00"
+  },
+  "Glynn": {
+    "directory_url": "http://qpublic.net/ga/glynn/",
+    "assessor_url": "https://qpublic.net/ga/glynn/",
+    "assessor_resolved_url": "https://qpublic.net/ga/glynn/",
+    "title": "Glynn County GIS Department",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=964&LayerID=19142&PageTypeID=2&PageID=8446",
+    "link_source_url": "https://qpublic.net/ga/glynn/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=964&LayerID=19142&PageTypeID=2&PageID=8446",
+        "source_url": "https://qpublic.net/ga/glynn/"
+      },
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GlynnCountyGA&PageType=Search",
+        "source_url": "https://qpublic.net/ga/glynn/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/glynn/"
+    ],
+    "checked_at": "2026-11-29T23:02:34-05:00"
+  },
+  "Gordon": {
+    "directory_url": "http://qpublic.net/ga/gordon/",
+    "assessor_url": "https://qpublic.net/ga/gordon/",
+    "assessor_resolved_url": "https://gordonassessors.com/",
+    "title": "Gordon County Board of Assessors",
+    "http_status": 403,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=629&LayerID=11198&PageTypeID=2&PageID=4596",
+    "link_source_url": "https://gordonassessors.com/",
+    "link_text": "Beacon Icon PROPERTY SEARCH",
+    "search_links": [
+      {
+        "text": "Beacon Icon PROPERTY SEARCH",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=629&LayerID=11198&PageTypeID=2&PageID=4596",
+        "source_url": "https://gordonassessors.com/"
+      }
+    ],
+    "page_urls": [
+      "https://gordonassessors.com/"
+    ],
+    "checked_at": "2026-11-29T23:02:39-05:00"
+  },
+  "Grady": {
+    "directory_url": "http://qpublic.net/ga/grady/",
+    "assessor_url": "https://qpublic.net/ga/grady/",
+    "assessor_resolved_url": "https://qpublic.net/ga/grady/",
+    "title": "Grady County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/grady/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/grady/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/grady/"
+    ],
+    "checked_at": "2026-11-29T23:02:41-05:00"
+  },
+  "Greene": {
+    "directory_url": "http://qpublic.net/ga/greene/",
+    "assessor_url": "https://qpublic.net/ga/greene/",
+    "assessor_resolved_url": "https://qpublic.net/ga/greene/",
+    "title": "Greene County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GreeneCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/greene/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GreeneCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/greene/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/greene/"
+    ],
+    "checked_at": "2026-11-29T23:02:42-05:00"
+  },
+  "Habersham": {
+    "directory_url": "http://www.qpublic.net/ga/habersham/index.html",
+    "assessor_url": "https://qpublic.net/ga/habersham/index.html",
+    "assessor_resolved_url": "https://qpublic.net/ga/habersham/index.html",
+    "title": "Habersham County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1010&LayerID=20413&PageTypeID=2&PageID=8924",
+    "link_source_url": "https://qpublic.net/ga/habersham/index.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1010&LayerID=20413&PageTypeID=2&PageID=8924",
+        "source_url": "https://qpublic.net/ga/habersham/index.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/habersham/index.html"
+    ],
+    "checked_at": "2026-11-29T23:02:43-05:00"
+  },
+  "Hall": {
+    "directory_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+    "title": "qPublic - Hall County, GA - Real Property Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=724&LayerID=11765&PageTypeID=2&PageID=5424",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Real Property Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=724&LayerID=11765&PageTypeID=2&PageID=5424",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search"
+      },
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=HallCountyGA&Layer=Parcels&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:02:45-05:00"
+  },
+  "Hancock": {
+    "directory_url": "http://www.qpublic.net/ga/hancock/",
+    "assessor_url": "https://qpublic.net/ga/hancock/",
+    "assessor_resolved_url": "https://qpublic.net/ga/hancock/",
+    "title": "Hancock County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HancockCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/hancock/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HancockCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/hancock/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/hancock/"
+    ],
+    "checked_at": "2026-11-29T23:02:47-05:00"
+  },
+  "Haralson": {
+    "directory_url": "http://qpublic.net/ga/haralson/",
+    "assessor_url": "https://qpublic.net/ga/haralson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/haralson/",
+    "title": "Haralson County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/haralson/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/haralson/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/haralson/"
+    ],
+    "checked_at": "2026-11-29T23:02:48-05:00"
+  },
+  "Harris": {
+    "directory_url": "http://qpublic.net/ga/harris/",
+    "assessor_url": "https://qpublic.net/ga/harris/",
+    "assessor_resolved_url": "https://qpublic.net/ga/harris/",
+    "title": "Harris County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HarrisCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/harris/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HarrisCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/harris/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/harris/"
+    ],
+    "checked_at": "2026-11-29T23:02:49-05:00"
+  },
+  "Hart": {
+    "directory_url": "http://qpublic.net/ga/hart/",
+    "assessor_url": "https://qpublic.net/ga/hart/",
+    "assessor_resolved_url": "https://qpublic.net/ga/hart/",
+    "title": "Hart County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HartCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/hart/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HartCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/hart/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/hart/"
+    ],
+    "checked_at": "2026-11-29T23:02:51-05:00"
+  },
+  "Heard": {
+    "directory_url": "http://www.qpublic.net/ga/heard/",
+    "assessor_url": "https://qpublic.net/ga/heard/",
+    "assessor_resolved_url": "https://qpublic.net/ga/heard/",
+    "title": "Heard County Board of Tax Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HeardCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/heard/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HeardCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/heard/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/heard/"
+    ],
+    "checked_at": "2026-11-29T23:02:52-05:00"
+  },
+  "Henry": {
+    "directory_url": "http://qpublic.net/ga/henry/",
+    "assessor_url": "https://qpublic.net/ga/henry/",
+    "assessor_resolved_url": "https://www.henrycountyga.gov/tax-assessor",
+    "title": "Tax Assessor | Henry County, GA - Official Website",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HenryCountyGA&PageType=Search",
+    "link_source_url": "https://www.henrycountyga.gov/search-records",
+    "link_text": "Yes, I accept the above statement",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HenryCountyGA&PageType=Search",
+        "source_url": "https://www.henrycountyga.gov/search-records"
+      }
+    ],
+    "page_urls": [
+      "https://www.henrycountyga.gov/tax-assessor",
+      "about:blank",
+      "https://www.henrycountyga.gov/search-records"
+    ],
+    "checked_at": "2026-11-29T23:02:55-05:00"
+  },
+  "Houston": {
+    "directory_url": "http://www.qpublic.net/ga/houston/",
+    "assessor_url": "https://qpublic.net/ga/houston/",
+    "assessor_resolved_url": "https://qpublic.net/ga/houston/",
+    "title": "Houston County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/houston/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/houston/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/houston/"
+    ],
+    "checked_at": "2026-11-29T23:02:56-05:00"
+  },
+  "Jackson": {
+    "directory_url": "http://www.qpublic.net/ga/jackson/",
+    "assessor_url": "https://qpublic.net/ga/jackson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/jackson/",
+    "title": "Jackson County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JacksonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/jackson/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JacksonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/jackson/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/jackson/"
+    ],
+    "checked_at": "2026-11-29T23:02:58-05:00"
+  },
+  "Jasper": {
+    "directory_url": "http://qpublic.net/ga/jasper/",
+    "assessor_url": "https://qpublic.net/ga/jasper/",
+    "assessor_resolved_url": "https://qpublic.net/ga/jasper/",
+    "title": "Jasper County Tax Assessors Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JasperCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/jasper/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JasperCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/jasper/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/jasper/"
+    ],
+    "checked_at": "2026-11-29T23:02:59-05:00"
+  },
+  "Jeff Davis": {
+    "directory_url": "http://www.qpublic.net/ga/jeffdavis/",
+    "assessor_url": "https://qpublic.net/ga/jeffdavis/",
+    "assessor_resolved_url": "https://qpublic.net/ga/jeffdavis/",
+    "title": "Jeff Davis County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffdavisCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/jeffdavis/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffdavisCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/jeffdavis/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/jeffdavis/"
+    ],
+    "checked_at": "2026-11-29T23:03:01-05:00"
+  },
+  "Jefferson": {
+    "directory_url": "http://qpublic.net/ga/jefferson/",
+    "assessor_url": "https://qpublic.net/ga/jefferson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/jefferson/",
+    "title": "Jefferson County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/jefferson/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/jefferson/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/jefferson/"
+    ],
+    "checked_at": "2026-11-29T23:03:02-05:00"
+  },
+  "Jenkins": {
+    "directory_url": "http://qpublic.net/ga/jenkins/",
+    "assessor_url": "https://qpublic.net/ga/jenkins/",
+    "assessor_resolved_url": "https://qpublic.net/ga/jenkins/",
+    "title": "Jenkins County Board of Tax Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/jenkins/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/jenkins/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/jenkins/"
+    ],
+    "checked_at": "2026-11-29T23:03:03-05:00"
+  },
+  "Johnson": {
+    "directory_url": "http://www.qpublic.net/ga/johnson/",
+    "assessor_url": "https://qpublic.net/ga/johnson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/johnson/",
+    "title": "Johnson County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JohnsonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/johnson/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=JohnsonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/johnson/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/johnson/"
+    ],
+    "checked_at": "2026-11-29T23:03:05-05:00"
+  },
+  "Jones": {
+    "directory_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search",
+    "title": "qPublic - Jones County, GA - Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=764&LayerID=11800&PageTypeID=2&PageID=5599",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=764&LayerID=11800&PageTypeID=2&PageID=5599",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:03:06-05:00"
+  },
+  "Lamar": {
+    "directory_url": "http://www.qpublic.net/ga/lamar/",
+    "assessor_url": "https://qpublic.net/ga/lamar/",
+    "assessor_resolved_url": "https://qpublic.net/ga/lamar/",
+    "title": "Lamar County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LamarCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/lamar/nav.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LamarCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/lamar/nav.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/lamar/",
+      "https://qpublic.net/ga/lamar/top.html",
+      "https://qpublic.net/ga/lamar/nav.html",
+      "https://qpublic.net/ga/lamar/space.html",
+      "https://qpublic.net/ga/lamar/body.html",
+      "https://qpublic.net/ga/lamar/footer.html"
+    ],
+    "checked_at": "2026-11-29T23:03:08-05:00"
+  },
+  "Lanier": {
+    "directory_url": "http://qpublic.net/ga/lanier/",
+    "assessor_url": "https://qpublic.net/ga/lanier/",
+    "assessor_resolved_url": "https://qpublic.net/ga/lanier/",
+    "title": "Lanier County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LanierCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/lanier/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LanierCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/lanier/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/lanier/"
+    ],
+    "checked_at": "2026-11-29T23:03:09-05:00"
+  },
+  "Laurens": {
+    "directory_url": "http://qpublic.net/ga/laurens/",
+    "assessor_url": "https://qpublic.net/ga/laurens/",
+    "assessor_resolved_url": "https://qpublic.net/ga/laurens/",
+    "title": "Laurens County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LaurensCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/laurens/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LaurensCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/laurens/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/laurens/"
+    ],
+    "checked_at": "2026-11-29T23:03:11-05:00"
+  },
+  "Lee": {
+    "directory_url": "http://www.qpublic.net/ga/lee/",
+    "assessor_url": "https://qpublic.net/ga/lee/",
+    "assessor_resolved_url": "https://qpublic.net/ga/lee/",
+    "title": "Lee County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LeeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/lee/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LeeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/lee/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/lee/"
+    ],
+    "checked_at": "2026-11-29T23:03:12-05:00"
+  },
+  "Lincoln": {
+    "directory_url": "http://qpublic.net/ga/lincoln/",
+    "assessor_url": "https://qpublic.net/ga/lincoln/",
+    "assessor_resolved_url": "https://qpublic.net/ga/lincoln/",
+    "title": "Lincoln County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/lincoln/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/lincoln/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/lincoln/"
+    ],
+    "checked_at": "2026-11-29T23:03:14-05:00"
+  },
+  "Long": {
+    "directory_url": "http://www.qpublic.net/ga/long/",
+    "assessor_url": "https://qpublic.net/ga/long/",
+    "assessor_resolved_url": "https://qpublic.net/ga/long/",
+    "title": "Long County Board of Tax Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=2&PageID=5519",
+    "link_source_url": "https://qpublic.net/ga/long/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=2&PageID=5891",
+        "source_url": "https://qpublic.net/ga/long/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/long/"
+    ],
+    "checked_at": "2026-11-29T23:03:15-05:00",
+    "correction_evidence": "out/georgia-source-audit/long-owner-search-link.json"
+  },
+  "Lowndes": {
+    "directory_url": "http://qpublic.net/ga/lowndes/",
+    "assessor_url": "https://qpublic.net/ga/lowndes/",
+    "assessor_resolved_url": "https://qpublic.net/ga/lowndes/",
+    "title": "Lowndes County Assessor",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LowndesCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/lowndes/",
+    "link_text": "",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=LowndesCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/lowndes/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/lowndes/"
+    ],
+    "checked_at": "2026-11-29T23:03:17-05:00"
+  },
+  "Macon": {
+    "directory_url": "http://qpublic.net/ga/macon/",
+    "assessor_url": "https://qpublic.net/ga/macon/",
+    "assessor_resolved_url": "https://qpublic.net/ga/macon/",
+    "title": "Macon County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MaconCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/macon/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MaconCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/macon/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/macon/"
+    ],
+    "checked_at": "2026-11-29T23:03:18-05:00"
+  },
+  "Madison": {
+    "directory_url": "http://qpublic.net/ga/madison/",
+    "assessor_url": "https://qpublic.net/ga/madison/",
+    "assessor_resolved_url": "https://qpublic.net/ga/madison/",
+    "title": "Madison County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MadisonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/madison/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MadisonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/madison/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/madison/"
+    ],
+    "checked_at": "2026-11-29T23:03:20-05:00"
+  },
+  "Marion": {
+    "directory_url": "http://qpublic.net/ga/marion/",
+    "assessor_url": "https://qpublic.net/ga/marion/",
+    "assessor_resolved_url": "https://qpublic.net/ga/marion/",
+    "title": "Marion County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=990&LayerID=20167&PageTypeID=2&PageID=8776",
+    "link_source_url": "https://qpublic.net/ga/marion/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=990&LayerID=20167&PageTypeID=2&PageID=8776",
+        "source_url": "https://qpublic.net/ga/marion/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/marion/",
+      "https://qpublic.net/ga/marion/search.html"
+    ],
+    "checked_at": "2026-11-29T23:03:22-05:00"
+  },
+  "McDuffie": {
+    "directory_url": "http://qpublic.net/ga/mcduffie/",
+    "assessor_url": "https://qpublic.net/ga/mcduffie/",
+    "assessor_resolved_url": "https://qpublic.net/ga/mcduffie/",
+    "title": "McDuffie County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=McduffieCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/mcduffie/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=McduffieCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/mcduffie/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/mcduffie/"
+    ],
+    "checked_at": "2026-11-29T23:03:24-05:00"
+  },
+  "McIntosh": {
+    "directory_url": "http://www.qpublic.net/ga/mcintosh/",
+    "assessor_url": "https://qpublic.net/ga/mcintosh/",
+    "assessor_resolved_url": "https://mcintoshassessor.com/",
+    "title": "Mcintosh County Board of Assessors",
+    "http_status": 403,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=McintoshCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://mcintoshassessor.com/",
+    "link_text": "Beacon Icon PROPERTY SEARCH",
+    "search_links": [
+      {
+        "text": "Beacon Icon PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=McintoshCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://mcintoshassessor.com/"
+      }
+    ],
+    "page_urls": [
+      "https://mcintoshassessor.com/"
+    ],
+    "checked_at": "2026-11-29T23:03:28-05:00"
+  },
+  "Meriwether": {
+    "directory_url": "http://www.qpublic.net/ga/meriwether/",
+    "assessor_url": "https://qpublic.net/ga/meriwether/",
+    "assessor_resolved_url": "https://qpublic.net/ga/meriwether/",
+    "title": "Meriwether County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MeriwetherCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/meriwether/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MeriwetherCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/meriwether/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/meriwether/"
+    ],
+    "checked_at": "2026-11-29T23:03:30-05:00"
+  },
+  "Miller": {
+    "directory_url": "http://qpublic.net/ga/miller/",
+    "assessor_url": "https://qpublic.net/ga/miller/",
+    "assessor_resolved_url": "https://qpublic.net/ga/miller/",
+    "title": "Miller County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MillerCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/miller/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MillerCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/miller/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/miller/"
+    ],
+    "checked_at": "2026-11-29T23:03:31-05:00"
+  },
+  "Mitchell": {
+    "directory_url": "http://qpublic.net/ga/mitchell/",
+    "assessor_url": "https://qpublic.net/ga/mitchell/",
+    "assessor_resolved_url": "https://qpublic.net/ga/mitchell/",
+    "title": "Mitchell County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MitchellCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/mitchell/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MitchellCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/mitchell/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/mitchell/",
+      "https://qpublic.net/ga/mitchell/search.html"
+    ],
+    "checked_at": "2026-11-29T23:03:33-05:00"
+  },
+  "Monroe": {
+    "directory_url": "http://www.qpublic.net/ga/monroe/",
+    "assessor_url": "https://qpublic.net/ga/monroe/",
+    "assessor_resolved_url": "https://qpublic.net/ga/monroe/",
+    "title": "Monroe County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MonroeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/monroe/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MonroeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/monroe/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/monroe/"
+    ],
+    "checked_at": "2026-11-29T23:03:35-05:00"
+  },
+  "Montgomery": {
+    "directory_url": "http://qpublic.net/ga/montgomery/",
+    "assessor_url": "https://qpublic.net/ga/montgomery/",
+    "assessor_resolved_url": "https://qpublic.net/ga/montgomery/",
+    "title": "Montgomery County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MontgomeryCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/montgomery/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MontgomeryCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/montgomery/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/montgomery/"
+    ],
+    "checked_at": "2026-11-29T23:03:36-05:00"
+  },
+  "Morgan": {
+    "directory_url": "http://qpublic.net/ga/morgan/",
+    "assessor_url": "https://qpublic.net/ga/morgan/",
+    "assessor_resolved_url": "https://qpublic.net/ga/morgan/",
+    "title": "Morgan County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/morgan/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/morgan/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/morgan/"
+    ],
+    "checked_at": "2026-11-29T23:03:38-05:00"
+  },
+  "Murray": {
+    "directory_url": "http://qpublic.net/ga/murray/",
+    "assessor_url": "https://qpublic.net/ga/murray/",
+    "assessor_resolved_url": "https://qpublic.net/ga/murray/",
+    "title": "Murray County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=756&LayerID=11792&PageTypeID=2&PageID=5559",
+    "link_source_url": "https://qpublic.net/ga/murray/search.html",
+    "link_text": "",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=756&LayerID=11792&PageTypeID=2&PageID=5559",
+        "source_url": "https://qpublic.net/ga/murray/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/murray/",
+      "https://qpublic.net/ga/murray/top.html",
+      "https://qpublic.net/ga/murray/nav.html",
+      "https://qpublic.net/ga/murray/space.html",
+      "https://qpublic.net/ga/murray/body.html",
+      "https://qpublic.net/ga/murray/footer.html",
+      "https://qpublic.net/ga/murray/search.html"
+    ],
+    "checked_at": "2026-11-29T23:03:40-05:00"
+  },
+  "Newton": {
+    "directory_url": "http://www.qpublic.net/ga/newton/",
+    "assessor_url": "https://qpublic.net/ga/newton/",
+    "assessor_resolved_url": "https://qpublic.net/ga/newton/",
+    "title": "Newton County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=NewtonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/newton/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=NewtonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/newton/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/newton/"
+    ],
+    "checked_at": "2026-11-29T23:03:42-05:00"
+  },
+  "Oconee": {
+    "directory_url": "http://qpublic.net/ga/oconee/",
+    "assessor_url": "https://qpublic.net/ga/oconee/",
+    "assessor_resolved_url": "https://qpublic.net/ga/oconee/",
+    "title": "Oconee County Property Appraisal Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=OconeeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/oconee/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=OconeeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/oconee/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/oconee/"
+    ],
+    "checked_at": "2026-11-29T23:03:43-05:00"
+  },
+  "Oglethorpe": {
+    "directory_url": "http://qpublic.net/ga/oglethorpe/",
+    "assessor_url": "https://qpublic.net/ga/oglethorpe/",
+    "assessor_resolved_url": "https://qpublic.net/ga/oglethorpe/",
+    "title": "Oglethorpe County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=OglethorpeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/oglethorpe/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=OglethorpeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/oglethorpe/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/oglethorpe/"
+    ],
+    "checked_at": "2026-11-29T23:03:45-05:00"
+  },
+  "Peach": {
+    "directory_url": "http://www.qpublic.net/ga/peach/",
+    "assessor_url": "https://qpublic.net/ga/peach/",
+    "assessor_resolved_url": "https://qpublic.net/ga/peach/",
+    "title": "Peach County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PeachCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/peach/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PeachCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/peach/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/peach/"
+    ],
+    "checked_at": "2026-11-29T23:03:46-05:00"
+  },
+  "Pickens": {
+    "directory_url": "http://qpublic.net/ga/pickens/",
+    "assessor_url": "https://qpublic.net/ga/pickens/",
+    "assessor_resolved_url": "https://qpublic.net/ga/pickens/",
+    "title": "Pickens County Board of Tax Assessors | Home",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/pickens/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/pickens/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/pickens/"
+    ],
+    "checked_at": "2026-11-29T23:03:47-05:00"
+  },
+  "Pierce": {
+    "directory_url": "http://qpublic.net/ga/pierce/",
+    "assessor_url": "https://qpublic.net/ga/pierce/",
+    "assessor_resolved_url": "https://qpublic.net/ga/pierce/",
+    "title": "Pierce County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PierceCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/pierce/nav.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PierceCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/pierce/nav.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/pierce/",
+      "https://qpublic.net/ga/pierce/top.html",
+      "https://qpublic.net/ga/pierce/nav.html",
+      "https://qpublic.net/ga/pierce/space.html",
+      "https://qpublic.net/ga/pierce/body.html",
+      "https://qpublic.net/ga/pierce/footer.html"
+    ],
+    "checked_at": "2026-11-29T23:03:49-05:00"
+  },
+  "Pike": {
+    "directory_url": "http://www.qpublic.net/ga/pike/",
+    "assessor_url": "https://qpublic.net/ga/pike/",
+    "assessor_resolved_url": "https://qpublic.net/ga/pike/",
+    "title": "Pike County Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PikeCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/pike/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PikeCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/pike/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/pike/"
+    ],
+    "checked_at": "2026-11-29T23:03:50-05:00"
+  },
+  "Polk": {
+    "directory_url": "http://www.qpublic.net/ga/polk/",
+    "assessor_url": "https://qpublic.net/ga/polk/",
+    "assessor_resolved_url": "https://qpublic.net/ga/polk/",
+    "title": "Polk County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PolkCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/polk/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PolkCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/polk/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/polk/"
+    ],
+    "checked_at": "2026-11-29T23:03:52-05:00"
+  },
+  "Pulaski": {
+    "directory_url": "http://qpublic.net/ga/pulaski/",
+    "assessor_url": "https://qpublic.net/ga/pulaski/",
+    "assessor_resolved_url": "https://qpublic.net/ga/pulaski/",
+    "title": "Pulaski County GA",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PulaskiCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/pulaski/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PulaskiCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/pulaski/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/pulaski/"
+    ],
+    "checked_at": "2026-11-29T23:03:53-05:00"
+  },
+  "Putnam": {
+    "directory_url": "http://qpublic.net/ga/putnam/",
+    "assessor_url": "https://qpublic.net/ga/putnam/",
+    "assessor_resolved_url": "https://qpublic.net/ga/putnam/",
+    "title": "Putnam County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=PutnamCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/putnam/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=PutnamCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/putnam/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/putnam/"
+    ],
+    "checked_at": "2026-11-29T23:03:55-05:00"
+  },
+  "Quitman": {
+    "directory_url": "http://qpublic.net/ga/quitman/",
+    "assessor_url": "https://qpublic.net/ga/quitman/",
+    "assessor_resolved_url": "https://qpublic.net/ga/quitman/",
+    "title": "Quitman County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434",
+    "link_source_url": "https://qpublic.net/ga/quitman/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434",
+        "source_url": "https://qpublic.net/ga/quitman/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/quitman/"
+    ],
+    "checked_at": "2026-11-29T23:03:56-05:00"
+  },
+  "Rabun": {
+    "directory_url": "http://www.qpublic.net/ga/rabun/",
+    "assessor_url": "https://qpublic.net/ga/rabun/",
+    "assessor_resolved_url": "https://qpublic.net/ga/rabun/",
+    "title": "Rabun County Assessors Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RabunCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/rabun/",
+    "link_text": "",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=RabunCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/rabun/"
+      },
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=674&LayerID=11359&PageTypeID=2&PageID=5839",
+        "source_url": "https://qpublic.net/ga/rabun/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/rabun/"
+    ],
+    "checked_at": "2026-11-29T23:03:58-05:00"
+  },
+  "Randolph": {
+    "directory_url": "http://qpublic.net/ga/randolph/",
+    "assessor_url": "https://qpublic.net/ga/randolph/",
+    "assessor_resolved_url": "https://qpublic.net/ga/randolph/",
+    "title": "Randolph County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044",
+    "link_source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044",
+        "source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/randolph/",
+      "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044"
+    ],
+    "checked_at": "2026-11-29T23:04:00-05:00"
+  },
+  "Rockdale": {
+    "directory_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search",
+    "title": "qPublic - Rockdale County, GA - Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=694&LayerID=11394&PageTypeID=2&PageID=4832",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=694&LayerID=11394&PageTypeID=2&PageID=4832",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search"
+      },
+      {
+        "text": "Homestead Application",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=694&LayerID=11394&PageTypeID=2&PageID=10912&KeyValue=",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:04:02-05:00"
+  },
+  "Screven": {
+    "directory_url": "http://qpublic.net/ga/screven/",
+    "assessor_url": "https://qpublic.net/ga/screven/",
+    "assessor_resolved_url": "https://qpublic.net/ga/screven/",
+    "title": "Screven County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ScrevenCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/screven/nav.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ScrevenCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/screven/nav.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/screven/",
+      "https://qpublic.net/ga/screven/top.html",
+      "https://qpublic.net/ga/screven/nav.html",
+      "https://qpublic.net/ga/screven/space.html",
+      "https://qpublic.net/ga/screven/body.html",
+      "https://qpublic.net/ga/screven/footer.html"
+    ],
+    "checked_at": "2026-11-29T23:04:03-05:00"
+  },
+  "Seminole": {
+    "directory_url": "http://qpublic.net/ga/seminole/",
+    "assessor_url": "https://qpublic.net/ga/seminole/",
+    "assessor_resolved_url": "https://qpublic.net/ga/seminole/",
+    "title": "Seminole County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SeminoleCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/seminole/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=SeminoleCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/seminole/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/seminole/"
+    ],
+    "checked_at": "2026-11-29T23:04:05-05:00"
+  },
+  "Spalding": {
+    "directory_url": "http://www.qpublic.net/ga/spalding/",
+    "assessor_url": "https://qpublic.net/ga/spalding/",
+    "assessor_resolved_url": "https://qpublic.net/ga/spalding/",
+    "title": "Spalding County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=766&LayerID=11802&PageTypeID=2&PageID=5609",
+    "link_source_url": "https://qpublic.net/ga/spalding/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=766&LayerID=11802&PageTypeID=2&PageID=5609",
+        "source_url": "https://qpublic.net/ga/spalding/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/spalding/"
+    ],
+    "checked_at": "2026-11-29T23:04:06-05:00"
+  },
+  "Stephens": {
+    "directory_url": "http://qpublic.net/ga/stephens/",
+    "assessor_url": "https://qpublic.net/ga/stephens/",
+    "assessor_resolved_url": "https://qpublic.net/ga/stephens/",
+    "title": "Stephens County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=779&LayerID=11815&PageTypeID=2&PageID=5674",
+    "link_source_url": "https://qpublic.net/ga/stephens/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=779&LayerID=11815&PageTypeID=2&PageID=5674",
+        "source_url": "https://qpublic.net/ga/stephens/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/stephens/"
+    ],
+    "checked_at": "2026-11-29T23:04:07-05:00"
+  },
+  "Stewart": {
+    "directory_url": "http://www.qpublic.net/ga/stewart/",
+    "assessor_url": "https://qpublic.net/ga/stewart/",
+    "assessor_resolved_url": "https://qpublic.net/ga/stewart/",
+    "title": "Stewart County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/stewart/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/stewart/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/stewart/"
+    ],
+    "checked_at": "2026-11-29T23:04:09-05:00"
+  },
+  "Sumter": {
+    "directory_url": "http://www.qpublic.net/ga/sumter/",
+    "assessor_url": "https://qpublic.net/ga/sumter/",
+    "assessor_resolved_url": "https://sumterassessors.com/",
+    "title": "Sumter County Board of Tax Assessors",
+    "http_status": 403,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SumterCountyGA&PageType=Search",
+    "link_source_url": "https://sumterassessors.com/",
+    "link_text": "Beacon Icon PROPERTY SEARCH",
+    "search_links": [
+      {
+        "text": "Beacon Icon PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=SumterCountyGA&PageType=Search",
+        "source_url": "https://sumterassessors.com/"
+      }
+    ],
+    "page_urls": [
+      "https://sumterassessors.com/"
+    ],
+    "checked_at": "2026-11-29T23:04:13-05:00"
+  },
+  "Talbot": {
+    "directory_url": "http://qpublic.net/ga/talbot/",
+    "assessor_url": "https://qpublic.net/ga/talbot/",
+    "assessor_resolved_url": "https://qpublic.net/ga/talbot/",
+    "title": "Talbot County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TalbotCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/talbot/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "HERE",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TalbotCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/talbot/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/talbot/"
+    ],
+    "checked_at": "2026-11-29T23:04:15-05:00"
+  },
+  "Taliaferro": {
+    "directory_url": "http://qpublic.net/ga/taliaferro/",
+    "assessor_url": "https://qpublic.net/ga/taliaferro/",
+    "assessor_resolved_url": "https://qpublic.net/ga/taliaferro/",
+    "title": "Taliaferro County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "http://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765",
+    "link_source_url": "https://qpublic.net/ga/taliaferro/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "http://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765",
+        "source_url": "https://qpublic.net/ga/taliaferro/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/taliaferro/"
+    ],
+    "checked_at": "2026-11-29T23:04:16-05:00"
+  },
+  "Tattnall": {
+    "directory_url": "http://www.qpublic.net/ga/tattnall/",
+    "assessor_url": "https://qpublic.net/ga/tattnall/",
+    "assessor_resolved_url": "https://qpublic.net/ga/tattnall/",
+    "title": "Tattnall County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TattnallCountyGA&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/tattnall/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TattnallCountyGA&PageType=Search",
+        "source_url": "https://qpublic.net/ga/tattnall/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/tattnall/",
+      "https://qpublic.net/ga/tattnall/search.html"
+    ],
+    "checked_at": "2026-11-29T23:04:19-05:00"
+  },
+  "Taylor": {
+    "directory_url": "http://qpublic.net/ga/taylor/",
+    "assessor_url": "https://qpublic.net/ga/taylor/",
+    "assessor_resolved_url": "https://qpublic.net/ga/taylor/",
+    "title": "Taylor County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TaylorCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/taylor/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TaylorCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/taylor/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/taylor/"
+    ],
+    "checked_at": "2026-11-29T23:04:20-05:00"
+  },
+  "Telfair": {
+    "directory_url": "http://qpublic.net/ga/telfair/",
+    "assessor_url": "https://qpublic.net/ga/telfair/",
+    "assessor_resolved_url": "https://qpublic.net/ga/telfair/",
+    "title": "Telfair County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/telfair/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/telfair/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/telfair/"
+    ],
+    "checked_at": "2026-11-29T23:04:21-05:00"
+  },
+  "Terrell": {
+    "directory_url": "http://qpublic.net/ga/terrell/",
+    "assessor_url": "https://qpublic.net/ga/terrell/",
+    "assessor_resolved_url": "https://qpublic.net/ga/terrell/",
+    "title": "Terrell County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TerrellCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/terrell/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TerrellCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/terrell/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/terrell/"
+    ],
+    "checked_at": "2026-11-29T23:04:23-05:00"
+  },
+  "Thomas": {
+    "directory_url": "http://qpublic.net/ga/thomas/",
+    "assessor_url": "https://qpublic.net/ga/thomas/",
+    "assessor_resolved_url": "https://qpublic.net/ga/thomas/",
+    "title": "Thomas County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ThomasCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/thomas/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ThomasCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/thomas/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/thomas/"
+    ],
+    "checked_at": "2026-11-29T23:04:24-05:00"
+  },
+  "Tift": {
+    "directory_url": "http://www.qpublic.net/ga/tift/",
+    "assessor_url": "https://qpublic.net/ga/tift/",
+    "assessor_resolved_url": "https://qpublic.net/ga/tift/",
+    "title": "Tift County",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TiftCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/tift/",
+    "link_text": "",
+    "search_links": [
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TiftCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/tift/"
+      },
+      {
+        "text": "HERE!",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=691&LayerID=11381&PageTypeID=2&PageID=5851",
+        "source_url": "https://qpublic.net/ga/tift/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/tift/"
+    ],
+    "checked_at": "2026-11-29T23:04:26-05:00"
+  },
+  "Toombs": {
+    "directory_url": "http://www.qpublic.net/ga/toombs/",
+    "assessor_url": "https://qpublic.net/ga/toombs/",
+    "assessor_resolved_url": "https://qpublic.net/ga/toombs/",
+    "title": "Toombs County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=ToombsCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/toombs/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=ToombsCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/toombs/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/toombs/"
+    ],
+    "checked_at": "2026-11-29T23:04:27-05:00"
+  },
+  "Towns": {
+    "directory_url": "http://qpublic.net/ga/towns/",
+    "assessor_url": "https://qpublic.net/ga/towns/",
+    "assessor_resolved_url": "https://qpublic.net/ga/towns/",
+    "title": "Towns County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/towns/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&PageType=Search",
+        "source_url": "https://qpublic.net/ga/towns/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/towns/",
+      "https://qpublic.net/ga/towns/search.html"
+    ],
+    "checked_at": "2026-11-29T23:04:30-05:00"
+  },
+  "Treutlen": {
+    "directory_url": "http://qpublic.net/ga/treutlen/",
+    "assessor_url": "https://qpublic.net/ga/treutlen/",
+    "assessor_resolved_url": "https://qpublic.net/ga/treutlen/",
+    "title": "Treutlen County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TreutlenCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/treutlen/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TreutlenCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/treutlen/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/treutlen/"
+    ],
+    "checked_at": "2026-11-29T23:04:31-05:00"
+  },
+  "Troup": {
+    "directory_url": "http://qpublic.net/ga/troup/",
+    "assessor_url": "https://qpublic.net/ga/troup/",
+    "assessor_resolved_url": "https://qpublic.net/ga/troup/",
+    "title": "Troup County GA Board of Assessor's",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TroupCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/troup/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TroupCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/troup/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/troup/"
+    ],
+    "checked_at": "2026-11-29T23:04:32-05:00"
+  },
+  "Turner": {
+    "directory_url": "http://qpublic.net/ga/turner/",
+    "assessor_url": "https://qpublic.net/ga/turner/",
+    "assessor_resolved_url": "https://qpublic.net/ga/turner/",
+    "title": "Turner County Tax Assessor Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/turner/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/turner/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/turner/"
+    ],
+    "checked_at": "2026-11-29T23:04:34-05:00"
+  },
+  "Twiggs": {
+    "directory_url": "http://www.qpublic.net/ga/twiggs/",
+    "assessor_url": "https://qpublic.net/ga/twiggs/",
+    "assessor_resolved_url": "https://qpublic.net/ga/twiggs/",
+    "title": "Twiggs County Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=TwiggsCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/twiggs/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=TwiggsCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/twiggs/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/twiggs/"
+    ],
+    "checked_at": "2026-11-29T23:04:35-05:00"
+  },
+  "Union": {
+    "directory_url": "http://www.qpublic.net/ga/union/",
+    "assessor_url": "https://qpublic.net/ga/union/",
+    "assessor_resolved_url": "https://www.unioncountyga.gov/317/Tax-Assessor",
+    "title": "Tax Assessor | Union County, GA",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://www.unioncountyga.gov/317/Tax-Assessor",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://www.unioncountyga.gov/317/Tax-Assessor"
+      }
+    ],
+    "page_urls": [
+      "https://www.unioncountyga.gov/317/Tax-Assessor",
+      "about:blank"
+    ],
+    "checked_at": "2026-11-29T23:04:38-05:00"
+  },
+  "Upson": {
+    "directory_url": "http://qpublic.net/ga/upson/",
+    "assessor_url": "https://qpublic.net/ga/upson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/upson/",
+    "title": "Upson County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=562&LayerID=8423&PageTypeID=2&PageID=4079&preview=405357",
+    "link_source_url": "https://qpublic.net/ga/upson/nav.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=562&LayerID=8423&PageTypeID=2&PageID=4079&preview=405357",
+        "source_url": "https://qpublic.net/ga/upson/nav.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/upson/",
+      "https://qpublic.net/ga/upson/top.html",
+      "https://qpublic.net/ga/upson/nav.html",
+      "https://qpublic.net/ga/upson/space.html",
+      "https://qpublic.net/ga/upson/body.html",
+      "https://qpublic.net/ga/upson/footer.html"
+    ],
+    "checked_at": "2026-11-29T23:04:39-05:00"
+  },
+  "Walton": {
+    "directory_url": "http://www.qpublic.net/ga/walton/",
+    "assessor_url": "https://qpublic.net/ga/walton/",
+    "assessor_resolved_url": "https://qpublic.net/ga/walton/",
+    "title": "Walton County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/walton/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/walton/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/walton/"
+    ],
+    "checked_at": "2026-11-29T23:04:40-05:00"
+  },
+  "Ware": {
+    "directory_url": "http://qpublic.net/ga/ware/",
+    "assessor_url": "https://qpublic.net/ga/ware/",
+    "assessor_resolved_url": "https://qpublic.net/ga/ware/",
+    "title": "Ware County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WareCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/ware/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WareCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/ware/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/ware/"
+    ],
+    "checked_at": "2026-11-29T23:04:42-05:00"
+  },
+  "Warren": {
+    "directory_url": "http://qpublic.net/ga/warren/",
+    "assessor_url": "https://qpublic.net/ga/warren/",
+    "assessor_resolved_url": "https://qpublic.net/ga/warren/",
+    "title": "Warren County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WarrenCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/warren/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WarrenCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/warren/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/warren/"
+    ],
+    "checked_at": "2026-11-29T23:04:43-05:00"
+  },
+  "Washington": {
+    "directory_url": "http://www.qpublic.net/ga/washington/",
+    "assessor_url": "https://qpublic.net/ga/washington/",
+    "assessor_resolved_url": "https://qpublic.net/ga/washington/",
+    "title": "Washington County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WashingtonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/washington/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WashingtonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/washington/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/washington/"
+    ],
+    "checked_at": "2026-11-29T23:04:45-05:00"
+  },
+  "Wayne": {
+    "directory_url": "http://qpublic.net/ga/wayne/",
+    "assessor_url": "https://qpublic.net/ga/wayne/",
+    "assessor_resolved_url": "https://qpublic.net/ga/wayne/",
+    "title": "Wayne County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/wayne/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/wayne/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/wayne/"
+    ],
+    "checked_at": "2026-11-29T23:04:46-05:00"
+  },
+  "Webster": {
+    "directory_url": "http://qpublic.net/ga/webster/",
+    "assessor_url": "https://qpublic.net/ga/webster/",
+    "assessor_resolved_url": "https://qpublic.net/ga/webster/",
+    "title": "Webster County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=774&LayerID=11810&PageTypeID=2&PageID=5649",
+    "link_source_url": "https://qpublic.net/ga/webster/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=774&LayerID=11810&PageTypeID=2&PageID=5649",
+        "source_url": "https://qpublic.net/ga/webster/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/webster/"
+    ],
+    "checked_at": "2026-11-29T23:04:48-05:00"
+  },
+  "Wheeler": {
+    "directory_url": "http://qpublic.net/ga/wheeler/",
+    "assessor_url": "https://qpublic.net/ga/wheeler/",
+    "assessor_resolved_url": "https://qpublic.net/ga/wheeler/",
+    "title": "Wheeler County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WheelerCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/wheeler/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WheelerCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/wheeler/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/wheeler/"
+    ],
+    "checked_at": "2026-11-29T23:04:49-05:00"
+  },
+  "Wilcox": {
+    "directory_url": "http://qpublic.net/ga/wilcox/",
+    "assessor_url": "https://qpublic.net/ga/wilcox/",
+    "assessor_resolved_url": "https://qpublic.net/ga/wilcox/",
+    "title": "Wilcox County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=939&LayerID=18333&PageTypeID=2&PageID=8178",
+    "link_source_url": "https://qpublic.net/ga/wilcox/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=939&LayerID=18333&PageTypeID=2&PageID=8178",
+        "source_url": "https://qpublic.net/ga/wilcox/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/wilcox/",
+      "https://qpublic.net/ga/wilcox/search.html"
+    ],
+    "checked_at": "2026-11-29T23:04:51-05:00"
+  },
+  "Wilkes": {
+    "directory_url": "http://qpublic.net/ga/wilkes/",
+    "assessor_url": "https://qpublic.net/ga/wilkes/",
+    "assessor_resolved_url": "https://qpublic.net/ga/wilkes/",
+    "title": "Wilkes County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkesCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/wilkes/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkesCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/wilkes/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/wilkes/"
+    ],
+    "checked_at": "2026-11-29T23:04:53-05:00"
+  },
+  "Wilkinson": {
+    "directory_url": "http://www.qpublic.net/ga/wilkinson/",
+    "assessor_url": "https://qpublic.net/ga/wilkinson/",
+    "assessor_resolved_url": "https://qpublic.net/ga/wilkinson/",
+    "title": "Wilkinson County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkinsonCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/wilkinson/nav.html",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WilkinsonCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/wilkinson/nav.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/wilkinson/",
+      "https://qpublic.net/ga/wilkinson/top.html",
+      "https://qpublic.net/ga/wilkinson/nav.html",
+      "https://qpublic.net/ga/wilkinson/space.html",
+      "https://qpublic.net/ga/wilkinson/body.html",
+      "https://qpublic.net/ga/wilkinson/footer.html"
+    ],
+    "checked_at": "2026-11-29T23:04:54-05:00"
+  },
+  "Worth": {
+    "directory_url": "http://qpublic.net/ga/worth/",
+    "assessor_url": "https://qpublic.net/ga/worth/",
+    "assessor_resolved_url": "https://qpublic.net/ga/worth/",
+    "title": "Worth County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WorthCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/worth/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WorthCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/worth/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/worth/"
+    ],
+    "checked_at": "2026-11-29T23:04:55-05:00"
+  },
+  "Chattahoochee": {
+    "directory_url": "http://www.qpublic.net/ga/chattahoochee/",
+    "assessor_url": "https://qpublic.net/ga/chattahoochee/",
+    "assessor_resolved_url": "https://qpublic.net/ga/chattahoochee/",
+    "title": "Chattahoochee County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=788&LayerID=11820&PageTypeID=2&PageID=5699",
+    "link_source_url": "https://qpublic.net/ga/chattahoochee/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=788&LayerID=11820&PageTypeID=2&PageID=5699",
+        "source_url": "https://qpublic.net/ga/chattahoochee/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/chattahoochee/"
+    ],
+    "checked_at": "2026-11-29T23:04:57-05:00"
+  },
+  "Irwin": {
+    "directory_url": "http://www.qpublic.net/ga/irwin/",
+    "assessor_url": "https://qpublic.net/ga/irwin/",
+    "assessor_resolved_url": "https://qpublic.net/ga/irwin/",
+    "title": "Irwin County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=IrwinCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/irwin/search.html",
+    "link_text": "Yes, I accept the above statement.",
+    "search_links": [
+      {
+        "text": "Yes, I accept the above statement.",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=IrwinCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/irwin/search.html"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/irwin/",
+      "https://qpublic.net/ga/irwin/search.html"
+    ],
+    "checked_at": "2026-11-29T23:04:59-05:00"
+  },
+  "Lumpkin": {
+    "directory_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search",
+    "title": "qPublic - Lumpkin County, GA - Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=991&LayerID=20168&PageTypeID=2&PageID=8780",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search",
+    "link_text": "Property Search",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=991&LayerID=20168&PageTypeID=2&PageID=8780",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=LumpkinCountyGA&Layer=Parcels&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:05:01-05:00"
+  },
+  "Schley": {
+    "directory_url": "http://qpublic.net/ga/schley/",
+    "assessor_url": "https://qpublic.net/ga/schley/",
+    "assessor_resolved_url": "https://qpublic.net/ga/schley/",
+    "title": "Schley County Tax Assessor's Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=SchleyCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/schley/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=SchleyCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/schley/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/schley/"
+    ],
+    "checked_at": "2026-11-29T23:05:02-05:00"
+  },
+  "Walker": {
+    "directory_url": "http://www.qpublic.net/ga/walker/",
+    "assessor_url": "https://qpublic.net/ga/walker/",
+    "assessor_resolved_url": "https://qpublic.net/ga/walker/",
+    "title": "Walker County Board of Assessors",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WalkerCountyGA&Layer=Parcels&PageType=Search",
+    "link_source_url": "https://qpublic.net/ga/walker/",
+    "link_text": "Search Records",
+    "search_links": [
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=WalkerCountyGA&Layer=Parcels&PageType=Search",
+        "source_url": "https://qpublic.net/ga/walker/"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.net/ga/walker/"
+    ],
+    "checked_at": "2026-11-29T23:05:04-05:00"
+  },
+  "Coffee": {
+    "directory_url": "https://qpublic.net/ga/coffee/",
+    "assessor_url": "https://qpublic.net/ga/coffee/",
+    "assessor_resolved_url": "https://www.coffeecounty-ga.gov/departments/assessor/index.php",
+    "title": "Coffee County Tax Assessor Office",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=737&LayerID=11775&PageTypeID=2&PageID=5474",
+    "link_source_url": "https://www.coffeecounty-ga.gov/departments/assessor/index.php",
+    "link_text": "Search RecordsOpens in new window",
+    "search_links": [
+      {
+        "text": "Search Records Opens In New Window",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=737&LayerID=11775&PageTypeID=2&PageID=5474",
+        "source_url": "https://www.coffeecounty-ga.gov/departments/assessor/index.php"
+      }
+    ],
+    "page_urls": [
+      "https://www.coffeecounty-ga.gov/departments/assessor/index.php",
+      "about:blank"
+    ],
+    "checked_at": "2026-11-29T23:05:06-05:00"
+  },
+  "Muscogee": {
+    "directory_url": "https://qpublic.net/ga/muscogee",
+    "assessor_url": "https://qpublic.net/ga/muscogee",
+    "assessor_resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MuscogeeCountyGA&PageType=Search",
+    "title": "qPublic - Muscogee County / Columbus Consolidated Government - Search",
+    "http_status": 200,
+    "linked_search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=2&PageID=10850",
+    "link_source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MuscogeeCountyGA&PageType=Search",
+    "link_text": "Property Search",
+    "search_links": [
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=2&PageID=10850",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MuscogeeCountyGA&PageType=Search"
+      },
+      {
+        "text": "Comp Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1086&LayerID=26757&PageTypeID=2&PageID=13521",
+        "source_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MuscogeeCountyGA&PageType=Search"
+      }
+    ],
+    "page_urls": [
+      "https://qpublic.schneidercorp.com/Application.aspx?App=MuscogeeCountyGA&PageType=Search"
+    ],
+    "checked_at": "2026-11-29T23:05:07-05:00"
+  }
+}

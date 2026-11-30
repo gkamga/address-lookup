@@ -1,0 +1,21 @@
+[probe] county: McIntosh County, GA (mcintosh-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=McintoshCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 197 parcel(s) (1 page(s))
+   0015 0002003  |  SMITH SHAWN & JACI THOMAS  |  1039 PARNELL RD SW
+   0015 0009007  |  SMITH STEPHEN C  |  1183 HOLLAND CEMETARY RD SW
+   0015 0009015  |  SMITH CYNTHIA L KIMURA  |  1117 BIG OAK RD SW
+[probe] detail '0015 0002003' -> 4252B text, extracted:
+   owners       : SMITH SHAWN & JACI THOMAS
+   address      : 1039 PARNELL RD SW
+   city/state   : TOWNSEND, GA
+   zip          : 31331
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — McIntosh County, GA

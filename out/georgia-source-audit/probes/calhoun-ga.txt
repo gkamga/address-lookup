@@ -1,0 +1,21 @@
+[probe] county: Calhoun County, GA (calhoun-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 31 parcel(s) (1 page(s))
+   0005 009A  |  SUTER WALTER ROBERT ATTN: MRS ALICE SMITH  |  BELL FARM RD
+   0006 001  |  SMITH JAMES RUCKER & SMITH KAYE LUMPKIN (LE)  |  LANDLOCKED PARCEL
+   0006 002  |  SMITH LYNN MARIE  |  LANDLOCKED PARCEL
+[probe] detail '0005 009A' -> 2806B text, extracted:
+   owners       : SUTER WALTER ROBERT
+   address      : BELL FARM RD
+   city/state   : ALBANY, GA
+   zip          : 31706-3610
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Calhoun County, GA

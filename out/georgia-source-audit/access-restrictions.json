@@ -1,0 +1,745 @@
+{
+  "Quitman": {
+    "title": "Beacon - Quitman County, GA - Search",
+    "owner_inputs": [],
+    "notices": [
+      "Log in or Sign up",
+      "This Search by Owner Name information is password protected.",
+      "This Search by Legal Information information is password protected.",
+      "Log In Purchase Subscription"
+    ],
+    "links": [
+      {
+        "text": "Skip to main content",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#maincontent"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Notifications",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Search Records",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434"
+      },
+      {
+        "text": "View Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=1&PageID=0"
+      },
+      {
+        "text": "Parcels\n             (active layer)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767"
+      },
+      {
+        "text": "Address Numbers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14310"
+      },
+      {
+        "text": "Land Lots",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=29405"
+      },
+      {
+        "text": "Yearly Sales",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14311"
+      },
+      {
+        "text": "In GIS Not WinGAP",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=29401"
+      },
+      {
+        "text": "Roads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14312"
+      },
+      {
+        "text": "USA Major Highways",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14313"
+      },
+      {
+        "text": "Railroads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14314"
+      },
+      {
+        "text": "Streams and Rivers: \n            Streams and Rivers (Small)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14316"
+      },
+      {
+        "text": "Streams and Rivers: \n            Streams and Rivers (Large)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14317"
+      },
+      {
+        "text": "Lakes",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14318"
+      },
+      {
+        "text": "Flood Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=14319"
+      },
+      {
+        "text": "Soil Types",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=31801"
+      },
+      {
+        "text": "Zoom",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5435"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=6157"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5877"
+      },
+      {
+        "text": "More",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5435"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=6157"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5877"
+      },
+      {
+        "text": "Login",
+        "url": "https://beacon.schneidercorp.com/Account/Login?ReturnUrl=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D726%26LayerID%3D11767%26PageTypeID%3D2%26PageID%3D5434"
+      },
+      {
+        "text": "Share on Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D726%26LayerID%3D11767%26PageTypeID%3D2%26PageID%3D5434"
+      },
+      {
+        "text": "Share on Twitter",
+        "url": "http://twitter.com/share?url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D726%26LayerID%3D11767%26PageTypeID%3D2%26PageID%3D5434"
+      },
+      {
+        "text": "Share on LinkedIn",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D726%26LayerID%3D11767%26PageTypeID%3D2%26PageID%3D5434"
+      },
+      {
+        "text": "Print",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Large images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Small images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "No images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Email Link",
+        "url": "mailto:?body=https%3a%2f%2fbeacon.schneidercorp.com%2fApplication.aspx%3fAppID%3d726%26LayerID%3d11767%26PageTypeID%3d2%26PageID%3d5434"
+      },
+      {
+        "text": "Search by Owner Name",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Search by Location Address",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Search by Parcel Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Search by Real Key / Account Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Search by Legal Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Search by Reprop Key",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Subscriber Access",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434&Q=580846927"
+      },
+      {
+        "text": "Log In",
+        "url": "https://beacon.schneidercorp.com/Account/Login?ReturnUrl=%2fApplication.aspx%3fAppID%3d726%26LayerID%3d11767%26PageTypeID%3d2%26PageID%3d5434"
+      },
+      {
+        "text": "Purchase Subscription",
+        "url": "https://beacon.schneidercorp.com/Account/Shop/SelectPackage?appIds=726&plan=0&returnUrl=https%3a%2f%2fbeacon.schneidercorp.com%2fApplication.aspx%3fAppID%3d726%26LayerID%3d11767%26PageTypeID%3d2%26PageID%3d5434&focus=true"
+      },
+      {
+        "text": "Contact Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "View full version\nOpens in dialog",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Last Data Upload: 11/29/2026, 11:08:12 AM",
+        "url": "https://beacon.schneidercorp.com/LastUpdated.aspx?BaseDoc=QuitmanCountyGA&AppID=726"
+      },
+      {
+        "text": "Agree",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      },
+      {
+        "text": "Disagree",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434#"
+      }
+    ],
+    "source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434",
+    "resolved_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=726&LayerID=11767&PageTypeID=2&PageID=5434",
+    "checked_at": "2026-11-29T23:06:01-05:00"
+  },
+  "Randolph": {
+    "title": "Beacon - Randolph County, GA - Search",
+    "owner_inputs": [],
+    "notices": [
+      "Log in or Sign up",
+      "This Search by Owner Name information is password protected.",
+      "This Search by Legal Information information is password protected.",
+      "Log In Purchase Subscription"
+    ],
+    "links": [
+      {
+        "text": "Skip to main content",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#maincontent"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Notifications",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Search Records",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044"
+      },
+      {
+        "text": "View Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=1&PageID=0"
+      },
+      {
+        "text": "Parcels\n             (active layer)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375"
+      },
+      {
+        "text": "Parcel Numbers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13394"
+      },
+      {
+        "text": "Address Numbers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13395"
+      },
+      {
+        "text": "Yearly Sales",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13396"
+      },
+      {
+        "text": "Roads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=15772"
+      },
+      {
+        "text": "USA Major Highways",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13399"
+      },
+      {
+        "text": "Railroads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13400"
+      },
+      {
+        "text": "City Limits",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=17588"
+      },
+      {
+        "text": "Streams and Rivers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=17589"
+      },
+      {
+        "text": "Lakes",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13403"
+      },
+      {
+        "text": "Flood Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13404"
+      },
+      {
+        "text": "Zoom",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6045"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6221"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=8539"
+      },
+      {
+        "text": "More",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6045"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6221"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=8539"
+      },
+      {
+        "text": "Login",
+        "url": "https://beacon.schneidercorp.com/Account/Login?ReturnUrl=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D804%26LayerID%3D13375%26PageTypeID%3D2%26PageID%3D6044"
+      },
+      {
+        "text": "Share on Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D804%26LayerID%3D13375%26PageTypeID%3D2%26PageID%3D6044"
+      },
+      {
+        "text": "Share on Twitter",
+        "url": "http://twitter.com/share?url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D804%26LayerID%3D13375%26PageTypeID%3D2%26PageID%3D6044"
+      },
+      {
+        "text": "Share on LinkedIn",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D804%26LayerID%3D13375%26PageTypeID%3D2%26PageID%3D6044"
+      },
+      {
+        "text": "Print",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Large images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Small images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "No images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Email Link",
+        "url": "mailto:?body=https%3a%2f%2fbeacon.schneidercorp.com%2fApplication.aspx%3fAppID%3d804%26LayerID%3d13375%26PageTypeID%3d2%26PageID%3d6044"
+      },
+      {
+        "text": "Search by Location Address",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Search by Owner Name",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Search by Parcel Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Search by Legal Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Search by Real Key / Account Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Search by Reprop Key",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Subscriber Access",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044&Q=1783076783"
+      },
+      {
+        "text": "Log In",
+        "url": "https://beacon.schneidercorp.com/Account/Login?ReturnUrl=%2fApplication.aspx%3fAppID%3d804%26LayerID%3d13375%26PageTypeID%3d2%26PageID%3d6044"
+      },
+      {
+        "text": "Purchase Subscription",
+        "url": "https://beacon.schneidercorp.com/Account/Shop/SelectPackage?appIds=804&plan=0&returnUrl=https%3a%2f%2fbeacon.schneidercorp.com%2fApplication.aspx%3fAppID%3d804%26LayerID%3d13375%26PageTypeID%3d2%26PageID%3d6044&focus=true"
+      },
+      {
+        "text": "Contact Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "View full version\nOpens in dialog",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Last Data Upload: 11/27/2026, 10:20:35 PM",
+        "url": "https://beacon.schneidercorp.com/LastUpdated.aspx?BaseDoc=RandolphCountyGA&AppID=804"
+      },
+      {
+        "text": "Agree",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      },
+      {
+        "text": "Disagree",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044#"
+      }
+    ],
+    "source_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044",
+    "resolved_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=804&LayerID=13375&PageTypeID=2&PageID=6044",
+    "checked_at": "2026-11-29T23:06:03-05:00"
+  },
+  "Taliaferro": {
+    "title": "qPublic - Taliaferro County, GA - Search",
+    "owner_inputs": [],
+    "notices": [
+      "Log in or Sign up",
+      "This Search by Owner Name information is password protected.",
+      "This Search by Legal Information information is password protected.",
+      "Log In Purchase Subscription"
+    ],
+    "links": [
+      {
+        "text": "Skip to main content",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#maincontent"
+      },
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/"
+      },
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/"
+      },
+      {
+        "text": "Notifications",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "",
+        "url": "https://qpublic.schneidercorp.com/"
+      },
+      {
+        "text": "Layers",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Layers",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Search Records",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765"
+      },
+      {
+        "text": "View Map",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=1&PageID=0"
+      },
+      {
+        "text": "Parcels\n             (active layer)",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839"
+      },
+      {
+        "text": "Yearly Sales",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14357"
+      },
+      {
+        "text": "Roads",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14358"
+      },
+      {
+        "text": "USA Major Highways",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14359"
+      },
+      {
+        "text": "Railroads",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14360"
+      },
+      {
+        "text": "Soil Types",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=31491"
+      },
+      {
+        "text": "Streams and Rivers",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=17586"
+      },
+      {
+        "text": "Lakes",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14364"
+      },
+      {
+        "text": "Flood Map",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=14365"
+      },
+      {
+        "text": "Zoom",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Map",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5766"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=6218"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5931"
+      },
+      {
+        "text": "Field Definitions",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=16&PageID=6387"
+      },
+      {
+        "text": "More",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Map",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5766"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=6218"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5931"
+      },
+      {
+        "text": "Field Definitions",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=16&PageID=6387"
+      },
+      {
+        "text": "Login",
+        "url": "https://qpublic.schneidercorp.com/Account/Login?ReturnUrl=https%3A%2F%2Fqpublic.schneidercorp.com%2FApplication.aspx%3FAppID%3D798%26LayerID%3D11839%26PageTypeID%3D2%26PageID%3D5765"
+      },
+      {
+        "text": "Share on Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fqpublic.schneidercorp.com%2FApplication.aspx%3FAppID%3D798%26LayerID%3D11839%26PageTypeID%3D2%26PageID%3D5765"
+      },
+      {
+        "text": "Share on Twitter",
+        "url": "http://twitter.com/share?url=https%3A%2F%2Fqpublic.schneidercorp.com%2FApplication.aspx%3FAppID%3D798%26LayerID%3D11839%26PageTypeID%3D2%26PageID%3D5765"
+      },
+      {
+        "text": "Share on LinkedIn",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fqpublic.schneidercorp.com%2FApplication.aspx%3FAppID%3D798%26LayerID%3D11839%26PageTypeID%3D2%26PageID%3D5765"
+      },
+      {
+        "text": "Print",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Large images",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Small images",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "No images",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Email Link",
+        "url": "mailto:?body=https%3a%2f%2fqpublic.schneidercorp.com%2fApplication.aspx%3fAppID%3d798%26LayerID%3d11839%26PageTypeID%3d2%26PageID%3d5765"
+      },
+      {
+        "text": "Search by Owner Name",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Search by Location Address",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Search by Parcel Number",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Search by Legal Information",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Search by Real Key / Account Number",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Search by Reprop Key",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Subscriber Access",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765&Q=623991594"
+      },
+      {
+        "text": "Log In",
+        "url": "https://qpublic.schneidercorp.com/Account/Login?ReturnUrl=%2fApplication.aspx%3fAppID%3d798%26LayerID%3d11839%26PageTypeID%3d2%26PageID%3d5765"
+      },
+      {
+        "text": "Purchase Subscription",
+        "url": "https://qpublic.schneidercorp.com/Account/Shop/SelectPackage?appIds=798&plan=0&returnUrl=https%3a%2f%2fqpublic.schneidercorp.com%2fApplication.aspx%3fAppID%3d798%26LayerID%3d11839%26PageTypeID%3d2%26PageID%3d5765&focus=true"
+      },
+      {
+        "text": "Contact Information",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "View full version\nOpens in dialog",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Last Data Upload: 11/29/2026, 11:08:17 AM",
+        "url": "https://qpublic.schneidercorp.com/LastUpdated.aspx?BaseDoc=TaliaferroCountyGA&AppID=798"
+      },
+      {
+        "text": "Agree",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      },
+      {
+        "text": "Disagree",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765#"
+      }
+    ],
+    "source_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765",
+    "resolved_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=798&LayerID=11839&PageTypeID=2&PageID=5765",
+    "checked_at": "2026-11-29T23:06:05-05:00"
+  },
+  "Liberty": {
+    "title": "PARCEL DATA SEARCH | LIBERTY COUNTY GEORGIA",
+    "owner_inputs": [],
+    "notices": [
+      "qPublic provides websites for approximately 140 Counties in the state of GA. We are currently not under contract with this county. At this time we have to charge a nominal fee to make and keep this website current and operational, making the data available via our robust search applications on a subscription basis. No warranties, expressed or implied are provided for the data herein, its use or interpretation. The assessment information is from the last certified tax roll. All data is subject to change."
+    ],
+    "links": [
+      {
+        "text": "Enter",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=989&LayerID=20166&PageTypeID=2&PageID=8770"
+      }
+    ],
+    "source_url": "https://qpublic.net/ga/liberty/",
+    "resolved_url": "https://qpublic.net/ga/liberty/",
+    "checked_at": "2026-11-29T23:06:07-05:00",
+    "search_observation": {
+      "source_url": "https://qpublic.net/ga/liberty/",
+      "search_url": "https://beacon.schneidercorp.com/Application.aspx?AppID=989&LayerID=20166&PageTypeID=2&PageID=8770",
+      "resolved_url": "https://beacon.schneidercorp.com/portal/989/20166/8770",
+      "title": "Beacon - Liberty County, GA - Search",
+      "owner_inputs": [],
+      "notices": [
+        "This Search by Owner Name information is password protected.",
+        "This Search by Legal Information information is password protected.",
+        "Log In Purchase Subscription",
+        "qPublic provides websites for approximately 140 Counties in the state of GA. We are currently not under contract with this county. At this time we have to charge a nominal fee to make and keep this website current and operational, making the data available via our robust search applications on a subscription basis. No warranties, expressed or implied are provided for the data herein, its use or interpretation. The assessment information is from the last certified tax roll. All data is subject to change."
+      ],
+      "checked_at": "2026-11-29T23:07:57-05:00"
+    }
+  }
+}

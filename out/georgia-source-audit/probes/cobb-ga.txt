@@ -1,0 +1,21 @@
+[probe] county: Cobb County, GA (cobb-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=1051&LayerID=23951&PageTypeID=2&PageID=9967&preview=756948
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 2000 parcel(s) (1 page(s))
+   01000300340  |  SMITH ABRAHAM & ZENG HAIZHU  |  4613 CHATTAHOOCHEE XING
+   01001100240  |  SMITH DONALD ANDERSON & LESLIE ROSETTA  |  4428 DUNMORE RD
+   01001300820  |  SMITH MEGHAN & JABAR  |  4550 EASTWOOD TRL NE
+[probe] detail '01000300340' -> 5236B text, extracted:
+   owners       : SMITH ABRAHAM & ZENG HAIZHU
+   address      : Not shown on site
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Cobb County, GA

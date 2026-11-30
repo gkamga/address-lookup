@@ -1,0 +1,21 @@
+[probe] county: Hart County, GA (hart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 226 parcel(s) (1 page(s))
+   C05 020 002  |  SMITH NATHAN  |  2693 OLD BOWERSVILLE RD
+   C07D 051 004  |  SMITH RENEE & CEDRICK SMITH  |  242 WOODLAND HILLS DR
+   C07D 051 005  |  SMITH RENEE & CEDRICK SMITH  |  WOODLAND HILL DR
+[probe] detail 'C05 020 002' -> 2948B text, extracted:
+   owners       : SMITH NATHAN
+   address      : 2693 OLD BOWERSVILLE RD
+   city/state   : CANON, GA
+   zip          : 30520
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Hart County, GA

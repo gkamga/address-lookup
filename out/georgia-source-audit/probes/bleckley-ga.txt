@@ -1,0 +1,21 @@
+[probe] county: Bleckley County, GA (bleckley-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BleckleyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 195 parcel(s) (1 page(s))
+   A09 019  |  SMITH WILLIE, RALPH, GEORGE & MORRIS % WILLIE SMITH  |  111 NORTH AVE
+   A13 050  |  SMITH JAMES H ESTATE C/O BRYJAY PROPERTIES LLC  |  OAK ST
+   A14 061  |  SMITH TONY E DR  |  FIRST ST
+[probe] detail 'A09 019' -> 3064B text, extracted:
+   owners       : SMITH WILLIE, RALPH, GEORGE & MORRIS
+   address      : 111 NORTH AVE
+   city/state   : CORDELE, GA
+   zip          : 31015
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bleckley County, GA

@@ -1,0 +1,35 @@
+{
+  "effingham-ga": {
+    "records": 1,
+    "owners": [
+      "SMITH DAVID E AND TRICIA M"
+    ],
+    "address": "176 PRYOR RD",
+    "city": "NEWINGTON",
+    "state": "GA",
+    "zip_code": "30446",
+    "results": "out/registry-validation-effingham-ga/results.csv"
+  },
+  "gilmer-ga": {
+    "records": 1,
+    "owners": [
+      "SMITH FAMILY REVOCABLE TRUST"
+    ],
+    "address": "168 LOGAN ST",
+    "city": "ELLIJAY",
+    "state": "GA",
+    "zip_code": "30540",
+    "results": "out/registry-validation-gilmer-ga/results.csv"
+  },
+  "whitfield-ga": {
+    "records": 1,
+    "owners": [
+      "SMITH ROY"
+    ],
+    "address": "4523 SHELBY DR",
+    "city": "DALTON",
+    "state": "GA",
+    "zip_code": "30721",
+    "results": "out/registry-validation-whitfield-ga/results.csv"
+  }
+}

@@ -1,0 +1,21 @@
+[probe] county: Haralson County, GA (haralson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 363 parcel(s) (1 page(s))
+   0012 0006  |  HULSEY HAROLD & REBECCA LIFE ESTATE C/O SMITH TAMMY A & HULSEY SHANE  |  4399 STEADMAN RD
+   0012 0013B  |  SMITH DAVID R  |  4064 STEADMAN RD
+   0012 0022  |  SMITH TAMMY A & HULSEY SHANE  |  1415 CROSSROADS CH RD
+[probe] detail '0012 0006' -> 3985B text, extracted:
+   owners       : HULSEY HAROLD & REBECCA LIFE ESTATE
+   address      : 4399 STEADMAN RD
+   city/state   : TALLAPOOSA, GA
+   zip          : 30176
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Haralson County, GA

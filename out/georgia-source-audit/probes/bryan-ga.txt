@@ -1,0 +1,21 @@
+[probe] county: Bryan County, GA (bryan-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 317 parcel(s) (1 page(s))
+   002 060  |  SMITH WILLIAM KELLY & SMITH RUTH ANN  |  7636 W HWY 280
+   006 001 02  |  SMITH JUANITA & GEIGER FERMAN  |  LILY GEIGER RD
+   010 004  |  SMITH WYMAN & TERESA  |  230 ELI RD
+[probe] detail '002 060' -> 4154B text, extracted:
+   owners       : SMITH WILLIAM KELLY & SMITH RUTH ANN
+   address      : 7636 W HWY 280
+   city/state   : PEMBROKE, GA
+   zip          : 31321
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bryan County, GA

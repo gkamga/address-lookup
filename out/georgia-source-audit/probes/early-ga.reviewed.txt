@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Early County, GA (early-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=2&PageID=5489
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 222 parcel(s) (1 page(s))
+   0015 008  |  NANCE MARY JANE SMITH  |  4658 HIGHWAY 216
+   0041 023  |  SMITH DORSEY H  |  8786 HIGHWAY 200
+   0053 016  |  SMITH KERRY W  |  1991 COOPER LP
+[probe] detail '0015 008' -> 3309B text, extracted:
+   owners       : NANCE MARY JANE SMITH
+   address      : 4658 HIGHWAY 216
+   city/state   : JACKSONVILLE, FL
+   zip          : 32256
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Early County, GA

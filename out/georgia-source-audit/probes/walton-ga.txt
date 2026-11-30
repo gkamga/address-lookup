@@ -1,0 +1,21 @@
+[probe] county: Walton County, GA (walton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 610 parcel(s) (1 page(s))
+   C0020048  |  SMITH MARTIN J SR & SMITH YVONNE G  |  3785 SUNNY HILL DR
+   C0020055  |  MYERS DARLENE SMITH & MYERS MARK  |  3855 SUNNY HILL DR
+   C0060025  |  SMITH KENNETH H  |  4229 MCCULLERS RD
+[probe] detail 'C0020048' -> 3402B text, extracted:
+   owners       : SMITH MARTIN J SR &
+   address      : 3785 SUNNY HILL DR
+   city/state   : LOGANVILLE, GA
+   zip          : 30052
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Walton County, GA

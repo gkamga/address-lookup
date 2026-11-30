@@ -1,0 +1,21 @@
+[probe] county: Lumpkin County, GA (lumpkin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=991&LayerID=20168&PageTypeID=2&PageID=8780
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 122 parcel(s) (1 page(s))
+   002 030  |  JOHNSON CHRISTOPHER L  |  1897 NIMBLEWILL GAP ROAD
+   004 063  |  GRIZZLE DENNIS R & JOHNSON KIMBERLY P  |  190 MOUNTAIN POINTE DRIVE
+   009 021  |  JOHNSON SHARON G & MICHAEL A  |  1355 NIMBLEWILL CHURCH ROAD
+[probe] detail '002 030' -> 4462B text, extracted:
+   owners       : JOHNSON CHRISTOPHER L
+   address      : 1897 NIMBLEWILL GAP ROAD
+   city/state   : DAHLONEGA, GA
+   zip          : 30533
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lumpkin County, GA

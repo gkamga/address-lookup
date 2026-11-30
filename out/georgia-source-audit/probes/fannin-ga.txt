@@ -1,0 +1,21 @@
+[probe] county: Fannin County, GA (fannin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=FanninCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 267 parcel(s) (1 page(s))
+   0001 03C18A  |  SMITH BRANDON G & KRISTI A  |  BROWNS MILL RIDGE
+   0001 03C19  |  SMITH BRANDON G & KRISTI A  |  452 BROWNS MILL MOUNTAIN
+   0002 01314  |  SMITH THOMAS A & JUDY M  |  COOPER S CRK RD/COBBLERS
+[probe] detail '0001 03C18A' -> 2645B text, extracted:
+   owners       : SMITH BRANDON G & KRISTI A
+   address      : BROWNS MILL RIDGE
+   city/state   : ATHENS, GA
+   zip          : 30606
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Fannin County, GA

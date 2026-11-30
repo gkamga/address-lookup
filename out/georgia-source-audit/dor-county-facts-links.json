@@ -1,0 +1,296 @@
+{
+  "Coffee": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-coffee",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  },
+  "DeKalb": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-dekalb",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  },
+  "Fayette": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-fayette",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  },
+  "Liberty": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-liberty",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  },
+  "Muscogee": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-muscogee",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  },
+  "Whitfield": {
+    "url": "https://dor.georgia.gov/county-property-tax-facts-whitfield",
+    "links": [
+      {
+        "url": "https://dor.georgia.gov/local-government-services/central-assessment",
+        "text": "              Central Assessment\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "              Property Tax\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property",
+        "text": "              Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/how-do-i-search-unclaimed-property",
+        "text": "              Search for Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/holder-reporting",
+        "text": "              Report Unclaimed Property\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/unclaimed-property-program/unclaimed-property-faqs-and-other-resources",
+        "text": "              Unclaimed Property FAQs\n            "
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "Property tax returns"
+      },
+      {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "text": "homestead exemptions"
+      },
+      {
+        "url": "https://dor.georgia.gov/local-government-services/filing-property-tax-georgia",
+        "text": "taxes are collected"
+      },
+      {
+        "url": "https://dor.georgia.gov/filing-property-tax-appeal",
+        "text": "filing a property tax\u00a0appeal"
+      },
+      {
+        "url": "https://dor.georgia.gov/county-property-tax-facts",
+        "text": "Want to find more County Property Tax Facts?"
+      }
+    ]
+  }
+}

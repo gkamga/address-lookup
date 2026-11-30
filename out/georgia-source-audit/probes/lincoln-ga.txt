@@ -1,0 +1,21 @@
+[probe] county: Lincoln County, GA (lincoln-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 119 parcel(s) (1 page(s))
+   01A 059  |  Smith Coreen E & Rose-Green Carl  |  LBK Cr
+   01A 100  |  Smith Carolyn Pervis & Shugart Deborah Renee- Trustees  |  LBK Cir
+   01A 107  |  Scott Curtis Smith & Goodwin Dana M  |  LBK Cir
+[probe] detail '01A 059' -> 2461B text, extracted:
+   owners       : Smith Coreen E &
+   address      : LBK Cr
+   city/state   : Royal Palm Beach, FL
+   zip          : 33411
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lincoln County, GA

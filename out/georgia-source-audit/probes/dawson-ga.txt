@@ -1,0 +1,21 @@
+[probe] county: Dawson County, GA (dawson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DawsonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 172 parcel(s) (1 page(s))
+   001 003 001  |  BLUE MOUNTAIN GEORGIA LLC C/O SEAN SMITH  |  1851 OLD BURNT MTN RD
+   001 003 002  |  BLUE MOUNTAIN GEORGIA LLC C/O SEAN SMITH  |  OLD BURNT MTN RD
+   015 075  |  SMITH ROBERTA L & KELLY W  |  74 STRAWBERRY WAY
+[probe] detail '001 003 001' -> 2803B text, extracted:
+   owners       : BLUE MOUNTAIN GEORGIA LLC
+   address      : 1851 OLD BURNT MTN RD
+   city/state   : JUPITER, FL
+   zip          : 33469-3511
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Dawson County, GA

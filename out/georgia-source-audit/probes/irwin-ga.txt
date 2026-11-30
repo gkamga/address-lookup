@@ -1,0 +1,21 @@
+[probe] county: Irwin County, GA (irwin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=IrwinCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 94 parcel(s) (1 page(s))
+   0001 0023  |  SMITH MORRIS A. & PAMELA JEAN  |  9414 WATERLOO REBECCA HWY
+   0008 0003  |  SMITH ALICIA  |  370 EISENHOWER RD
+   0008 000300A  |  SMITH JAMES ENTERPRISES INC ALICIA SMITH 1/2 INT  |  EISENHOWER RD
+[probe] detail '0001 0023' -> 2990B text, extracted:
+   owners       : SMITH MORRIS A. & PAMELA JEAN
+   address      : 9414 WATERLOO REBECCA HWY
+   city/state   : SYCAMORE, GA
+   zip          : 31790
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Irwin County, GA

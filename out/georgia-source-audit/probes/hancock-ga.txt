@@ -1,0 +1,21 @@
+[probe] county: Hancock County, GA (hancock-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HancockCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 139 parcel(s) (1 page(s))
+   001D 045  |  SMITH LARRY T  |  275 JENKINS POINT RD
+   001D 053  |  SMITH ROBERT W III & ANGELA O  |  71 JENKINS POINT RD
+   001D 060  |  SMITH PEGGY C (LIFE ESTATE)  |  4062 BIG WATER EAST RD
+[probe] detail '001D 045' -> 2531B text, extracted:
+   owners       : SMITH LARRY T
+   address      : 275 JENKINS POINT RD
+   city/state   : SANDERSVILLE, GA
+   zip          : 31082
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Hancock County, GA

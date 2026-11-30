@@ -1,0 +1,21 @@
+[probe] county: Dodge County, GA (dodge-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DodgeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 294 parcel(s) (1 page(s))
+   003 011  |  SMITH CAROLYN FAYE  |  TOWER ST
+   007 021A  |  HOWELL MARLI SMITH  |  
+   008 001  |  SMITH TAYLOR RAY & BRITTNEY LYNN  |  
+[probe] detail '003 011' -> 2445B text, extracted:
+   owners       : SMITH CAROLYN FAYE
+   address      : TOWER ST
+   city/state   : STATESBORO, GA
+   zip          : 30458
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dodge County, GA

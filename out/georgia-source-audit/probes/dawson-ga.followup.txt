@@ -1,0 +1,21 @@
+[probe] county: Dawson County, GA (dawson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=676&LayerID=11636&PageTypeID=2&PageID=5340
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 84 parcel(s) (1 page(s))
+   008 002 002  |  JOHNSON SHARON C & HENRY P  |  HWY 52
+   015 047  |  JOHNSON FAMILY TRUST  |  1330 DEER RUN RIDGE
+   015B 088  |  JOHNSON RODNEY A & CHRISTINE M SHIRREFFS  |  1282 WILD TURKEY BLUFF
+[probe] detail '008 002 002' -> 2526B text, extracted:
+   owners       : JOHNSON SHARON C & HENRY P
+   address      : HWY 52
+   city/state   : DAWSONVILLE, GA
+   zip          : 30534
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dawson County, GA

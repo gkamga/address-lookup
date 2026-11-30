@@ -1,0 +1,21 @@
+[probe] county: Paulding County, GA (paulding-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PauldingCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Koffi'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Koffi' -> 5 parcel(s) (1 page(s))
+   031.3.4.055.0000  |  KOFFI MAWUENA KOFFI REBECCA  |  297 RIVERCLUB RD
+   035.1.3.002.0000  |  GNRONFOUN KOFFI  |  573 REMINGTON LN
+   083.4.2.062.0000  |  AMEGADJE KOFFI  |  581 SWEET BAY LN
+[probe] detail '031.3.4.055.0000' -> 3809B text, extracted:
+   owners       : KOFFI MAWUENA; KOFFI REBECCA
+   address      : 297 RIVERCLUB RD
+   city/state   : ACWORTH, GA
+   zip          : 30101
+   subdivision  : THE CREEK AT ARTHUR HILLS PHS 2 U B
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Paulding County, GA

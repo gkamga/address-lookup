@@ -1,0 +1,21 @@
+[probe] county: Floyd County, GA (floyd-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=802&LayerID=13374&PageTypeID=2&PageID=6037
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   A14 010  |  SMITH WILLIAM H & LYNN W SMITH  |  OLD ALABAMA HWY
+   B14 004  |  SMITH TRACI  |  1627 OLD RIVER RD
+   B14 033A  |  SMITH TERESA LANETTE & JAMES EDWARD SMIT  |  517 FOSTERS BEND RD SW
+[probe] detail 'A14 010' -> 4068B text, extracted:
+   owners       : SMITH WILLIAM H & LYNN W SMITH
+   address      : OLD ALABAMA HWY
+   city/state   : ROCKMART, GA
+   zip          : 30153-4219
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Floyd County, GA

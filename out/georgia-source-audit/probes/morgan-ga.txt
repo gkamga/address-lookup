@@ -1,0 +1,21 @@
+[probe] county: Morgan County, GA (morgan-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 198 parcel(s) (1 page(s))
+   001 048  |  SMITH BRIAN C & NOLIA F.M. SMITH  |  1141 RIVERBANKS RD
+   002 046 C  |  SMITH ALAN ROGERS & ALLISON ELAIN EVETTS SMITH  |  REHOBOTH RD
+   003 066 A  |  SMITH JAMES S & CONNIE A SMITH  |  1110 LAUNIUS RD
+[probe] detail '001 048' -> 4264B text, extracted:
+   owners       : SMITH BRIAN C &
+   address      : 1141 RIVERBANKS RD
+   city/state   : BISHOP, GA
+   zip          : 30621
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Morgan County, GA

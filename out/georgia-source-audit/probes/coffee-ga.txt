@@ -1,0 +1,21 @@
+[probe] county: Coffee County, GA (coffee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=737&LayerID=11775&PageTypeID=2&PageID=5474
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0005 001A  |  SMITH EDWARD DARRELL JR & PAIGE K  |  COUNTY LINE RD
+   0005 001AB  |  SMITH EDWARD DARRELL JR & PAIGE KRISTEN  |  7731 COUNTY LINE RD
+   0006 002AB  |  SMITH EDWARD DARRELL JR & PAIGE KRISTEN  |  COUNTY LINE RD
+[probe] detail '0005 001A' -> 2423B text, extracted:
+   owners       : SMITH EDWARD DARRELL JR & PAIGE K
+   address      : COUNTY LINE RD
+   city/state   : WRAY, GA
+   zip          : 31798
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Coffee County, GA

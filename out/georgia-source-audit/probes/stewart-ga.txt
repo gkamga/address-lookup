@@ -1,0 +1,21 @@
+[probe] county: Stewart County, GA (stewart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 26 parcel(s) (1 page(s))
+   036 004  |  SMITH LESLIE D & HAROLD M  |  
+   040 018  |  SMITH G ANSLEY & WILLIAM C WEST III  |  491 PHILADELPHIA CHURCH RD
+   044 015C  |  SMITH GORDON  |  427 HITCHITEE CREEK RD
+[probe] detail '040 018' -> 3068B text, extracted:
+   owners       : SMITH G ANSLEY &
+   address      : 491 PHILADELPHIA CHURCH RD
+   city/state   : CAMILLA, GA
+   zip          : 31730
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Stewart County, GA

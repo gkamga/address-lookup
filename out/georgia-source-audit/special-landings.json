@@ -1,0 +1,346 @@
+[
+  {
+    "county": "Bryan",
+    "requested_url": "https://qpublic.net/ga/bryan/",
+    "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634",
+    "status": 200,
+    "title": "Beacon - Bryan County, GA - Search",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#maincontent"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Notifications",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "",
+        "url": "https://beacon.schneidercorp.com/"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Layers",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Search Records",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634"
+      },
+      {
+        "text": "View Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=1&PageID=0"
+      },
+      {
+        "text": "Parcels\n             (active layer)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303"
+      },
+      {
+        "text": "Previous Parcels",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=36436"
+      },
+      {
+        "text": "Yearly Sales",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12219"
+      },
+      {
+        "text": "Roads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12220"
+      },
+      {
+        "text": "USA Major Highways",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12221"
+      },
+      {
+        "text": "Railroads",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12222"
+      },
+      {
+        "text": "Fort Stewart",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=15373"
+      },
+      {
+        "text": "Streams and Rivers: \n            Streams and Rivers (Small)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12224"
+      },
+      {
+        "text": "Streams and Rivers: \n            Streams and Rivers (Large)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12225"
+      },
+      {
+        "text": "Lakes",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=12226"
+      },
+      {
+        "text": "Flood Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=24279"
+      },
+      {
+        "text": "Zoom",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=5308"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=6102"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=5826"
+      },
+      {
+        "text": "Home",
+        "url": "http://qpublic.net/ga/bryan"
+      },
+      {
+        "text": "More",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Map",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=1"
+      },
+      {
+        "text": "Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634"
+      },
+      {
+        "text": "Sales Search",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=5308"
+      },
+      {
+        "text": "Sales List",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=6102"
+      },
+      {
+        "text": "Tax Estimator",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=5826"
+      },
+      {
+        "text": "Home",
+        "url": "http://qpublic.net/ga/bryan"
+      },
+      {
+        "text": "Login",
+        "url": "https://beacon.schneidercorp.com/Account/Login?ReturnUrl=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D639%26LayerID%3D11303%26PageTypeID%3D2%26PageID%3D4634"
+      },
+      {
+        "text": "Share on Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D639%26LayerID%3D11303%26PageTypeID%3D2%26PageID%3D4634"
+      },
+      {
+        "text": "Share on Twitter",
+        "url": "http://twitter.com/share?url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D639%26LayerID%3D11303%26PageTypeID%3D2%26PageID%3D4634"
+      },
+      {
+        "text": "Share on LinkedIn",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fbeacon.schneidercorp.com%2FApplication.aspx%3FAppID%3D639%26LayerID%3D11303%26PageTypeID%3D2%26PageID%3D4634"
+      },
+      {
+        "text": "Print",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Large images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Small images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "No images",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "Email Link",
+        "url": "mailto:?body=https%3a%2f%2fbeacon.schneidercorp.com%2fApplication.aspx%3fAppID%3d639%26LayerID%3d11303%26PageTypeID%3d2%26PageID%3d4634"
+      },
+      {
+        "text": "Untitled Section",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Owner Name",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Location Address",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Parcel Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Real Key / Account Number",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Legal Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Search by Reprop Key",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634&Q=630356331"
+      },
+      {
+        "text": "Contact Information",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "www.bryancountyga.gov\nopens in a new tab",
+        "url": "http://www.bryancountyga.org/government/departments-h-z/tax-assessor/board-of-assessor-s"
+      },
+      {
+        "text": "View full version\nOpens in dialog",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=639&LayerID=11303&PageTypeID=2&PageID=4634#"
+      },
+      {
+        "text": "User Privacy Policy",
+        "url": "https://www.schneidergis.com/privacypolicy"
+      },
+      {
+        "text": "GDPR Privacy Notice",
+        "url": "https://www.schneidergis.com/gdprprivacynotice"
+      },
+      {
+        "text": "Last Data Upload: 11/28/2026, 2:25:10 AM",
+        "url": "https://beacon.schneidercorp.com/LastUpdated.aspx?BaseDoc=BryanCountyGA&AppID=639"
+      },
+      {
+        "text": "",
+        "url": "https://www.facebook.com/schneidergeospatial"
+      },
+      {
+        "text": "",
+        "url": "https://www.twitter.com/gisschneider"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/schneider-geospatial/"
+      },
+      {
+        "text": "",
+        "url": "http://schneidergis.com/"
+      },
+      {
+        "text": "",
+        "url": "http://schneidergis.com/"
+      }
+    ]
+  },
+  {
+    "county": "Fulton",
+    "requested_url": "https://fultonassessor.org/",
+    "url": "https://fultonassessor.org/",
+    "status": 403,
+    "title": "Fulton County Board of Assessors \u2013 Official Website of Fulton County, GA Board of Assessors",
+    "links": [
+      {
+        "text": "PROPERTY SEARCH\nBeacon Icon",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=FultonCountyGA&PageType=Search"
+      }
+    ]
+  },
+  {
+    "county": "Cobb",
+    "requested_url": "https://cobbassessor.org/",
+    "url": "https://assessor.cobbcounty.gov/",
+    "status": 403,
+    "title": "Cobb County Board of Tax Assessors \u2013 Official Website of the Cobb County, GA Board of Tax Assessors",
+    "links": [
+      {
+        "text": "REDACTION",
+        "url": "https://assessor.cobbcounty.gov/request-for-redaction-from-cobb-county-board-of-tax-assessors/"
+      },
+      {
+        "text": "REAL PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1051&LayerID=23951&PageTypeID=2&PageID=9967&preview=756948"
+      },
+      {
+        "text": "PERSONAL PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1051&LayerID=23951&PageTypeID=2&PageID=9967&preview=756948"
+      },
+      {
+        "text": "Beacon Icon\n PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1051&LayerID=23951&PageTypeID=2&PageID=9967&preview=756948"
+      },
+      {
+        "text": "Chevron-up Icon\n UPCOMING PROPERTY VISITS",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1051&LayerID=23951&PageTypeID=2&PageID=10026"
+      },
+      {
+        "text": "cobbtaxassessor@cobbcounty.gov",
+        "url": "mailto:cobbtaxassessor@cobbcounty.gov"
+      },
+      {
+        "text": "",
+        "url": "https://www.cobbcounty.gov/tax-assessors-office"
+      },
+      {
+        "text": "",
+        "url": "https://www.cobbcounty.gov/tax-assessors-office"
+      },
+      {
+        "text": "Cobb County Careers",
+        "url": "https://www.governmentjobs.com/careers/cobbcounty?keywords=tax%20assessor"
+      },
+      {
+        "text": "View Details",
+        "url": "https://assessor.cobbcounty.gov/event/board-of-tax-assessors-meeting-75/"
+      }
+    ]
+  },
+  {
+    "county": "Gilmer",
+    "requested_url": "https://www.gilmerassessors.com/",
+    "url": "https://gilmerassessors.com/",
+    "status": 403,
+    "title": "Gilmer County Board of Tax Assessors",
+    "links": [
+      {
+        "text": "REAL PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GilmerCountyGA&Layer=Parcels&PageType=Search"
+      },
+      {
+        "text": "PERSONAL PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=672&LayerID=27291&PageTypeID=2&PageID=11101"
+      },
+      {
+        "text": "Beacon Icon\n PROPERTY SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?App=GilmerCountyGA&Layer=Parcels&PageType=Search"
+      },
+      {
+        "text": "Beacon Icon\n SALES SEARCH",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=672&LayerID=11357&PageTypeID=2&PageID=5330"
+      },
+      {
+        "text": "Calculator Icon\n TAX ESTIMATOR",
+        "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=672&LayerID=11357&PageTypeID=2&PageID=5837"
+      }
+    ]
+  }
+]

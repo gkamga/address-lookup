@@ -1,0 +1,21 @@
+[probe] county: Newton County, GA (newton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=NewtonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 721 parcel(s) (1 page(s))
+   0001000000054000  |  SMITH STEPHANIE & JASON  |  VALLEY VIEW RD
+   0001000000063000  |  GARDNER TIMOTHY S & LINDSAY SMITH  |  392 BUCKINGHAM DR
+   0002000000063000  |  HARRIS LOUISE & SMITH BRIGITTE MAYBANK  |  330 BUTLER BRIDGE RD
+[probe] detail '0001000000054000' -> 2603B text, extracted:
+   owners       : SMITH STEPHANIE & JASON
+   address      : VALLEY VIEW RD
+   city/state   : COVINGTON, GA
+   zip          : 30016
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Newton County, GA

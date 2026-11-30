@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Stewart County, GA (stewart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 26 parcel(s) (1 page(s))
+   044 015C  |  SMITH GORDON  |  427 HITCHITEE CREEK RD
+   058 034 02  |  SMITH WALTER PO BOX 344  |  100 PARKER RD
+   063 012 01  |  SMITH DONALD A  |  740 GA HWY 520
+[probe] detail '044 015C' -> 2667B text, extracted:
+   owners       : SMITH GORDON
+   address      : 427 HITCHITEE CREEK RD
+   city/state   : CUSSETA, GA
+   zip          : 31805
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Stewart County, GA

@@ -1,0 +1,21 @@
+[probe] county: Bacon County, GA (bacon-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 113 parcel(s) (1 page(s))
+   001 070006  |  Sherry Ann S Dyal Phillip W Henriott & Tommy Ray Smith  |  398 HAYESTOWN RD
+   003 021004  |  Tommy R Smith  |  197 CAMPGROUND CHURCH RD
+   003 021007  |  Tommy Smith & Sherrie Smith Dyal  |  POMPANO RD
+[probe] detail '001 070006' -> 3062B text, extracted:
+   owners       : Sherry Ann S Dyal
+   address      : 398 HAYESTOWN RD
+   city/state   : Alma, GA
+   zip          : 31510
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Bacon County, GA

@@ -1,0 +1,21 @@
+[probe] county: Baldwin County, GA (baldwin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 328 parcel(s) (1 page(s))
+   009 002G  |  JOHNSON JOE ANN T  |  233 KITCHENS RD
+   016 008  |  JOHNSON LIZZIE H  |  147 HITCHCOCK RD
+   016 016D  |  HITCHCOCK DOROTHY B & JOHNSON SHELIA P SIMMONS ROBERT L  |  115 HITCHCOCK RD
+[probe] detail '009 002G' -> 3175B text, extracted:
+   owners       : JOHNSON JOE ANN T; 3020 ABELIA DR; AUGUSTA GA 30906; Owner Info Last Updated 10/28/2025; January 1, 2026 OwnerJOHNSON JOE ANN T; Land; DescriptionSoil ProductivityAcresBase SizeBase RateIncr / decrTotal Land-Value; PRIMARY SITE10.670.5150007500 / 15000$10,530; Accessory Information; Card 1; DescriptionYear BuiltDimensions/UnitsIdentical UnitsValue
+   address      : 233 KITCHENS RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Baldwin County, GA

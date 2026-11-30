@@ -1,0 +1,21 @@
+[probe] county: Talbot County, GA (talbot-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TalbotCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 101 parcel(s) (1 page(s))
+   005 00348  |  SMITH ANGELA B & ETAL MICHAEL SMITH  |  7338 COLUMBUS HWY
+   005 00528 D02A  |  SMITHWICK STEVEN BLAKE  |  HARTDALE DR
+   005 00528 J  |  SMITHWICK STEVEN S  |  528 WAVERLY HALL ROAD
+[probe] detail '005 00348' -> 4292B text, extracted:
+   owners       : If an ownership transfer took place after January 1, the owner showing below reflects information for the upcoming year.All correspondence for the current year is only sent to the January 1 owner.; SMITH ANGELA B & ETAL
+   address      : 7338 COLUMBUS HWY
+   city/state   : POWDER SPRINGS, GA
+   zip          : 30127
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Talbot County, GA

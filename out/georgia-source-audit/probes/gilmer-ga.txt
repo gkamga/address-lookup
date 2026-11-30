@@ -1,0 +1,21 @@
+[probe] county: Gilmer County, GA (gilmer-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GilmerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 332 parcel(s) (1 page(s))
+   10111 026  |  SMITH FAMILY REVOCABLE TRUST  |  168 LOGAN ST
+   10111 066B  |  TAMMY SMITH  |  307 SKYLINE DR
+   1065C 003  |  BEVERLY H SMITH  |  316 HANCOCK DR
+[probe] detail '10111 026' -> 5416B text, extracted:
+   owners       : SMITH FAMILY REVOCABLE TRUST
+   address      : 168 LOGAN ST
+   city/state   : ELLIJAY, GA
+   zip          : 30540
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Gilmer County, GA

@@ -1,0 +1,21 @@
+[probe] county: Fulton County, GA (fulton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=FultonCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 2000 parcel(s) (1 page(s))
+   06 0310 LL0532  |  SMITH KATHRIN MESKELL  |  3932 DAHLWINY CT
+   06 031000020042  |  KERWIT GRANT & SMITH SYDNEY  |  2665 BRAFFINGTON CT
+   06 031000020091  |  SMITH ELIZABETH C  |  2715 BRAFFINGTON CT
+[probe] detail '06 0310 LL0532' -> 5148B text, extracted:
+   owners       : SMITH KATHRIN MESKELL; Most Current Owner; SMITH KATHRIN MESKELL; 3932 DAHLWINY CT; SANDY SPRINGS GA 30350; Owner Info Last Updated 4/14/2025; Land; DescriptionLand TypeLand CodeSquare FeetAcres; PRIMARY SITES114,8100.3400; Total Acres:; 0.3400
+   address      : 3932 DAHLWINY CT SANDY SPRINGS
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Fulton County, GA

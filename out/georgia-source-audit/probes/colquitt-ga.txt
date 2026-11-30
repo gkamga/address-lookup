@@ -1,0 +1,21 @@
+[probe] county: Colquitt County, GA (colquitt-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ColquittCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 239 parcel(s) (1 page(s))
+   C001 009  |  SMITH ANGELA R  |  HARROD RD
+   C004 074  |  SMITH JOHN A  |  711 BRYAN RD
+   C004 074B  |  SMITH JOHN A  |  BRYAN RD
+[probe] detail 'C001 009' -> 2553B text, extracted:
+   owners       : SMITH ANGELA R
+   address      : HARROD RD
+   city/state   : MOULTRIE, GA
+   zip          : 33563
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Colquitt County, GA

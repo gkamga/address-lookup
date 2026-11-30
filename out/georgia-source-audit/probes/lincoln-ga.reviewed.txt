@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Lincoln County, GA (lincoln-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 119 parcel(s) (1 page(s))
+   05 015  |  Smith Richard O'Hara  |  1850 GILLS POINT Rd
+   05A 042  |  Smith Virginia P  |  1235 PISTOL CREEK Ext
+   10A 308  |  Smith Lia  |  1154 HARDWOOD Dr
+[probe] detail '05 015' -> 2586B text, extracted:
+   owners       : Smith Richard O'Hara
+   address      : 1850 GILLS POINT Rd
+   city/state   : MARTINEZ, GA
+   zip          : 30907
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lincoln County, GA

@@ -1,0 +1,21 @@
+[probe] county: Meriwether County, GA (meriwether-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MeriwetherCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 196 parcel(s) (1 page(s))
+   002 007  |  SMITH PEARL BROCK  |  412 PEARL SMITH RD
+   003 004  |  SMITH JONATHAN  |  1960 COUNTY LINE RD
+   004 015  |  SMITH ABIGAIL BRIANNE & ETAL  |  6382 LONE OAK RD
+[probe] detail '002 007' -> 2982B text, extracted:
+   owners       : SMITH PEARL BROCK
+   address      : 412 PEARL SMITH RD
+   city/state   : GRANTVILLE, GA
+   zip          : 30220
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Meriwether County, GA

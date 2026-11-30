@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Jefferson County, GA (jefferson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 334 parcel(s) (1 page(s))
+   0020 001  |  SMITH JORJA SKY  |  1659 HADDEN POND RD
+   0020 104  |  SMITH CHERYL LYNN PO BOX 5  |  10251 W HWY 88
+   0025 010  |  SMITH TAREN  |  8633 W HWY 24
+[probe] detail '0020 001' -> 3587B text, extracted:
+   owners       : SMITH JORJA SKY
+   address      : 1659 HADDEN POND RD
+   city/state   : AVERA, GA
+   zip          : 30803
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jefferson County, GA

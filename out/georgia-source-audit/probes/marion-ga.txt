@@ -1,0 +1,21 @@
+[probe] county: Marion County, GA (marion-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=990&LayerID=20167&PageTypeID=2&PageID=8776
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 75 parcel(s) (1 page(s))
+   14 3L  |  SMITH JR CLIFFORD LEE & KATIE HALL  |  3513 HWY 352 GA
+   29 16  |  SMITH JR JOE & LAURA  |  75 THRASHER RD
+   29 20  |  MATHIS ELLIS & LINDA SMITH  |  753 BRANTLEY RD
+[probe] detail '14 3L' -> 2922B text, extracted:
+   owners       : SMITH JR CLIFFORD LEE & KATIE HALL
+   address      : 3513 HWY 352 GA
+   city/state   : ALPHARATTA, GA
+   zip          : 30004
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Marion County, GA

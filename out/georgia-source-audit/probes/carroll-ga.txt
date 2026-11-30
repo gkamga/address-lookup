@@ -1,0 +1,21 @@
+[probe] county: Carroll County, GA (carroll-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CarrollCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   001 0002  |  SMITH RONALD MARK  |  1707 ROBINSON RD
+   001 0010  |  SMITH BETTY SUE C/O PAMELA PLOOF  |  36 HOLLAND RD
+   001 0022  |  SMITH RONALD MARK C/O MARK SMITH  |  ROBINSON RD
+[probe] detail '001 0002' -> 2995B text, extracted:
+   owners       : SMITH RONALD MARK
+   address      : 1707 ROBINSON RD
+   city/state   : GAINESVILLE, GA
+   zip          : 30507
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Carroll County, GA

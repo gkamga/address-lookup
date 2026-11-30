@@ -1,0 +1,21 @@
+[probe] county: Coweta County, GA (coweta-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CowetaCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   009 3172 008  |  SMITH DELORIS W  |  646 THOMAS POWERS RD
+   010 3167 018  |  ALTABCHI ASAD & CATHY D SMITH  |  1381 J D WALTON RD
+   013 4094 001F  |  SMITH MATTHEW  |  125 BOB BREWSTER RD
+[probe] detail '009 3172 008' -> 3116B text, extracted:
+   owners       : SMITH DELORIS W
+   address      : 646 THOMAS POWERS RD
+   city/state   : NEWNAN, GA
+   zip          : 30263
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Coweta County, GA

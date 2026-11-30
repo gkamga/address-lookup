@@ -1,0 +1,21 @@
+[probe] county: Screven County, GA (screven-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ScrevenCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 163 parcel(s) (1 page(s))
+   018 001  |  SMITH KAYE LASTINGER  |  591 SOUTH CREEK ROAD
+   018 001A  |  SMITH JASON BARTLEY & CALI MEEKS SMITH  |  580 SOUTH CREEK ROAD
+   018 001B  |  SMITH JUSTIN B & AMBER GRAHAM SMITH  |  1020 LONE ROAD
+[probe] detail '018 001' -> 4114B text, extracted:
+   owners       : SMITH KAYE LASTINGER
+   address      : 591 SOUTH CREEK ROAD
+   city/state   : ROCKY FORD, GA
+   zip          : 30455
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Screven County, GA

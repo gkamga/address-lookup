@@ -1,0 +1,21 @@
+[probe] county: Pike County, GA (pike-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PikeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 156 parcel(s) (1 page(s))
+   014 002 A  |  SMITH HEATHER K  |  3434 PEDENVILLE RD
+   014 006 L  |  SMITH DOUG ANTHONY & LINDA MAE  |  1100 NEW HEBRON CHURCH RD
+   014 106  |  SMITH ROCHELLE  |  1525 BATES RD
+[probe] detail '014 002 A' -> 3641B text, extracted:
+   owners       : SMITH HEATHER K
+   address      : 3434 PEDENVILLE RD
+   city/state   : CONCORD, GA
+   zip          : 30206
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pike County, GA

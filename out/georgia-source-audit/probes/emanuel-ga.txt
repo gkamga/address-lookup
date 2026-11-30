@@ -1,0 +1,21 @@
+[probe] county: Emanuel County, GA (emanuel-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EmanuelCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 183 parcel(s) (1 page(s))
+   010 013  |  SMITH JIMMIE & ALINE  |  1363 KEAS OLD MILL POND RD
+   010 019  |  SMITH JIMMIE JR  |  1365 KEAS OLD MILL POND RD
+   019 029  |  ANDERS MARTHA S & MELODY WATERS & TALMADGE F SMITH JR  |  1239 WES LAWSON RD
+[probe] detail '010 013' -> 3479B text, extracted:
+   owners       : SMITH JIMMIE & ALINE
+   address      : 1363 KEAS OLD MILL POND RD
+   city/state   : ADRIAN, GA
+   zip          : 31002-0000
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Emanuel County, GA

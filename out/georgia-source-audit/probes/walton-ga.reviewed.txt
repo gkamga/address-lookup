@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Walton County, GA (walton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 610 parcel(s) (1 page(s))
+   C0060025  |  SMITH KENNETH H  |  4229 MCCULLERS RD
+   C0080016  |  SMITH MARY K  |  3890 OLD SHARON CHURCH RD
+   C0110141A00  |  SMITH BOYCE EVERETT  |  CENTER HILL CHURCH RD
+[probe] detail 'C0060025' -> 3115B text, extracted:
+   owners       : SMITH KENNETH H
+   address      : 4229 MCCULLERS RD
+   city/state   : LOGANVILLE, GA
+   zip          : 30052
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Walton County, GA

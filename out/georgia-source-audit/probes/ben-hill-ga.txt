@@ -1,0 +1,21 @@
+[probe] county: Ben Hill County, GA (ben-hill-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=725&LayerID=11766&PageTypeID=2&PageID=5429
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 260 parcel(s) (1 page(s))
+   1 2 5  |  Smith, Wayne E & Gloria  |  1716 SALEM CHURCH RD
+   1 2 6  |  Smith, Gloria Ann & Wayne E  |  1704 SALEM CHURCH RD
+   1 2 11A  |  Smith, Walker H & Farah  |  SALEM CHURCH RD
+[probe] detail '1 2 5' -> 2325B text, extracted:
+   owners       : Smith, Wayne E & Gloria
+   address      : 1716 SALEM CHURCH RD
+   city/state   : Rebecca, GA
+   zip          : 31783
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Ben Hill County, GA

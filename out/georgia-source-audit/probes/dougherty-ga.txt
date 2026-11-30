@@ -1,0 +1,21 @@
+[probe] county: Dougherty County, GA (dougherty-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DoughertyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 437 parcel(s) (1 page(s))
+   00001/00008/008  |  SMITH MELVIN L & ANNIE  |  301 MITCHELL AVE
+   00001/00013/026  |  SMITH RICHARD L  |  908 DESOTA ST
+   00008/00016/003  |  JOHNSON AVIS & SMITH AUBREY  |  206 ELIZABETH AVE
+[probe] detail '00001/00008/008' -> 5493B text, extracted:
+   owners       : SMITH MELVIN L & ANNIE
+   address      : 301 MITCHELL AVE
+   city/state   : ALBANY, GA
+   zip          : 31705
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dougherty County, GA

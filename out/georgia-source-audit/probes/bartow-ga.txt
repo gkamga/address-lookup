@@ -1,0 +1,21 @@
+[probe] county: Bartow County, GA (bartow-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BartowCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0002-0062-002  |  (YOUNG JUANITA SMITHERS)  |  977 BARNSLEY GARDEN RD
+   0006-0214-003  |  (SMITH RICHARD E)  |  16 CHARISMATIC RD
+   0006-0218-006  |  (SMITH ALONZO J & SANDRA L)  |  27 SECRETARIAT RD SE
+[probe] detail '0006-0214-003' -> 4076B text, extracted:
+   owners       : SMITH RICHARD E
+   address      : 16 CHARISMATIC RD
+   city/state   : ROME, GA
+   zip          : 30161
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bartow County, GA

@@ -1,0 +1,21 @@
+[probe] county: Jefferson County, GA (jefferson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 211 parcel(s) (1 page(s))
+   0009 018  |  JOHNSON LENNIE THOMAS & JOHNSON SHERHONDA ARTIS  |  EDGEHILL RD
+   0019 029  |  DIXON BETTY JOHNSON  |  GAMBLE MILL RD
+   0020 051  |  JOHNSON BRENDA SWINT & CHARLES DANIEL SR LIVING TRUST DATED 01/04/2023  |  CLARKS MILL RD
+[probe] detail '0009 018' -> 2936B text, extracted:
+   owners       : JOHNSON LENNIE THOMAS &
+   address      : EDGEHILL RD
+   city/state   : EVANS, GA
+   zip          : 30809
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jefferson County, GA

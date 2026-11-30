@@ -1,0 +1,21 @@
+[probe] county: Bibb County, GA (bibb-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BibbCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   BC670036  |  SMITH DWIGHT L & FRANCES E  |  2845 MONTPELIER STATION RD
+   BC670037  |  SMITH DWIGHT L - FRANCES E  |  2875 MONTPELIER STATION RD
+   BC670058  |  SMITH DWIGHT L - FRANCES E  |  2891 MONTPELIER STATION RD
+[probe] detail 'BC670036' -> 3699B text, extracted:
+   owners       : SMITH DWIGHT L & FRANCES E
+   address      : 2845 MONTPELIER STATION RD
+   city/state   : MUSELLA, GA
+   zip          : 31066-2110
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bibb County, GA

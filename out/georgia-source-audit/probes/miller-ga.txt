@@ -1,0 +1,21 @@
+[probe] county: Miller County, GA (miller-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MillerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 56 parcel(s) (1 page(s))
+   0001 002000  |  SMITH ALICE K (LIFE ESTATE) ATTN: EUGENE W SMITH JR  |  3748 N HWY 39 GA
+   0003 014000  |  SMITH JEFFERY K  |  150 DEAD END RD
+   0006 006000  |  SMITH JONATHAN M  |  597 STEGALL RD
+[probe] detail '0001 002000' -> 3503B text, extracted:
+   owners       : SMITH ALICE K (LIFE ESTATE)
+   address      : 3748 N HWY 39 GA
+   city/state   : BLAKELY, GA
+   zip          : 39823
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Miller County, GA

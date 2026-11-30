@@ -1,0 +1,21 @@
+[probe] county: Cherokee County, GA (cherokee-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=992&LayerID=20191&PageTypeID=2&PageID=8794
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   02N01 001 D  |  SMITH CHERYL GWEN BLANKINSHIP  |  THOMAS RD
+   02N01 031 A  |  SMITH BRENT R SMITH MARGARET V  |  1272 THOMAS RD
+   02N01 036  |  SMITH COLLOM A JR SMITH LORETTA  |  1851 THOMAS RD
+[probe] detail '02N01 001 D' -> 2617B text, extracted:
+   owners       : SMITH CHERYL GWEN BLANKINSHIP
+   address      : THOMAS RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Cherokee County, GA

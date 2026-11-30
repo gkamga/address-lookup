@@ -1,0 +1,21 @@
+[probe] county: Heard County, GA (heard-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HeardCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 130 parcel(s) (1 page(s))
+   0001 0012  |  SMITH JULIAN C  |  25994 GA HWY 100
+   0001 0019  |  SMITH JULIAN C  |  25851 GA HWY 100
+   0001 0033  |  RODNEY & GAIL SMITH IRREVOCABLE FAMILY TRUST  |  262 YATES LN
+[probe] detail '0001 0012' -> 3390B text, extracted:
+   owners       : SMITH JULIAN C
+   address      : 25994 GA HWY 100
+   city/state   : BOWDON, GA
+   zip          : 30108
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Heard County, GA

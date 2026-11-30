@@ -1,0 +1,21 @@
+[probe] county: Oconee County, GA (oconee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=OconeeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 257 parcel(s) (1 page(s))
+   A 01 004  |  GLASS ROBERT ALLEN & PAULA KAY SMITHWICK GLASS  |  2530 HEBRON CHURCH RD
+   A 01 004D  |  GLASS ROBERT ALLEN & PAULA KAY SMITHWICK GLASS  |  1041 GLASS RD
+   A 01 042BA  |  SMITH MATTHEW & MARY ELLEN  |  1031 BARBER CREEK RD
+[probe] detail 'A 01 042BA' -> 3438B text, extracted:
+   owners       : SMITH MATTHEW & MARY ELLEN
+   address      : 1031 BARBER CREEK RD
+   city/state   : STATHAM, GA
+   zip          : 30666
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Oconee County, GA

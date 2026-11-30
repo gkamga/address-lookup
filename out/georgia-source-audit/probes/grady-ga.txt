@@ -1,0 +1,21 @@
+[probe] county: Grady County, GA (grady-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 181 parcel(s) (1 page(s))
+   00100013  |  ADDISON YANK SR % ELIZABETH ADDISON-SMITH  |  157 HAIRE LN LN
+   00120032  |  SMITH MARY PARAMORE  |  SWAMP CREEK RD
+   00120038  |  SMITH GLORIA Y  |  
+[probe] detail '00100013' -> 2438B text, extracted:
+   owners       : ADDISON YANK SR
+   address      : 157 HAIRE LN LN
+   city/state   : MIAMI GARDENS, FL
+   zip          : 33056-1014
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Grady County, GA

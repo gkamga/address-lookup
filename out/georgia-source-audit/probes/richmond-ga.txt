@@ -1,0 +1,22 @@
+[probe] county: Richmond County, GA (richmond-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=RichmondCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0060067000  |  3030 SILVERWOOD DR  |  3030 SILVERWOOD DR
+   0060226000  |  2707 HUNTERS XING  |  2707 HUNTERS XING
+   0060247000  |  2701 BOARS HEAD RD  |  2701 BOARS HEAD RD
+[probe] !! returned parcels do not show the test name in the owner column — verify the owner-name control and search action
+[probe] detail '0060067000' -> 3674B text, extracted:
+   owners       : Primary Owner; SMITH EMMIE MAE EDMONDS
+   address      : 3030 SILVERWOOD DR
+   city/state   : AUGUSTA, GA
+   zip          : 30907
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: FAIL — Richmond County, GA

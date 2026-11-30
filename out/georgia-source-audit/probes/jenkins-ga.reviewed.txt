@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Jenkins County, GA (jenkins-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 41 parcel(s) (1 page(s))
+   011 271  |  SMITH LAWRENCE  |  4968 GILLESPIE ROAD
+   012 090  |  SMITH FREDDIE  |  5719 JOHNSON GAY ROAD
+   012 098  |  KELLUM FELICE J SMITH  |  5734 JOHNSON GAY ROAD
+[probe] detail '011 271' -> 2775B text, extracted:
+   owners       : SMITH LAWRENCE
+   address      : 4968 GILLESPIE ROAD
+   city/state   : BROOKLET, GA
+   zip          : 30415
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jenkins County, GA

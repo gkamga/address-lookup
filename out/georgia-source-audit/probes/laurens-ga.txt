@@ -1,0 +1,21 @@
+[probe] county: Laurens County, GA (laurens-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LaurensCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   002 050  |  SMITH LYNN & ANGELA PO BOX 132  |  2546 MONTROSE ALLENTOWN RD
+   002 051  |  COLEY DEVESTER & KATHLEEN SMITH  |  2542 MONTROSE ALLENTOWN RD
+   002 052  |  SANDERS BUDDY & DOROTHY SMITH  |  W HWY 80
+[probe] detail '002 050' -> 2461B text, extracted:
+   owners       : SMITH LYNN & ANGELA
+   address      : 2546 MONTROSE ALLENTOWN RD
+   city/state   : RENTZ, GA
+   zip          : 31075
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Laurens County, GA

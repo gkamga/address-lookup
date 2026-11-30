@@ -1,0 +1,21 @@
+[probe] county: Crawford County, GA (crawford-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CrawfordCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 208 parcel(s) (1 page(s))
+   C002 030  |  SMITH ROSE MARIE  |  303 CALVIN DR
+   C003 005A  |  REEVES NATHANIEL C/O LEON SMITH  |  REEVES RD
+   C015 016  |  SMITH DAVID CRAIG & LYNDA  |  2122 MT CARMEL RD
+[probe] detail 'C002 030' -> 3454B text, extracted:
+   owners       : SMITH ROSE MARIE
+   address      : 303 CALVIN DR
+   city/state   : ROBERTA, GA
+   zip          : 31078
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Crawford County, GA

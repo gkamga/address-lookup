@@ -1,0 +1,21 @@
+[probe] county: Polk County, GA (polk-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PolkCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 347 parcel(s) (1 page(s))
+   006-004B  |  SMITH BUDDY A & JACKIE M  |  1099 BLAIR RD
+   006-014-  |  MCDOUGAL ARMINA P C/O DANNA SMITH  |  CW SMITH RANCH
+   006A004-  |  MCDOUGAL ARMINA P C/O DANNA SMITH  |  PRIOR STATION RD
+[probe] detail '006-004B' -> 3440B text, extracted:
+   owners       : SMITH BUDDY A & JACKIE M
+   address      : 1099 BLAIR RD
+   city/state   : CEDARTOWN, GA
+   zip          : 30125
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Polk County, GA

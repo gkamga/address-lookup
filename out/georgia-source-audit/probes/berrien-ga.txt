@@ -1,0 +1,21 @@
+[probe] county: Berrien County, GA (berrien-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BerrienCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 117 parcel(s) (1 page(s))
+   001 66 000  |  SMITH, KIMBERLY A C/O MGM PLANT FARMS, INC  |  69 BRANCH LN
+   005 23 000  |  SMITH, VERNICETEEN  |  135 BARNES CHAPEL
+   011 14 000  |  SMITH, P W C/O MICHAEL SMITH  |  
+[probe] detail '001 66 000' -> 3726B text, extracted:
+   owners       : SMITH, KIMBERLY A
+   address      : 69 BRANCH LN
+   city/state   : TIFTON, GA
+   zip          : 31794
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Berrien County, GA

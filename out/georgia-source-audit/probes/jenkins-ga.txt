@@ -1,0 +1,21 @@
+[probe] county: Jenkins County, GA (jenkins-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 41 parcel(s) (1 page(s))
+   001 038  |  SMITH WOODROW WILSON & CAROLINE R S CAMPBELL  |  2263 HWY 17/N HERNDON RD
+   004 081  |  ARCHER CRAIG PAUL & DAVID EARL SMITH III  |  ROGERS LANDING
+   005 141  |  SMITH J W JR & CARLYLE  |  4086 SONNY ALLEN ROAD
+[probe] detail '001 038' -> 3907B text, extracted:
+   owners       : SMITH WOODROW WILSON &
+   address      : 2263 HWY 17/N HERNDON RD
+   city/state   : MILLEN, GA
+   zip          : 30442
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jenkins County, GA

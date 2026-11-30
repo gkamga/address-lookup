@@ -1,0 +1,21 @@
+[probe] county: Wheeler County, GA (wheeler-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WheelerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 55 parcel(s) (1 page(s))
+   0002A 067B  |  SMITH LUCILLE W AND RICHARD M SR  |  47 S LITTLE OCMULGEE CIR
+   0004 083B  |  SMITH HOPE DENMARK AND KEATON SCOTT  |  409 ERICK CEM RD
+   0005 014  |  HORNE DAVID LYN & DOMINI SMITH  |  77 COMMUNITY CHURCH ROAD
+[probe] detail '0002A 067B' -> 3326B text, extracted:
+   owners       : SMITH LUCILLE W AND RICHARD M SR
+   address      : 47 S LITTLE OCMULGEE CIR
+   city/state   : HELENA, GA
+   zip          : 31037
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wheeler County, GA

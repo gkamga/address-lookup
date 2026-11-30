@@ -1,0 +1,21 @@
+[probe] county: Seminole County, GA (seminole-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=SeminoleCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 216 parcel(s) (1 page(s))
+   00070049  |  SMITH ROBERT LEE  |  5527 ST MATTHEWS/ST JOHN CHURC ROAD
+   00070062  |  SMITH RAMBO ESTATE C/O BONNIE FAYE MANLEY BROWN-FORD  |  ST MATTHEWS/ST JOHN CHURC ROAD
+   00070080  |  SMITH JENNIFER  |  BRACKIN ROAD
+[probe] detail '00070049' -> 3191B text, extracted:
+   owners       : SMITH ROBERT LEE
+   address      : 5527 ST MATTHEWS/ST JOHN CHURC ROAD
+   city/state   : MIAMI, FL
+   zip          : 33142
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Seminole County, GA

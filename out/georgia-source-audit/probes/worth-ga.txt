@@ -1,0 +1,21 @@
+[probe] county: Worth County, GA (worth-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WorthCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 203 parcel(s) (1 page(s))
+   0005000900F  |  SMITH ROGER D  |  3125 GA HWY 300
+   0005A040  |  SMITH DONNSON  |  5406 WORTHY CIR
+   0005A166  |  SMITH FREDDIE D & TERESA R  |  5306 TREASURE CIR
+[probe] detail '0005000900F' -> 3687B text, extracted:
+   owners       : SMITH ROGER D
+   address      : 3125 GA HWY 300
+   city/state   : ALBANY, GA
+   zip          : 31708
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Worth County, GA

@@ -1,0 +1,21 @@
+[probe] county: Chattahoochee County, GA (chattahoochee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=788&LayerID=11820&PageTypeID=2&PageID=5699
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtAddress
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 2 parcel(s) (1 page(s))
+   014 0021  |  BROWN JAMES M.  |  SMITH ROAD
+   014 0029  |  MILLER TRACY D  |  117 SMITH ROAD
+[probe] !! returned parcels do not show the test name in the owner column — verify the owner-name control and search action
+[probe] detail '014 0021' -> 2448B text, extracted:
+   owners       : This; information is password protected.; Click here for information on obtaining a user account.; Rural Land; This; Rural Land; information is password protected.; Click here for information on obtaining a user account.; Sales; This
+   address      : SMITH ROAD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Chattahoochee County, GA

@@ -1,0 +1,21 @@
+[probe] county: Terrell County, GA (terrell-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TerrellCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 68 parcel(s) (1 page(s))
+   002 001  |  SMITH LUCIUS C II/FAYETTE ANN AS CO-TRUSTEES OF THE SMITH FAMILY TRUST  |  VENEY'S MILL/GEORGE PERRY
+   002A 003B  |  SMITH LUCIUS C AS TRUSTEE OF THE SMITH FAMILY TRUST  |  VENEYS MILL POND RD
+   004 017  |  LAYE PATRICIA ANN SMITH  |  
+[probe] detail '002 001' -> 2657B text, extracted:
+   owners       : SMITH LUCIUS C II/FAYETTE ANN
+   address      : VENEY'S MILL/GEORGE PERRY
+   city/state   : DAWSON, GA
+   zip          : 39842
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Terrell County, GA

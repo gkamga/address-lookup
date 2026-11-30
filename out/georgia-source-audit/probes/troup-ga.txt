@@ -1,0 +1,21 @@
+[probe] county: Troup County, GA (troup-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TroupCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0022 000001  |  FORD WILLIAM R & ASHLEY HOPE SMITH  |  215 COUNTY LINE RD
+   0022 000001A  |  FORD WILLIAM R & ASHLEY HOPE SMITH  |  265 COUNTY LINE RD
+   0030 000015  |  SMITH GEORGE RONNIE & LINDA S  |  1669 SIMS RD
+[probe] detail '0022 000001' -> 4371B text, extracted:
+   owners       : FORD WILLIAM R & ASHLEY HOPE SMITH
+   address      : 215 COUNTY LINE RD
+   city/state   : HOGANSVILLE, GA
+   zip          : 30230
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Troup County, GA

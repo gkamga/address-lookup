@@ -1,0 +1,21 @@
+[probe] county: Warren County, GA (warren-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WarrenCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 117 parcel(s) (1 page(s))
+   005 035  |  SMITH JERRY A  |  10803 ATLANTA HWY
+   007 001  |  SMITH CLIFFORD JR TRUSTEE OF THE CLIFFORD W SMITH JR LIVING TRUST  |  
+   007 022  |  SMITH LIZZIE R  |  1219 SAM COLLINS RD
+[probe] detail '005 035' -> 2853B text, extracted:
+   owners       : SMITH JERRY A
+   address      : 10803 ATLANTA HWY
+   city/state   : CUMMING, GA
+   zip          : 30040
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Warren County, GA

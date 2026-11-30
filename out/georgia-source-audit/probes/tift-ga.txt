@@ -1,0 +1,21 @@
+[probe] county: Tift County, GA (tift-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TiftCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 195 parcel(s) (1 page(s))
+   0007 045  |  JIMMY SMITH  |  75 DORSEY RD
+   0014 006  |  G VAN SMITH SMITH,BRENDA WOOD  |  WHIDDON MILL RD
+   0014 007  |  G VAN SMITH SMITH,BRENDA WOOD  |  3855 WHIDDON MILL RD
+[probe] detail '0007 045' -> 3207B text, extracted:
+   owners       : JIMMY SMITH
+   address      : 75 DORSEY RD
+   city/state   : TY TY, GA
+   zip          : 31795-0035
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Tift County, GA

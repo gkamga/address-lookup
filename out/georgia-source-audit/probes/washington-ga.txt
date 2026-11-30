@@ -1,0 +1,21 @@
+[probe] county: Washington County, GA (washington-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WashingtonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 321 parcel(s) (1 page(s))
+   004 013C  |  SMITH BETTY T  |  DEEPSTEP RD
+   005 015  |  SMITH RICHARD D JR & SHERRY JACKSON  |  DEEPSTEP RD
+   015 018B  |  SMITH NANCY  |  HWY 272
+[probe] detail '004 013C' -> 2033B text, extracted:
+   owners       : SMITH BETTY T
+   address      : DEEPSTEP RD
+   city/state   : SANDERSVILLE, GA
+   zip          : 31082
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Washington County, GA

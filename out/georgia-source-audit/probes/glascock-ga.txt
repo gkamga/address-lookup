@@ -1,0 +1,21 @@
+[probe] county: Glascock County, GA (glascock-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GlascockCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 40 parcel(s) (1 page(s))
+   002 020  |  SMITH JAMES W  |  R V KITCHENS RD
+   002 020A  |  SMITH JAMES W  |  8256 HWY 123
+   002 020C  |  SMITH STEVE AND DONNA  |  7984 R V KITCHENS RD
+[probe] detail '002 020' -> 2481B text, extracted:
+   owners       : SMITH JAMES W
+   address      : R V KITCHENS RD
+   city/state   : CHATSWORTH, GA
+   zip          : 30705
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Glascock County, GA

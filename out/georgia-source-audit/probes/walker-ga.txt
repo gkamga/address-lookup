@@ -1,0 +1,21 @@
+[probe] county: Walker County, GA (walker-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WalkerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0006 017A  |  SMITH CARLOS C  |  1025 MOUNT OLIVE RD
+   0007 007  |  SMITH CARRON JUNE  |  219 VULCAN DR
+   0007 021A  |  SMITH KEVIN J & YEKATERINA V SMITH  |  3391 157 HWY
+[probe] detail '0006 017A' -> 3312B text, extracted:
+   owners       : SMITH CARLOS C
+   address      : 1025 MOUNT OLIVE RD
+   city/state   : LOOKOUT MOUNTAIN, GA
+   zip          : 30750
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Walker County, GA

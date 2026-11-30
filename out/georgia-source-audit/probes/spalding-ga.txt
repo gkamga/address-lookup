@@ -1,0 +1,21 @@
+[probe] county: Spalding County, GA (spalding-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=766&LayerID=11802&PageTypeID=2&PageID=5609
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 437 parcel(s) (1 page(s))
+   003C05002  |  SMITH BRITNEY C  |  118 ELLA ST
+   003C05015  |  SMITH SR ANDRIA  |  306 RILEY CIR
+   007 15005  |  SMITH DAWN  |  327 N 5TH ST
+[probe] detail '003C05002' -> 3305B text, extracted:
+   owners       : SMITH BRITNEY C
+   address      : 118 ELLA ST
+   city/state   : GRIFFIN, GA
+   zip          : 30223
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Spalding County, GA

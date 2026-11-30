@@ -1,0 +1,21 @@
+[probe] county: Toombs County, GA (toombs-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ToombsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 217 parcel(s) (1 page(s))
+   C04 015E  |  CHRISTIAN M SMITH  |  5406 LYONS CENTER RD
+   C08B 044  |  ALICE L SMITH  |  MCNATT FALLS RD
+   C08B 045  |  ALICE W SMITH  |  799 MCNATT FALLS RD
+[probe] detail 'C04 015E' -> 3000B text, extracted:
+   owners       : CHRISTIAN M SMITH
+   address      : 5406 LYONS CENTER RD
+   city/state   : VIDALIA, GA
+   zip          : 30474
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Toombs County, GA

@@ -1,0 +1,1 @@
+{"Smith": {"name": "Smith", "case_id": null, "candidates": ["Smith"], "status": "ok", "parcel_ids": ["10111 026"], "per_candidate": {"Smith": 332}, "error": "capped at 1 parcels (332 matched; raise LOOKUP_MAX_PARCELS_PER_NAME)", "seconds": 6.8}}

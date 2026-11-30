@@ -1,0 +1,21 @@
+[probe] county: Butts County, GA (butts-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ButtsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 262 parcel(s) (1 page(s))
+   00040016  |  PEASE LILA & DENNIS SMITH  |  293 WINDY LN
+   00050002A02  |  SMITH BRYAN K  |  140 FOSTER RD
+   00060005  |  SMITH JENNIFER A & BARRY C  |  250 FENNER RD
+[probe] detail '00040016' -> 3046B text, extracted:
+   owners       : PEASE LILA & DENNIS SMITH
+   address      : 293 WINDY LN
+   city/state   : SAINT PETERSBURG, FL
+   zip          : 33703
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Butts County, GA

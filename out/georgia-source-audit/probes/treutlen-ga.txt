@@ -1,0 +1,21 @@
+[probe] county: Treutlen County, GA (treutlen-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TreutlenCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 68 parcel(s) (1 page(s))
+   007 028  |  SMITH REBECCA  |  7345 LOTHAIR CHURCH RD
+   008 027  |  SMITH WILLIAM H  |  8432 GA HWY 199
+   009 018  |  SMITH JACQUELYN CAULEY C/O ROBERTS DENNI MARIE SMITH  |  ROSEMONT CHURCH RD
+[probe] detail '007 028' -> 3085B text, extracted:
+   owners       : SMITH REBECCA
+   address      : 7345 LOTHAIR CHURCH RD
+   city/state   : SOPERTON, GA
+   zip          : 30457
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Treutlen County, GA

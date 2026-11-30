@@ -1,0 +1,21 @@
+[probe] county: Pierce County, GA (pierce-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PierceCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 189 parcel(s) (1 page(s))
+   001 013 A  |  SMITH & BRANNEN FARMS LLC  |  909 PEACOCK RD
+   005C 005  |  STEVEN SMITH  |  972 SATILLA CIR
+   007 007 A  |  KATHY SMITH PAUL  |  HWY 203
+[probe] detail '001 013 A' -> 3126B text, extracted:
+   owners       : SMITH & BRANNEN FARMS LLC
+   address      : 909 PEACOCK RD
+   city/state   : ALMA, GA
+   zip          : 31510
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pierce County, GA

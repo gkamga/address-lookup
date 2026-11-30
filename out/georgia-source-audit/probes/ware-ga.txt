@@ -1,0 +1,21 @@
+[probe] county: Ware County, GA (ware-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WareCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 389 parcel(s) (1 page(s))
+   001 003 A  |  SMITH TERRY O  |  BEAR TRL
+   001 003 B  |  SMITH TERRY O  |  LUCY MOORE RD
+   001 018 B  |  SMITH TERRY O  |  6790 BEAR TRL
+[probe] detail '001 003 A' -> 2595B text, extracted:
+   owners       : SMITH TERRY O
+   address      : BEAR TRL
+   city/state   : NICHOLLS, GA
+   zip          : 31554-4988
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Ware County, GA

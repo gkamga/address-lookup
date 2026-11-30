@@ -1,0 +1,357 @@
+"""Search layer: control discovery, typeahead variants, postback search,
+grid parsing, detail fetch. County-agnostic: the owner-name input, search
+trigger and results grid are DISCOVERED on the live page (qPublic template)
+with config overrides as escape hatch (cfg.name_input_id / search_target /
+grid_id for non-standard counties -- `probe --save` writes them).
+
+All HTTP happens INSIDE the verified browser page via same-origin fetch()
+(Cloudflare challenges fire on navigations only -- the proven pilot approach).
+The ASP.NET WebForms search is replayed as a form POST with fresh __VIEWSTATE
+every time; the results grid is parsed with DOMParser in-page.
+"""
+from __future__ import annotations
+
+import re
+import time
+from urllib.parse import quote, unquote, urlsplit
+
+from .config import Config
+from .models import GridParcel
+
+# qPublic-standard control IDs (verified on Paulding; the template is shared
+# by ~140 GA counties). Discovery overrides these per county.
+DEFAULT_NAME_INPUT_ID = "ctlBodyPane_ctl00_ctl01_txtName"
+DEFAULT_SEARCH_TARGET = "ctlBodyPane$ctl00$ctl01$btnSearch"
+DEFAULT_GRID_SEL = "[id*='gvwParcelResults'], [id*='gvwResults']"
+
+# --- in-page JavaScript (executed via session.eval) -------------------------
+
+DISCOVER_CONTROLS_JS = r"""
+() => {
+  const form = document.forms[0];
+  if (!form) return {form_found: false};
+  const out = {form_found: true, name_input: null, search: null, grid: null};
+  const inputs = Array.from(form.querySelectorAll('input[type="text"], input:not([type])'));
+  const nameInput = inputs.find(i => /txtname/i.test(i.id))
+                 || inputs.find(i => /name/i.test(i.id)) || inputs[0];
+  if (nameInput) out.name_input = {id: nameInput.id, name: nameInput.name};
+  const prefix = nameInput && nameInput.name
+    ? nameInput.name.replace(/\$[^$]+$/, '') : '';
+  const submit = Array.from(form.querySelectorAll('input[type="submit"], button[type="submit"]'))
+    .find(b => (prefix && (b.name || '').startsWith(prefix + '$')
+              && /search/i.test((b.name || '') + ' ' + (b.id || '') + ' ' + (b.value || '')))
+          || /search/i.test(b.id) || /search/i.test(b.value || ''));
+  if (submit) out.search = {kind: 'submit', name: submit.name, value: submit.value};
+  if (!out.search) {
+    const links = Array.from(form.querySelectorAll('a')).map(a => {
+      const m = /__doPostBack\('([^']*)'\s*,\s*'([^']*)'/.exec(a.getAttribute('href') || '');
+      return m ? {kind: 'link', target: m[1], argument: m[2]} : null;
+    }).filter(t => t && /search/i.test(t.target));
+    const link = (prefix && links.find(t => t.target.startsWith(prefix + '$')))
+              || links[0];
+    if (link) out.search = link;
+  }
+  const grid = document.querySelector("[id*='gvwParcelResults'], [id*='gvwResults']");
+  out.grid = grid ? grid.id : null;
+  return out;
+}
+"""
+
+SEARCH_POSTBACK_JS = r"""
+async (p) => {
+  const form = document.forms[0];
+  if (!form) throw new Error('no form found');
+  const fd = new FormData();
+  for (const el of form.elements) {
+    if (!el.name || el.disabled) continue;
+    if (['checkbox', 'radio'].includes(el.type) && !el.checked) continue;
+    if (['submit', 'image', 'button'].includes(el.type)) continue;  // set explicitly below
+    fd.append(el.name, el.value);
+  }
+  const inp = document.getElementById(p.name_input_id);
+  if (!inp) throw new Error('owner-name input not found: ' + p.name_input_id);
+  fd.set(inp.name || p.name_input_id, p.name_value);
+  if (p.submit_name) fd.set(p.submit_name, p.submit_value || 'Search');
+  fd.set('__EVENTTARGET', p.event_target || '');
+  fd.set('__EVENTARGUMENT', p.event_argument || '');
+  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
+  return await r.text();
+}
+"""
+
+POSTBACK_GENERIC_JS = r"""
+async (payload) => {
+  const form = document.forms[0];
+  if (!form) throw new Error('no form found');
+  const fd = new FormData();
+  for (const el of form.elements) {
+    if (!el.name || el.disabled) continue;
+    if (['checkbox', 'radio'].includes(el.type) && !el.checked) continue;
+    if (['submit', 'image', 'button'].includes(el.type)) continue;
+    fd.append(el.name, el.value);
+  }
+  fd.set('__EVENTTARGET', payload.target || '');
+  fd.set('__EVENTARGUMENT', payload.argument || '');
+  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
+  return await r.text();
+}
+"""
+
+PARSE_GRID_JS = r"""
+(p) => {
+  const html = p.html;
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const grid = doc.querySelector(p.gridSel || "[id*='gvwParcelResults'], [id*='gvwResults']");
+  const out = {rows: [], links: [], pagers: [], zero: false};
+  if (!grid) { out.zero = /No [A-Za-z ]{0,30}Results/i.test(html); return out; }
+  const gridText = grid.innerText || '';
+  out.zero = /No [A-Za-z ]{0,30}Results/i.test(gridText) || /No [A-Za-z ]{0,30}Results/i.test(html);
+  grid.querySelectorAll('tr').forEach(tr => {
+    const cells = Array.from(tr.querySelectorAll('td, th')).map(
+      c => (c.innerText || '').trim().replace(/\s+/g, ' '));
+    if (cells.some(c => c.length > 0)) out.rows.push(cells);
+  });
+  grid.querySelectorAll("a[href*='PageTypeID=4']").forEach(a => {
+    out.links.push({label: (a.innerText || '').trim(), href: a.getAttribute('href')});
+  });
+  grid.querySelectorAll("a[href*='__doPostBack']").forEach(a => {
+    const m = /__doPostBack\('([^']*)'\s*,\s*'([^']*)'\)/.exec(a.getAttribute('href') || '');
+    const label = (a.innerText || '').trim();
+    if (m && (/^\d+$/.test(label) || /next|>>|\.\.\./i.test(label))) {
+      out.pagers.push({target: m[1], argument: m[2], label: label});
+    }
+  });
+  return out;
+}
+"""
+
+FETCH_DETAIL_JS = r"""
+async (url) => {
+  const r = await fetch(url, {credentials: 'same-origin'});
+  const html = await r.text();
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  doc.querySelectorAll('script,style').forEach(s => s.remove());
+  const body = doc.body ? doc.body.innerText : (doc.documentElement.textContent || '');
+  const txt = body.replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').replace(/\n\s*\n/g, '\n');
+  return {html: html, text: txt};
+}
+"""
+
+FETCH_JSON_JS = r"""
+async (url) => {
+  const r = await fetch(url, {credentials: 'same-origin'});
+  return await r.json();
+}
+"""
+
+FIND_QPS_JS = r"""
+() => {
+  const m = /QPS=([A-Za-z0-9_\-]+)/.exec(document.documentElement.innerHTML);
+  return m ? m[1] : null;
+}
+"""
+
+# --- python-side helpers -----------------------------------------------------
+
+GRID_COL_KEYS = {          # squashed header text -> GridParcel field
+    "parcelid": "parcel_id",
+    "parcelnumber": "parcel_id",
+    "owner": "owner",
+    "propertyaddress": "address",
+    "subdivision": "subdivision",
+}
+# Fallback column positions when no header row is present. Verified against
+# the live grid (2026-11-28, td+th collected): blank, Parcel ID, Account,
+# Owner, Address, Acres, Lot, Subdivision, Map, B_RawParcelID.
+_FALLBACK_COLS = {"parcel_id": 1, "owner": 3, "address": 4, "subdivision": 7}
+
+
+def _squash(s: str) -> str:
+    return re.sub(r"\s+", "", s).lower()
+
+
+def looks_like_challenge(html: str | None) -> bool:
+    if not html:
+        return True
+    low = html[:4000].lower()
+    return "just a moment" in low or "cf-chl" in low or "challenge-platform" in low
+
+
+def discover_controls(session, cfg: Config) -> dict:
+    """Find the county page's owner-name input, search trigger, results grid.
+
+    Precedence: explicit cfg override > live discovery > qPublic defaults.
+    """
+    raw = {}
+    try:
+        raw = session.eval(DISCOVER_CONTROLS_JS) or {}
+    except Exception:
+        pass
+    name_input_id = (cfg.name_input_id
+                     or (raw.get("name_input") or {}).get("id")
+                     or DEFAULT_NAME_INPUT_ID)
+    if cfg.search_target:
+        search = {"kind": "link", "target": cfg.search_target, "argument": ""}
+    else:
+        search = (raw.get("search")
+                  or {"kind": "link", "target": DEFAULT_SEARCH_TARGET,
+                      "argument": ""})
+    grid_sel = f"[id*='{cfg.grid_id}']" if cfg.grid_id else None
+    return {"name_input_id": name_input_id, "search": search,
+            "grid_sel": grid_sel, "raw": raw}
+
+
+def default_controls(cfg: Config) -> dict:
+    """No-browser controls (offline paths: dry-run, tests)."""
+    return {
+        "name_input_id": cfg.name_input_id or DEFAULT_NAME_INPUT_ID,
+        "search": ({"kind": "link", "target": cfg.search_target,
+                    "argument": ""} if cfg.search_target else
+                   {"kind": "link", "target": DEFAULT_SEARCH_TARGET,
+                    "argument": ""}),
+        "grid_sel": f"[id*='{cfg.grid_id}']" if cfg.grid_id else None,
+        "raw": {},
+    }
+
+
+def parse_grid_result(parsed: dict) -> list[GridParcel]:
+    """Turn the in-page grid parse into GridParcel objects (header-aware)."""
+    rows = parsed.get("rows") or []
+    links = parsed.get("links") or []
+    header_i, colmap = None, {}
+    for i, cells in enumerate(rows):
+        sq = [_squash(c) for c in cells]
+        if "parcelid" in sq or "parcelnumber" in sq:
+            header_i = i
+            colmap = {field: sq.index(key) for key, field in GRID_COL_KEYS.items()
+                      if key in sq}
+            break
+    data_rows = rows[header_i + 1:] if header_i is not None else rows
+
+    parcels: list[GridParcel] = []
+    seen: set[str] = set()
+    for cells in data_rows:
+        def cell(field: str, fallback: int) -> str:
+            idx = colmap.get(field, fallback)
+            return cells[idx].strip() if idx < len(cells) else ""
+        pid = cell("parcel_id", _FALLBACK_COLS["parcel_id"])
+        if not pid or pid in seen:
+            continue
+        seen.add(pid)
+        # Parcel IDs can be space-padded ("0006     017A"): grid text collapses
+        # runs of spaces, hrefs carry them as '+' ("KeyValue=0006+++++017A").
+        # Compare with all whitespace/+ removed so both forms match.
+        pid_key = re.sub(r"\s+", "", pid)
+        href = ""
+        for lk in links:
+            h = lk.get("href") or ""
+            compact = re.sub(r"[\s+]+", "", unquote(h))
+            if f"KeyValue={pid_key}" in compact or \
+                    _squash(lk.get("label", "")) == _squash(pid):
+                href = h
+                break
+        parcels.append(GridParcel(
+            parcel_id=pid,
+            owner=cell("owner", _FALLBACK_COLS["owner"]),
+            address=cell("address", _FALLBACK_COLS["address"]),
+            subdivision=cell("subdivision", _FALLBACK_COLS["subdivision"]),
+            detail_href=href,
+        ))
+    return parcels
+
+
+def _base_url(search_url: str) -> str:
+    parts = urlsplit(search_url)
+    return f"{parts.scheme}://{parts.netloc}"
+
+
+def typeahead_variants(session, cand: str, cfg: Config) -> list[str]:
+    """Best-effort: how the county itself records names close to `cand`.
+
+    Uses the page's own autocomplete API. Requires a QPS token in the page;
+    returns [] when it cannot be found (the plain search still works).
+    """
+    try:
+        token = session.eval(FIND_QPS_JS)
+        if not token:
+            return []
+        url = (f"{_base_url(cfg.search_url)}/api/UpmTypeahead/Name"
+               f"?QPS={token}&text={quote(cand)}&sourceId=undefined&archiveTag=")
+        data = session.eval(FETCH_JSON_JS, url)
+        names = []
+        for item in data if isinstance(data, list) else []:
+            if isinstance(item, dict):
+                n = (item.get("OwnerName") or "").strip()
+                if n and n.lower() != cand.lower() and n not in names:
+                    names.append(n)
+        return names[: cfg.typeahead_max]
+    except Exception:
+        return []
+
+
+def _postback_with_retry(session, js, arg, cfg):
+    html = session.eval(js, arg)
+    for _ in range(cfg.request_retries):
+        if not looks_like_challenge(html):
+            return html
+        session.ensure_ready()
+        html = session.eval(js, arg)
+    if looks_like_challenge(html):
+        raise RuntimeError("search response is a Cloudflare challenge page "
+                           "(session clearance failed)")
+    return html
+
+
+def _search_payload(controls: dict, cand: str) -> dict:
+    """Build the POST payload for the discovered search trigger."""
+    s = controls["search"]
+    p = {"name_input_id": controls["name_input_id"], "name_value": cand,
+         "event_target": "", "event_argument": "",
+         "submit_name": "", "submit_value": ""}
+    if s.get("kind") == "submit":
+        p["submit_name"] = s.get("name") or ""
+        p["submit_value"] = s.get("value") or "Search"
+    else:
+        p["event_target"] = s.get("target") or ""
+        p["event_argument"] = s.get("argument") or ""
+    return p
+
+
+def search_candidates(session, cand: str, cfg: Config,
+                      controls: dict | None = None) -> tuple[list[GridParcel], int]:
+    """Run one owner search (incl. pagination). Returns (parcels, pages)."""
+    controls = controls or default_controls(cfg)
+    grid_arg = lambda html: {"html": html, "gridSel": controls.get("grid_sel")}
+    html = _postback_with_retry(session, SEARCH_POSTBACK_JS,
+                                _search_payload(controls, cand), cfg)
+    parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
+    parcels = parse_grid_result(parsed)
+    pages = 1
+    visited: set[tuple[str, str, str]] = set()
+
+    while pages < cfg.max_pages_per_search:
+        nxt = next((p for p in (parsed.get("pagers") or [])
+                    if (p["target"], p["argument"], p["label"]) not in visited), None)
+        if not nxt:
+            break
+        visited.add((nxt["target"], nxt["argument"], nxt["label"]))
+        time.sleep(cfg.page_delay)
+        html = _postback_with_retry(session, POSTBACK_GENERIC_JS,
+                                    {"target": nxt["target"],
+                                     "argument": nxt["argument"]}, cfg)
+        parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
+        for p in parse_grid_result(parsed):
+            if p.parcel_id not in {q.parcel_id for q in parcels}:
+                parcels.append(p)
+        pages += 1
+    return parcels, pages
+
+
+def fetch_detail(session, href: str, cfg: Config) -> dict:
+    """Fetch one detail page in-page. Returns {'html': str, 'text': str}."""
+    for attempt in range(cfg.request_retries + 1):
+        data = session.eval(FETCH_DETAIL_JS, href)
+        if data and not looks_like_challenge(data.get("html", "")):
+            return data
+        session.ensure_ready()
+    raise RuntimeError(f"detail fetch kept returning challenge pages: {href}")

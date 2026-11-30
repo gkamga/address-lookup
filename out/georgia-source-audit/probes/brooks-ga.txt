@@ -1,0 +1,21 @@
+[probe] county: Brooks County, GA (brooks-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BrooksCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 114 parcel(s) (1 page(s))
+   001 00023  |  PATRICIA M & SMITH TIMOTHY L  |  1698 WALDEN RD
+   002 00223  |  ANGELA SMITH C/O ANGELA TURNER  |  SHELLEY RD
+   002 0025  |  ROSCOE SR SMITH  |  743 SHELLEY RD
+[probe] detail '001 00023' -> 3059B text, extracted:
+   owners       : PATRICIA M & SMITH
+   address      : 1698 WALDEN RD
+   city/state   : PAVO, GA
+   zip          : 31778
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Brooks County, GA

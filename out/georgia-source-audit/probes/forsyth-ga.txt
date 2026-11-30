@@ -1,0 +1,21 @@
+[probe] county: Forsyth County, GA (forsyth-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ForsythCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 499 parcel(s) (1 page(s))
+   002 012  |  SMITH MICHAEL DAVID  |  9215 OLD FEDERAL RD
+   002 012T001  |  PRATT ROBERT C/O MICHAEL D. SMITH  |  9215 OLD FEDERAL RD
+   003 018  |  CANN KAYDEN NOEL & SMITH BRANDON LEE  |  9410 OLD PRESERVE TRL
+[probe] detail '002 012' -> 2944B text, extracted:
+   owners       : SMITH MICHAEL DAVID; 9215 OLD FEDERAL RD; BALL GROUND GA 30107; Assessment Information; 2026202520242023; LUC0120012001200120; ClassA3R3R3R3; +Land Value$129,040$129,040$96,780$104,230; +Building Value$400$400$380$370; =Total Value$129,440$129,440$97,160$104,600; Assessed Value$51,776$51,776$38,864$41,840
+   address      : 9215 OLD FEDERAL RD BALL GROUND GA 30107
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Forsyth County, GA

@@ -1,0 +1,123 @@
+{
+  "lumpkin-ga": {
+    "name": "Lumpkin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=991&LayerID=20168&PageTypeID=2&PageID=8780",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:18:34-05:00",
+    "transcript": "out/georgia-source-audit/probes/lumpkin-ga.followup.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=991&LayerID=20168&PageTypeID=4&PageID=8782&Q=443239430&KeyValue=002++++030",
+    "record": {
+      "parcel_id": "002 030",
+      "owners": [
+        "JOHNSON CHRISTOPHER L"
+      ],
+      "property_address": "1897 NIMBLEWILL GAP ROAD",
+      "city": "DAHLONEGA",
+      "state": "GA",
+      "zip_code": "30533",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "dawson-ga": {
+    "name": "Dawson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=676&LayerID=11636&PageTypeID=2&PageID=5340",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:18:40-05:00",
+    "transcript": "out/georgia-source-audit/probes/dawson-ga.followup.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=676&LayerID=11636&PageTypeID=4&PageID=5339&Q=1714240763&KeyValue=008++++002+002",
+    "record": {
+      "parcel_id": "008 002 002",
+      "owners": [
+        "JOHNSON SHARON C & HENRY P"
+      ],
+      "property_address": "HWY 52",
+      "city": "DAWSONVILLE",
+      "state": "GA",
+      "zip_code": "30534",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "jefferson-ga": {
+    "name": "Jefferson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:18:46-05:00",
+    "transcript": "out/georgia-source-audit/probes/jefferson-ga.followup.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=670&LayerID=11355&PageTypeID=4&PageID=4730&Q=741957896&KeyValue=0009+018",
+    "record": {
+      "parcel_id": "0009 018",
+      "owners": [
+        "JOHNSON LENNIE THOMAS &"
+      ],
+      "property_address": "EDGEHILL RD",
+      "city": "EVANS",
+      "state": "GA",
+      "zip_code": "30809",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "jenkins-ga": {
+    "name": "Jenkins County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:18:54-05:00",
+    "transcript": "out/georgia-source-audit/probes/jenkins-ga.followup.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=745&LayerID=11782&PageTypeID=4&PageID=5508&Q=1487797021&KeyValue=001+001",
+    "record": {
+      "parcel_id": "001 001",
+      "owners": [
+        "JOHNSON DEBORAH C &"
+      ],
+      "property_address": "3138 SOUTH HERNDON ROAD",
+      "city": "MILLEN",
+      "state": "GA",
+      "zip_code": "30442",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "stewart-ga": {
+    "name": "Stewart County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith Gordon",
+    "exit_code": 1,
+    "status": "needs_review",
+    "issues": [],
+    "checked_at": "2026-11-29T23:19:00-05:00",
+    "transcript": "out/georgia-source-audit/probes/stewart-ga.followup.txt"
+  }
+}

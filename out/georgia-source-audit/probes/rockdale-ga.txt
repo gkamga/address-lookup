@@ -1,0 +1,21 @@
+[probe] county: Rockdale County, GA (rockdale-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=RockdaleCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 529 parcel(s) (1 page(s))
+   0020010009  |  THOMAS JR. ROLAND & SMITH LUCILE J  |  4653 SW FLAT BRIDGE RD
+   002001003E  |  SMITH MILTON & SMITH TEOLA  |  4599 SW FLAT BRIDGE RD
+   0030010005  |  EK SMITH PROPERTY & TIMBER MANAGEMENT LLC  |  2435 SW GWEN RD
+[probe] detail '0020010009' -> 4357B text, extracted:
+   owners       : THOMAS JR. ROLAND & SMITH LUCILE J
+   address      : 4653 SW FLAT BRIDGE RD
+   city/state   : STOCKBRIDGE, GA
+   zip          : 30281
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Rockdale County, GA

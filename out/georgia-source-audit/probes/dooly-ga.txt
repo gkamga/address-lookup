@@ -1,0 +1,21 @@
+[probe] county: Dooly County, GA (dooly-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DoolyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 157 parcel(s) (1 page(s))
+   10 1J  |  SMITH CHARLES RALPH  |  HALIFAX RD
+   102 11A  |  SMITH KATHY R  |  390 WILLIFORD CROSSING RD
+   106 7A  |  SMITH ZACHARY DAVID  |  975 HWY 27
+[probe] detail '10 1J' -> 3574B text, extracted:
+   owners       : SMITH CHARLES RALPH
+   address      : HALIFAX RD
+   city/state   : UNADILLA, GA
+   zip          : 31091
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dooly County, GA

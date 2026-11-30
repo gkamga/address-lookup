@@ -1,0 +1,21 @@
+[probe] county: Houston County, GA (houston-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 500 parcel(s) (1 page(s))
+   00005A 045000  |  JOHNSON SAMUEL  |  102 JOSHUA ST
+   00005B 013000  |  JOHNSON PATRICIA A  |  124 TOOMER RD
+   000060 024000  |  JOHNSON VERNESSA  |  113 DUKE RD
+[probe] detail '00005A 045000' -> 4662B text, extracted:
+   owners       : JOHNSON SAMUEL
+   address      : 102 JOSHUA ST
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Houston County, GA

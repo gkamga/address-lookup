@@ -1,0 +1,21 @@
+[probe] county: Jefferson County, GA (jefferson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 334 parcel(s) (1 page(s))
+   0006 017  |  LOYD JOHN B EST C/O MINNIE SMITH  |  HARDEMAN RD
+   0018 024  |  SMITH DONNA H & G DAVID HADDEN &  |  GREEN ST
+   0018 024S  |  SMITH DONNA H & G DAVID HADDEN &  |  1081 N GREEN ST
+[probe] detail '0006 017' -> 2284B text, extracted:
+   owners       : LOYD JOHN B EST
+   address      : HARDEMAN RD
+   city/state   : MIAMI GARDEN, FL
+   zip          : 33056
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Jefferson County, GA

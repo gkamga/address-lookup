@@ -1,0 +1,21 @@
+[probe] county: Wayne County, GA (wayne-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 250 parcel(s) (1 page(s))
+   100-44-3  |  SMITH GINGER A & JUDY A LANDON  |  
+   100-9  |  SMITH GINGER A & JUDY A LANDON  |  
+   10-11-1  |  SMITH JR BENNY ANTHONY  |  311 A B SMITH RD
+[probe] detail '10-11-1' -> 3254B text, extracted:
+   owners       : SMITH JR BENNY ANTHONY
+   address      : 311 A B SMITH RD
+   city/state   : ORANGE PARK, FL
+   zip          : 32065
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wayne County, GA

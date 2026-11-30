@@ -1,0 +1,21 @@
+[probe] county: Effingham County, GA (effingham-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl03_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl03$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   02190008  |  SMITH DAVID E AND TRICIA M  |  176 PRYOR RD
+   02290006  |  SMITH MOSES C AND SHIRLEY MAE AND  |  388 OLIVER KILDARE RD
+   02290006A00  |  SMITH RONALD O AND SYLVIA Y  |  392 OLIVER KILDARE RD
+[probe] detail '02190008' -> 3768B text, extracted:
+   owners       : SMITH DAVID E AND TRICIA M
+   address      : 176 PRYOR RD
+   city/state   : NEWINGTON, GA
+   zip          : 30446
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Effingham County, GA

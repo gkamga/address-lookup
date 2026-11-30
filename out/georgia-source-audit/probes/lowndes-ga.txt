@@ -1,0 +1,21 @@
+[probe] county: Lowndes County, GA (lowndes-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LowndesCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   0008 070  |  SMITH KAY S  |  8620 OLD VALDOSTA RD
+   0008 071  |  SMITH KAY SPIKER  |  OLD VALDOSTA RD
+   0017 058  |  SMITH COURTLAND W JR & CINDY H  |  7974 MACARTHUR LN
+[probe] detail '0008 070' -> 4651B text, extracted:
+   owners       : SMITH KAY S
+   address      : 8620 OLD VALDOSTA RD
+   city/state   : HAHIRA, GA
+   zip          : 31632
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lowndes County, GA

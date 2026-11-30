@@ -1,0 +1,21 @@
+[probe] county: Cook County, GA (cook-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CookCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 117 parcel(s) (1 page(s))
+   0007 006  |  SMITH PAMELA LINDA  |  93 LITTLE RIVER RD
+   0013 030  |  CARTER ELIZABETH SMITH  |  664 CLARK SMITH RD
+   0015 048  |  SMITH JOHN R III & MARGARET  |  5383 OLD UNION RD
+[probe] detail '0007 006' -> 2637B text, extracted:
+   owners       : SMITH PAMELA LINDA
+   address      : 93 LITTLE RIVER RD
+   city/state   : LENOX, GA
+   zip          : 31637
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Cook County, GA

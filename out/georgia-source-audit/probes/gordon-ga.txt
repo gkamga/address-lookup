@@ -1,0 +1,21 @@
+[probe] county: Gordon County, GA (gordon-ga)
+[probe] search URL: https://beacon.schneidercorp.com/Application.aspx?AppID=629&LayerID=11198&PageTypeID=2&PageID=4596
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 393 parcel(s) (1 page(s))
+   002 037  |  Smith William P Jr  |  702 W LINE ST
+   003 090  |  Smith Ricky Lee & Stacy S  |  239 DEERFIELD LN
+   003 095A  |  Smith Jonas  |  Pocket RD
+[probe] detail '002 037' -> 6059B text, extracted:
+   owners       : Smith William P Jr
+   address      : 702 W LINE ST
+   city/state   : Adairsville, GA
+   zip          : 30103
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Gordon County, GA

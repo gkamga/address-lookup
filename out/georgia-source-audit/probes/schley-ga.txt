@@ -1,0 +1,21 @@
+[probe] county: Schley County, GA (schley-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=SchleyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 82 parcel(s) (1 page(s))
+   0330144000200A  |  SMITH ESTATE, ALDRIDGE C/O PECORAL HOLT  |  W J STOREY ROAD
+   03301440003  |  SMITH ESTATE, ALDRIDGE C/O PECORAL HOLT  |  W J STOREY ROAD
+   0330144000300A  |  SMITH, EARNEST & GRACIE  |  2593 W J STOREY ROAD
+[probe] detail '0330144000200A' -> 2470B text, extracted:
+   owners       : SMITH ESTATE, ALDRIDGE
+   address      : W J STOREY ROAD
+   city/state   : BUENA VISTA, GA
+   zip          : 31803
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Schley County, GA

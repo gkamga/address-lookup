@@ -1,0 +1,21 @@
+[probe] county: Wilcox County, GA (wilcox-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=939&LayerID=18333&PageTypeID=2&PageID=8178
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 69 parcel(s) (1 page(s))
+   002 012 004  |  SMITH RILEY AND KINDAL  |  4908 MCGLAMRY RD
+   003 011  |  SMITH KEVIN  |  PINEVIEW-PITTS RD
+   003 011 002  |  SMITH KEVIN  |  PINEVIEW-PITTS RD
+[probe] detail '002 012 004' -> 3527B text, extracted:
+   owners       : SMITH RILEY AND KINDAL
+   address      : 4908 MCGLAMRY RD
+   city/state   : ROCHELLE, GA
+   zip          : 31079
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wilcox County, GA

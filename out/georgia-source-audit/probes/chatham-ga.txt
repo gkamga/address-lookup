@@ -1,0 +1,21 @@
+[probe] county: Chatham County, GA (chatham-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ChathamCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 1000 parcel(s) (1 page(s))
+   10011 01019  |  SMITH DONALD S AS TRUSTEE*  |  224 CATALINA DR
+   10011 01020  |  SMITH DONALD STOKES  |  226 CATALINA DR
+   10011 02006  |  SMITH JR HENRY T & ELIZABETH B*  |  128 SAN MARCO DR
+[probe] detail '10011 01019' -> 3413B text, extracted:
+   owners       : SMITH DONALD S AS TRUSTEE*; 226 CATALINA DR; TYBEE ISLAND GA 31328; Assessment; 2026 Certified2025 Certified2024 Certified2023 Certified2022 Certified2021 Certified; LUCRESRESRESRESRESRES; ClassR3R3R3R3R3R3; +Land Value$546,700$546,700$546,700$255,100$255,100$255,100; +Building Value$63,300$62,900$63,800$0$0$0; =Total Value$610,000$609,600$610,500$255,100$255,100$255,100; Assessed Value$244,000$243,840$244,200$102,040$102,040$102,040
+   address      : 224 CATALINA DR
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Chatham County, GA

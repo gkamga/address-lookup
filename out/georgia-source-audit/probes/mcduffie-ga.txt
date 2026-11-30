@@ -1,0 +1,21 @@
+[probe] county: McDuffie County, GA (mcduffie-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=McduffieCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 164 parcel(s) (1 page(s))
+   00080022C00  |  SMITH NICOLE D  |  2304 RIDGE RD NW
+   00100007A00  |  SMITH MARSHA PILGRIM & SMITH JAMES WALKER JR  |  3700 CEDAR ROCK RD NW
+   00100037B00  |  THOMASON ALEXIS SMITH  |  CEDAR ROCK RD NW
+[probe] detail '00080022C00' -> 3816B text, extracted:
+   owners       : SMITH NICOLE D
+   address      : 2304 RIDGE RD
+   city/state   : NORWOOD, GA
+   zip          : 30821
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — McDuffie County, GA

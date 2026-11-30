@@ -1,0 +1,21 @@
+[probe] county: Jones County, GA (jones-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JonesCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 233 parcel(s) (1 page(s))
+   G03 00 011  |  SMITH AMY H & WILLIAM T ESTATE  |  263 STONEGABLES DR
+   G03 00 108  |  SMITH MATTIE LOU C/O TRACIE BRISON-POUNDS  |  HIGHVIEW ST
+   G04 00 185  |  SMITH MICAH S  |  TANGLEWOOD DR
+[probe] detail 'G03 00 011' -> 3356B text, extracted:
+   owners       : SMITH AMY H & WILLIAM T ESTATE
+   address      : 263 STONEGABLES DR
+   city/state   : GRAY, GA
+   zip          : 31032
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jones County, GA

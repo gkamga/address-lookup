@@ -1,0 +1,21 @@
+[probe] county: Towns County, GA (towns-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 168 parcel(s) (1 page(s))
+   0002 035  |  DAVIS CHERI LEE SMITH  |  
+   0007 010  |  SMITH EARL S  |  7738 GUMLOG RD
+   0007 037B  |  SMITH CONNIE  |  STHWY 66
+[probe] detail '0007 010' -> 3159B text, extracted:
+   owners       : SMITH EARL S
+   address      : 7738 GUMLOG RD
+   city/state   : YOUNG HARRIS, GA
+   zip          : 30582
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Towns County, GA

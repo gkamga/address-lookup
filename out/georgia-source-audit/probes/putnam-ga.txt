@@ -1,0 +1,21 @@
+[probe] county: Putnam County, GA (putnam-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PutnamCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 262 parcel(s) (1 page(s))
+   009 011  |  SMITH DOUGLAS L & KATHI P  |  889 GLADES RD
+   010 006002  |  SMITH SHERI M  |  655 SHADY DALE RD
+   010 007001  |  SMITH CHARLES D & SHERI M  |  631 SHADY DALE RD
+[probe] detail '009 011' -> 3695B text, extracted:
+   owners       : SMITH DOUGLAS L & KATHI P
+   address      : 889 GLADES RD
+   city/state   : CONYERS, GA
+   zip          : 30013
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Putnam County, GA

@@ -1,0 +1,21 @@
+[probe] county: Twiggs County, GA (twiggs-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TwiggsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 104 parcel(s) (1 page(s))
+   DV01 006  |  SMITH PATRICIA & RONALD  |  21885 HWY 80
+   DV01 017  |  SMITH H MILLARD & LINDA H  |  162 COOL SPRINGS RD
+   DV02 009  |  SMITH H MILLARD & LINDA H  |  195 COOL SPRINGS RD
+[probe] detail 'DV01 006' -> 3226B text, extracted:
+   owners       : SMITH PATRICIA & RONALD
+   address      : 21885 HWY 80
+   city/state   : DANVILLE, GA
+   zip          : 31017
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Twiggs County, GA

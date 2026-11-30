@@ -1,0 +1,21 @@
+[probe] county: Douglas County, GA (douglas-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=988&LayerID=20162&PageTypeID=2&PageID=8760
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   00010350019  |  SMITH, ANNETTE M. & PERKINS, KIM I.  |  RIVER RIDGE DR OFF
+   00020350003  |  SMITH, HOKE S. & SANDRA K  |  5710 HWY 166
+   00020350025  |  SMITH, ANNETTE M. & PERKINS, KIM I.  |  6190 RIVER RIDGE DR
+[probe] detail '00010350019' -> 2642B text, extracted:
+   owners       : Primary Owner; SMITH, ANNETTE M. & PERKINS, KIM I.
+   address      : RIVER RIDGE DR OFF
+   city/state   : DOUGLASVILLE, GA
+   zip          : 30135
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Douglas County, GA

@@ -1,0 +1,21 @@
+[probe] county: Brantley County, GA (brantley-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 258 parcel(s) (1 page(s))
+   0096F 057  |  CLIFTON SMITH SHEILA SMITH  |  57 FOX RIDGE
+   0096H 002  |  LINVAL SMITH  |  2 SATILLA PLANTATION
+   0105C 105  |  SHANNON M SMITH  |  SATILLA PLANTATION
+[probe] detail '0096F 057' -> 2650B text, extracted:
+   owners       : CLIFTON SMITH
+   address      : 57 FOX RIDGE
+   city/state   : FORT LAUDERDALE, FL
+   zip          : 33321
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Brantley County, GA

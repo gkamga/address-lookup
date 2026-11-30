@@ -1,0 +1,21 @@
+[probe] county: Lee County, GA (lee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LeeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 206 parcel(s) (1 page(s))
+   005 003  |  SMITH LUCIUS C II  |  US HIGHWAY 82
+   006 002  |  SMITH ERNEST REEDER III & SMITH VIVIAN ANN BARBAREE  |  162 WINIFRED ROAD
+   008C 027  |  SMITHVILLE SEED CO INC  |  MAIN STREET
+[probe] detail '005 003' -> 2612B text, extracted:
+   owners       : SMITH LUCIUS C II
+   address      : US HIGHWAY 82
+   city/state   : DAWSON, GA
+   zip          : 39842
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lee County, GA

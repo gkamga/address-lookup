@@ -1,0 +1,21 @@
+[probe] county: Baker County, GA (baker-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=713&LayerID=11418&PageTypeID=2&PageID=4892
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 21 parcel(s) (1 page(s))
+   00020011  |  SMITH LARRY SCOTT  |  IVEYS MILL RD
+   00030004A00  |  SMITH KENNETH J & LUCINDA  |  471 PATMOS MILFORD
+   00040011  |  CHEROKEE ROSE RANCH LLC C/O TONY SMITH  |  54 CHEROKEE ROSE RD
+[probe] detail '00020011' -> 2604B text, extracted:
+   owners       : SMITH LARRY SCOTT
+   address      : IVEYS MILL RD
+   city/state   : CAMILLA, GA
+   zip          : 31730
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Baker County, GA

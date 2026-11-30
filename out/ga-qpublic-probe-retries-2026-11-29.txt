@@ -1,0 +1,224 @@
+Targeted sample-name retries for first-hit parcels without property addresses.
+
+[probe] county: Burke County, GA (burke-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Wynder C'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Wynder C' -> 2 parcel(s) (1 page(s))
+   002 004  |  SMITH WYNDER C  |  229 ROBERT JOHNSON ROAD
+   013 001C  |  SMITH WYNDER C  |  ROBERT JOHNSON ROAD
+[probe] detail '002 004' -> 5275B text, extracted:
+   owners       : SMITH WYNDER C
+   address      : 229 ROBERT JOHNSON ROAD
+   city/state   : WADLEY, GA
+   zip          : 30477
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Burke County, GA
+
+========================================================================
+[probe] county: Clinch County, GA (clinch-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith D Terry'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith D Terry' -> 13 parcel(s) (1 page(s))
+   006 003  |  SMITH D TERRY  |  
+   007 002  |  SMITH DANNY TERRY  |  
+   020 008  |  SMITH DANNY TERRY  |  
+[probe] detail '006 003' -> 3703B text, extracted:
+   owners       : SMITH D TERRY
+   address      : Not shown on site
+   city/state   : THOMASVILLE, GA
+   zip          : 31792
+   subdivision  : Not shown on site
+[probe] !! detail extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Clinch County, GA
+
+========================================================================
+[probe] county: Effingham County, GA (effingham-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Suter Donna'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl03_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Suter Donna' -> 500 parcel(s) (1 page(s))
+   00000000PP0  |  EFFINGHAM COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY  |  
+   02010001  |  SUTER DONNA  |  8306 OLD LOUISVILLE RD
+   02010002  |  KNIPHER LAND MANAGEMENT LLC  |  OLD LOUISVILLE RD
+[probe] detail '00000000PP0' -> 2546B text, extracted:
+   owners       : EFFINGHAM COUNTY INDUSTRIAL DEVELOPMENT
+   address      : Not shown on site
+   city/state   : RINCON, GA
+   zip          : 31326
+   subdivision  : Not shown on site
+[probe] !! detail extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Effingham County, GA
+
+========================================================================
+[probe] county: Long County, GA (long-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LongCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Richard Chester III'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Richard Chester III' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Long County, GA
+
+========================================================================
+[probe] county: Pickens County, GA (pickens-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Martha Sue'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Martha Sue' -> 3 parcel(s) (1 page(s))
+   002 005  |  SMITH MARTHA SUE  |  JONES MOUNTAIN RD
+   002 005 001  |  SMITH MARTHA SUE BOBO KENNETH B  |  JONES MOUNTAIN RD
+   002 006  |  SMITH MARTHA SUE BOBO KENNETH B  |  2627 JONES MOUNTAIN RD
+[probe] detail '002 005' -> 2726B text, extracted:
+   owners       : SMITH MARTHA SUE
+   address      : JONES MOUNTAIN RD
+   city/state   : TALKING ROCK, GA
+   zip          : 30175
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pickens County, GA
+
+========================================================================
+[probe] county: Stewart County, GA (stewart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith G Ansley'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith G Ansley' -> 2 parcel(s) (1 page(s))
+   040 018  |  SMITH G ANSLEY & WILLIAM C WEST III  |  491 PHILADELPHIA CHURCH RD
+   PB-1338  |  SMITH GERALD ANSLEY  |  
+[probe] detail '040 018' -> 3068B text, extracted:
+   owners       : SMITH G ANSLEY &
+   address      : 491 PHILADELPHIA CHURCH RD
+   city/state   : CAMILLA, GA
+   zip          : 31730
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Stewart County, GA
+
+========================================================================
+[probe] county: Telfair County, GA (telfair-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Shelley Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Shelley Smith' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Telfair County, GA
+
+========================================================================
+[probe] county: Towns County, GA (towns-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Earl S'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Earl S' -> 2 parcel(s) (1 page(s))
+   0007 010  |  SMITH EARL S  |  7738 GUMLOG RD
+   PB-2139  |  SMITH EARL S  |  
+[probe] detail '0007 010' -> 3159B text, extracted:
+   owners       : SMITH EARL S
+   address      : 7738 GUMLOG RD
+   city/state   : YOUNG HARRIS, GA
+   zip          : 30582
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Towns County, GA
+
+========================================================================
+[probe] county: Turner County, GA (turner-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith Larry J'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith Larry J' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Turner County, GA
+
+========================================================================
+[probe] county: Union County, GA (union-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith David Karla'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith David Karla' -> 2 parcel(s) (1 page(s))
+   002 012  |  SMITH DAVID & KARLA  |  
+   002 012 A  |  SMITH DAVID & KARLA  |  214 MULL VALLEY RD
+[probe] detail '002 012' -> 2945B text, extracted:
+   owners       : SMITH DAVID & KARLA
+   address      : Not shown on site
+   city/state   : MORGANTON, GA
+   zip          : 30560
+   subdivision  : Not shown on site
+[probe] !! detail extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Union County, GA
+
+========================================================================
+[probe] county: Wayne County, GA (wayne-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Benny Anthony Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Benny Anthony Smith' -> 4 parcel(s) (1 page(s))
+   10-11-1  |  SMITH JR BENNY ANTHONY  |  311 A B SMITH RD
+   10-12-7  |  SMITH BENNY ANTHONY JR  |  A B SMITH
+   10-9-1  |  SMITH BENNY ANTHONY  |  A B SMITH RD
+[probe] detail '10-11-1' -> 3254B text, extracted:
+   owners       : SMITH JR BENNY ANTHONY
+   address      : 311 A B SMITH RD
+   city/state   : ORANGE PARK, FL
+   zip          : 32065
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wayne County, GA
+
+========================================================================

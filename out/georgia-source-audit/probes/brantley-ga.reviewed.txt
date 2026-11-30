@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Brantley County, GA (brantley-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 258 parcel(s) (1 page(s))
+   0096H 002  |  LINVAL SMITH  |  2 SATILLA PLANTATION
+   0105C 105  |  SHANNON M SMITH  |  SATILLA PLANTATION
+   0111D 011  |  PRESTON GARY SMITH  |  267 HAWKS LANDING DR
+[probe] detail '0096H 002' -> 2701B text, extracted:
+   owners       : LINVAL SMITH
+   address      : 2 SATILLA PLANTATION
+   city/state   : MIAMI, FL
+   zip          : 33147
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Brantley County, GA

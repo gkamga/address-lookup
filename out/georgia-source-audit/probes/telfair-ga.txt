@@ -1,0 +1,21 @@
+[probe] county: Telfair County, GA (telfair-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 218 parcel(s) (1 page(s))
+   004 00 011  |  ELKINS CATHY SMITH  |  
+   005 00 004  |  ELKINS CATHY SMITH  |  
+   005 00 008  |  TOMBERLIN BRENT REGAN & SHELLEY SMITH  |  TELFAIR LINE RD
+[probe] detail '005 00 008' -> 3053B text, extracted:
+   owners       : TOMBERLIN BRENT REGAN & SHELLEY SMITH
+   address      : TELFAIR LINE RD
+   city/state   : RHINE, GA
+   zip          : 31077
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Telfair County, GA

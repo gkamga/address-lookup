@@ -1,0 +1,21 @@
+[probe] county: Lamar County, GA (lamar-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LamarCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 266 parcel(s) (1 page(s))
+   004 022 B  |  The Smith Revocable Living Trust  |  528 SOUTH 6TH ST EXT
+   006 013 C  |  Smith Bryson Cole Hughes Makena Jordan  |  153 TRICE RD
+   006 014  |  Smith Donald Wayne  |  372 MCLEAN RD
+[probe] detail '004 022 B' -> 4571B text, extracted:
+   owners       : The Smith Revocable Living Trust
+   address      : 528 SOUTH 6TH ST EXT
+   city/state   : Milner, GA
+   zip          : 30257
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lamar County, GA

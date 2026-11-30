@@ -1,0 +1,21 @@
+[probe] county: Macon County, GA (macon-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MaconCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 215 parcel(s) (1 page(s))
+   1003O 0038  |  SMITH & SONS TIMBER COMPANY LLC  |  OLIVER JONES RD
+   1007O 0004U  |  SMITH SYLVIA ANN HARTMAN  |  EVERETT WOOD RD
+   1008O 0005B  |  SMITH ROBERT  |  903 TRAVELERS HOME CHURCH RD
+[probe] detail '1003O 0038' -> 3178B text, extracted:
+   owners       : SMITH & SONS TIMBER COMPANY LLC
+   address      : OLIVER JONES RD
+   city/state   : AMERICUS, GA
+   zip          : 31709
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Macon County, GA

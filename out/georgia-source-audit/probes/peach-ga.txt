@@ -1,0 +1,21 @@
+[probe] county: Peach County, GA (peach-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PeachCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 285 parcel(s) (1 page(s))
+   006 014  |  JANIE ESTATE SMITH C/O RUBYE SMITH  |  DOLES RD
+   007 034  |  MAX SMITH JR HORNE  |  3321 RIVER RD
+   008D 045  |  JIMMY SMITH BERTHA POSTELL  |  255 SUNSET DR
+[probe] detail '006 014' -> 2190B text, extracted:
+   owners       : JANIE ESTATE SMITH
+   address      : DOLES RD
+   city/state   : FORT VALLEY, GA
+   zip          : 31030
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Peach County, GA

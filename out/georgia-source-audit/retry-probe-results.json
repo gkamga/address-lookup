@@ -1,0 +1,264 @@
+{
+  "bacon-ga": {
+    "name": "Bacon County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:16-05:00",
+    "transcript": "out/georgia-source-audit/probes/bacon-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=711&LayerID=11416&PageTypeID=4&PageID=4885&Q=755247112&KeyValue=001+070001",
+    "record": {
+      "parcel_id": "001 070001",
+      "owners": [
+        "Glenda G Johnson"
+      ],
+      "property_address": "520 HAYESTOWN RD",
+      "city": "Nicholls",
+      "state": "GA",
+      "zip_code": "31554",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "calhoun-ga": {
+    "name": "Calhoun County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CalhounCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:26-05:00",
+    "transcript": "out/georgia-source-audit/probes/calhoun-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=703&LayerID=11447&PageTypeID=4&PageID=5388&Q=142831796&KeyValue=0023+012",
+    "record": {
+      "parcel_id": "0023 012",
+      "owners": [
+        "BROWN ROZELL JOHNSON"
+      ],
+      "property_address": "2640 HWY 41",
+      "city": "MORGAN",
+      "state": "GA",
+      "zip_code": "39866-2615",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "candler-ga": {
+    "name": "Candler County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CandlerCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:31-05:00",
+    "transcript": "out/georgia-source-audit/probes/candler-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=799&LayerID=11965&PageTypeID=4&PageID=5934&Q=769883742&KeyValue=005++++035",
+    "record": {
+      "parcel_id": "005 035",
+      "owners": [
+        "SMITH, EUGENE"
+      ],
+      "property_address": "2223 COOL SPRINGS CHURCH RD",
+      "city": "METTER",
+      "state": "GA",
+      "zip_code": "30439-0064",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "charlton-ga": {
+    "name": "Charlton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:38-05:00",
+    "transcript": "out/georgia-source-audit/probes/charlton-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=728&LayerID=11769&PageTypeID=4&PageID=5443&Q=567130373&KeyValue=0009B+004",
+    "record": {
+      "parcel_id": "0009B 004",
+      "owners": [
+        "ROBERT & JOHNSON"
+      ],
+      "property_address": "123 OAK RIDGE DR",
+      "city": "ST GEORGE",
+      "state": "GA",
+      "zip_code": "31562",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "grady-ga": {
+    "name": "Grady County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=GradyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:47-05:00",
+    "transcript": "out/georgia-source-audit/probes/grady-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=742&LayerID=11779&PageTypeID=4&PageID=5493&Q=2112992543&KeyValue=00010002",
+    "record": {
+      "parcel_id": "00010002",
+      "owners": [
+        "TRUITT ROSALYN JOHNSON"
+      ],
+      "property_address": "COUNTY LINE RD",
+      "city": "SAVANNAH",
+      "state": "GA",
+      "zip_code": "31405-1096",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "haralson-ga": {
+    "name": "Haralson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HaralsonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:53-05:00",
+    "transcript": "out/georgia-source-audit/probes/haralson-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=744&LayerID=11781&PageTypeID=4&PageID=5503&Q=1802711948&KeyValue=0003+++0006",
+    "record": {
+      "parcel_id": "0003 0006",
+      "owners": [
+        "JOHNSON VIRGINIA D & RUNION WAYNE RUSSEL"
+      ],
+      "property_address": "856 CROSSROADS CH RD",
+      "city": "TALLAPOOSA",
+      "state": "GA",
+      "zip_code": "30176",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "long-ga": {
+    "name": "Long County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=2&PageID=5519",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:14:58-05:00",
+    "transcript": "out/georgia-source-audit/probes/long-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=748&LayerID=11784&PageTypeID=4&PageID=5518&Q=1037627879&KeyValue=004++++042",
+    "record": {
+      "parcel_id": "004 042",
+      "owners": [
+        "SMITH RICHARD CHESTER III"
+      ],
+      "property_address": "14176 CECIL NOBLES HWY",
+      "city": "LUDOWICI",
+      "state": "GA",
+      "zip_code": "31316",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "baldwin-ga": {
+    "name": "Baldwin County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:15:05-05:00",
+    "transcript": "out/georgia-source-audit/probes/baldwin-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=636&LayerID=11985&PageTypeID=4&PageID=5955&Q=2110395506&KeyValue=009+002G",
+    "record": {
+      "parcel_id": "009 002G",
+      "owners": [
+        "JOHNSON JOE ANN T",
+        "3020 ABELIA DR",
+        "AUGUSTA GA 30906",
+        "Owner Info Last Updated 10/28/2025",
+        "January 1, 2026 OwnerJOHNSON JOE ANN T",
+        "Land",
+        "DescriptionSoil ProductivityAcresBase SizeBase RateIncr / decrTotal Land-Value",
+        "PRIMARY SITE10.670.5150007500 / 15000$10,530",
+        "Accessory Information",
+        "Card 1",
+        "DescriptionYear BuiltDimensions/UnitsIdentical UnitsValue"
+      ],
+      "property_address": "233 KITCHENS RD",
+      "city": "Not shown on site",
+      "state": "Not shown on site",
+      "zip_code": "Not shown on site",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "owner card: no 'CITY, ST ZIP' mailing line found; city/state/zip may be missing",
+        "city/state not found: no 'CITY, ST ZIP' line in the owner card",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "houston-ga": {
+    "name": "Houston County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Johnson",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "checked_at": "2026-11-29T23:15:12-05:00",
+    "transcript": "out/georgia-source-audit/probes/houston-ga.retry.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=671&LayerID=11356&PageTypeID=4&PageID=4733&Q=160143817&KeyValue=00005A++++045000",
+    "record": {
+      "parcel_id": "00005A 045000",
+      "owners": [
+        "JOHNSON SAMUEL"
+      ],
+      "property_address": "102 JOSHUA ST",
+      "city": "Not shown on site",
+      "state": "Not shown on site",
+      "zip_code": "Not shown on site",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "owner card: no 'CITY, ST ZIP' mailing line found; city/state/zip may be missing",
+        "city/state not found: no 'CITY, ST ZIP' line in the owner card"
+      ],
+      "source_url": ""
+    }
+  }
+}

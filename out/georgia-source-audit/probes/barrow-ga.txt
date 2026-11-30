@@ -1,0 +1,21 @@
+[probe] county: Barrow County, GA (barrow-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BarrowCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 421 parcel(s) (1 page(s))
+   AU02 023  |  SMITH LINDA D AND SMITH JOSEPH C  |  1615 SADDLECREEK RD
+   AU02 039  |  SMITH ANNETTE W AND SMITH MELANIE ROBIN  |  1630 SADDLECREEK CT
+   AU02 059  |  THE DIANE K SMITH REVICABLE TRUST DIANE K SMITH TRUSTEE  |  1566 UNION GROVE CH RD
+[probe] detail 'AU02 023' -> 3945B text, extracted:
+   owners       : SMITH LINDA D AND
+   address      : 1615 SADDLECREEK RD
+   city/state   : AUBURN, GA
+   zip          : 30011
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Barrow County, GA

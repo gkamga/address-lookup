@@ -1,0 +1,21 @@
+[probe] county: Decatur County, GA (decatur-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=914&LayerID=17623&PageTypeID=2&PageID=7902
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 348 parcel(s) (1 page(s))
+   00040044  |  SMITH BETTY  |  257 BRINSON AIRBASE RD
+   0005A046  |  SMITH BETTY  |  239 BEAVER CIR
+   00070018A00  |  SMITH CHADWICK LEE  |  276 SMITH LANDING RD
+[probe] detail '00040044' -> 4105B text, extracted:
+   owners       : SMITH BETTY
+   address      : 257 BRINSON AIRBASE RD
+   city/state   : LAKELAND, FL
+   zip          : 33809
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Decatur County, GA

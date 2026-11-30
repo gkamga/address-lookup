@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Charlton County, GA (charlton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 127 parcel(s) (1 page(s))
+   0054 001  |  CHAD K SMITH  |  2714 HAMP CHESSER RD
+   0119 065001  |  NORA J SMITH  |  311 DOVE LN
+   0119A 003  |  KEYSHA L SMITH  |  83 WREN LN
+[probe] detail '0054 001' -> 3064B text, extracted:
+   owners       : CHAD K SMITH
+   address      : 2714 HAMP CHESSER RD
+   city/state   : JACKSONVILLE, FL
+   zip          : 32226
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Charlton County, GA

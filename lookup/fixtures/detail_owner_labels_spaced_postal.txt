@@ -1,0 +1,18 @@
+Example County, GA
+Summary
+Parcel Number
+123.0.0.123.0000
+Location Address
+42 EXAMPLE ST SE ATLANTA
+Legal Description
+EXAMPLE LEGAL DESCRIPTION
+Owner
+EXAMPLE HOLDINGS LLC
+Most Current Owner
+EXAMPLE HOLDINGS LLC
+42 EXAMPLE ST SE
+ATLANTA GA 30315 1512
+Owner Info Last Updated 1/1/2026
+Land
+DescriptionLand TypeLand CodeSquare FeetAcres
+PRIMARY SITES10,0000.2300

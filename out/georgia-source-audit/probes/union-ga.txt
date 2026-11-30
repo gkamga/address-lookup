@@ -1,0 +1,21 @@
+[probe] county: Union County, GA (union-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 284 parcel(s) (1 page(s))
+   002 012  |  SMITH DAVID & KARLA  |  
+   002 012 A  |  SMITH DAVID & KARLA  |  214 MULL VALLEY RD
+   002 020 P  |  SMITH KATRINA K  |  212 MULL LN
+[probe] detail '002 012 A' -> 3418B text, extracted:
+   owners       : SMITH DAVID & KARLA
+   address      : 214 MULL VALLEY RD
+   city/state   : MORGANTON, GA
+   zip          : 30560
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Union County, GA

@@ -1,0 +1,22 @@
+Audit sample selection: prioritise a single owner with a location address within the same owner-search result set.
+[probe] county: Dade County, GA (dade-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DadeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 196 parcel(s) (1 page(s))
+   002 00 004 01  |  Smith Matthew Kevin  |  1209 SMITH Rd
+   002 00 005 00  |  Smith Jr Matthew Kevin  |  1125 SMITH Rd
+   002 00 009 00  |  Smith Mary F  |  916 SMITH Rd
+[probe] detail '002 00 004 01' -> 2789B text, extracted:
+   owners       : Smith Matthew Kevin
+   address      : 1209 SMITH Rd
+   city/state   : Trenton, GA
+   zip          : 30752
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dade County, GA

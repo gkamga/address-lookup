@@ -1,0 +1,21 @@
+[probe] county: Jeff Davis County, GA (jeff-davis-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JeffdavisCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 150 parcel(s) (1 page(s))
+   0004 006B  |  SMITH JAMES L & JANNIE SHARIE'  |  650 WH SMITH RD
+   0005 001  |  SMITH MIKE  |  FLETCHER TATE RD
+   0005 008  |  SMITH GARY K  |  CARVER FLETCHER RD
+[probe] detail '0004 006B' -> 2905B text, extracted:
+   owners       : SMITH JAMES L & JANNIE SHARIE'
+   address      : 650 WH SMITH RD
+   city/state   : DENTON, GA
+   zip          : 31532
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jeff Davis County, GA

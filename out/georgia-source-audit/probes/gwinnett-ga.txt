@@ -1,0 +1,21 @@
+[probe] county: Gwinnett County, GA (gwinnett-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=1282&LayerID=43872&PageTypeID=2&PageID=16058
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 1000 parcel(s) (1 page(s))
+   H050020  |  SMITHVILLE INDUSTRIES INC  |  3000 AMWILER RD
+   H050275  |  JAN R SMITH CONSTRUCTION COMPANY  |  105 HILL ST
+   H060078  |  JAN R SMITH CONSTRUCTION COMPANY  |  105 HILL ST
+[probe] detail 'H050275' -> 2467B text, extracted:
+   owners       : JAN R SMITH CONSTRUCTION COMPANY
+   address      : 105 HILL ST C
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Gwinnett County, GA

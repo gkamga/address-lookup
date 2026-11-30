@@ -1,0 +1,21 @@
+[probe] county: Atkinson County, GA (atkinson-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 121 parcel(s) (1 page(s))
+   0002 004  |  SMITH DONNIE HUGH & MARILYN W  |  669 SMITH METTS RD
+   0002 005  |  DONNIE SMITH RENTALS LLC  |  888 SMITH METTS RD
+   0002 005001  |  SMITH DONNIE & MARILYN  |  
+[probe] detail '0002 004' -> 4108B text, extracted:
+   owners       : SMITH DONNIE HUGH &
+   address      : 669 SMITH METTS RD
+   city/state   : WILLACOOCHEE, GA
+   zip          : 31650
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Atkinson County, GA

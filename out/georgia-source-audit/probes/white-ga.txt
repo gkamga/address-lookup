@@ -1,0 +1,21 @@
+[probe] county: White County, GA (white-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=982&LayerID=19945&PageTypeID=2&PageID=8692
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 260 parcel(s) (1 page(s))
+   003 047  |  SMITH SANDY A SMITH BRIDGET MARIE  |  89 F M RD
+   004E 069  |  SMITH RODNEY  |  325 CREEKVIEW DR
+   004E 140  |  SMITH WILLIAM S  |  20 TIMBERVIEW DR
+[probe] detail '003 047' -> 3299B text, extracted:
+   owners       : Property; Select export file format:; Address labels (5160); Excel (.xlsx); Comma Separated Values (.csv); Tab delimited Values (.tab); International mailing labels that exceed 5 lines are not supported on the Address labels (5160). For international addresses, please use the xlsx, csv or tab download formats.; Show All Owners; Show Parcel ID on Label; Skip Labels; Assessment Notice
+   address      : 89 F M RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — White County, GA

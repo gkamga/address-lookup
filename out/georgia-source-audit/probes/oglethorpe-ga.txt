@@ -1,0 +1,21 @@
+[probe] county: Oglethorpe County, GA (oglethorpe-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=OglethorpeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 285 parcel(s) (1 page(s))
+   002 032  |  Smith Roger D and Brenda S  |  2509 WIREBRIDGE Rd
+   002 033  |  Smith Roger D and Brenda S  |  2511 WIREBRIDGE Rd
+   007 096  |  Smith Joshua Dewayne & Sara Nicole Smith (JTWROS)  |  14 HAMMOND Cour
+[probe] detail '002 032' -> 2877B text, extracted:
+   owners       : Smith Roger D and Brenda S
+   address      : 2509 WIREBRIDGE Rd
+   city/state   : Arnoldsville, GA
+   zip          : 30619
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Oglethorpe County, GA

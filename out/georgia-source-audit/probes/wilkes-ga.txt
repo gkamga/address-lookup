@@ -1,0 +1,21 @@
+[probe] county: Wilkes County, GA (wilkes-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WilkesCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 154 parcel(s) (1 page(s))
+   006 002  |  SMITH LAND & CATTLE COMPANY INC  |  975 CENTERVILLE RD
+   006 004  |  SMITH LAND & CATTLE COMPANY, INC, A GEORGIA CORPORATION  |  496 COLLEY RD
+   006 008  |  SMITH JEFFERY W  |  850 CENTERVILLE RD
+[probe] detail '006 002' -> 2831B text, extracted:
+   owners       : SMITH LAND & CATTLE COMPANY INC
+   address      : 975 CENTERVILLE RD
+   city/state   : COMER, GA
+   zip          : 30629
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wilkes County, GA

@@ -1,0 +1,21 @@
+[probe] county: Webster County, GA (webster-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=774&LayerID=11810&PageTypeID=2&PageID=5649
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 23 parcel(s) (1 page(s))
+   A06 005 001  |  SMITH JACKY & CAROL  |  5933 W CENTERPOINT RD
+   B03 002 002  |  SMITH MATTHEW  |  
+   B08 005 002  |  HANCOCK SANDRA JO SMITH  |  HOLCOMBE DACUS RD
+[probe] detail 'A06 005 001' -> 3282B text, extracted:
+   owners       : SMITH JACKY & CAROL
+   address      : 5933 W CENTERPOINT RD
+   city/state   : RICHLAND, GA
+   zip          : 31825
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Webster County, GA

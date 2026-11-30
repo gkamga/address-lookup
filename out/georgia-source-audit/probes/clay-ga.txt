@@ -1,0 +1,21 @@
+[probe] county: Clay County, GA (clay-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ClayCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 63 parcel(s) (1 page(s))
+   001 003B  |  SMITH HOLLIS  |  68 SWIFT BEND
+   002C 017  |  SMITH ADAM  |  32 LAKEVIEW DR
+   002C 052  |  SMITH VICTORIA R  |  149 SUNFLOWER CT
+[probe] detail '001 003B' -> 2781B text, extracted:
+   owners       : SMITH HOLLIS
+   address      : 68 SWIFT BEND
+   city/state   : GEORGETOWN, GA
+   zip          : 39854
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Clay County, GA

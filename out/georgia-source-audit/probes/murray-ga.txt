@@ -1,0 +1,21 @@
+[probe] county: Murray County, GA (murray-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=756&LayerID=11792&PageTypeID=2&PageID=5559
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 251 parcel(s) (1 page(s))
+   0010B 003  |  SMITH WILLARD H  |  286 HWY
+   0012B 077  |  SMITH VICKI & DAVID  |  4780 76 HWY
+   0012B 081  |  SMITH RAYMOND  |  91 RIDLEY RD
+[probe] detail '0010B 003' -> 3071B text, extracted:
+   owners       : SMITH WILLARD H
+   address      : 286 HWY
+   city/state   : CHATSWORTH, GA
+   zip          : 30705
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Murray County, GA

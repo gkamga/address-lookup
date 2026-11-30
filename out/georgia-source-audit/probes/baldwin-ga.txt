@@ -1,0 +1,21 @@
+[probe] county: Baldwin County, GA (baldwin-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BaldwinCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 424 parcel(s) (1 page(s))
+   002 005  |  SMITH ASHLEY  |  370 KITCHENS RD
+   006A 220  |  SMITH DEVONSHAY & FRENCH SHANOCA  |  119 NEALYS WAY
+   008 009  |  AUSTIN DERICK & SIMMONS OTIS JR & HAMILTON JESSE JR & SMITH MELVIN & ETAL  |  157 KITCHENS RD
+[probe] detail '002 005' -> 3918B text, extracted:
+   owners       : SMITH ASHLEY
+   address      : 370 KITCHENS RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Baldwin County, GA

@@ -1,0 +1,21 @@
+[probe] county: Montgomery County, GA (montgomery-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MontgomeryCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 87 parcel(s) (1 page(s))
+   007A 182  |  SMITH DORIS  |  MCRAE DR
+   008 005  |  SMITH PAMELA H  |  517 S FOUNTAIN RD
+   008 005F  |  SMITH PAMELA  |  S FOUNTAIN RD
+[probe] detail '007A 182' -> 2454B text, extracted:
+   owners       : SMITH DORIS
+   address      : MCRAE DR
+   city/state   : MOUNT VERNON, GA
+   zip          : 30445
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Montgomery County, GA

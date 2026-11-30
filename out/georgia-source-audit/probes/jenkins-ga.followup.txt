@@ -1,0 +1,21 @@
+[probe] county: Jenkins County, GA (jenkins-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 156 parcel(s) (1 page(s))
+   001 001  |  JOHNSON DEBORAH C & JOSEPH M  |  3138 SOUTH HERNDON ROAD
+   001 009  |  JOHNSON ARTHURENE M & MATHEW  |  3085 SOUTH HERNDON ROAD
+   001 031  |  JOHNSON ARTHURENE  |  487 NORTH HERNDON ROAD
+[probe] detail '001 001' -> 3293B text, extracted:
+   owners       : JOHNSON DEBORAH C &
+   address      : 3138 SOUTH HERNDON ROAD
+   city/state   : MILLEN, GA
+   zip          : 30442
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jenkins County, GA

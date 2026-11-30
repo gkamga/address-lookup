@@ -1,0 +1,21 @@
+[probe] county: Bulloch County, GA (bulloch-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BullochCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   005 000022 001  |  HADLEY ALICE KAY SMITH  |  4013 PLEASANT HILL RD
+   006 000012F000  |  SMITH GARRY  |  100 JOE OGLESBY RD
+   006 000016 000  |  SMITH TIMOTHY & KELLY M  |  452 JOE OGLESBY RD
+[probe] detail '005 000022 001' -> 3070B text, extracted:
+   owners       : HADLEY ALICE KAY SMITH
+   address      : 4013 PLEASANT HILL RD
+   city/state   : PORTAL, GA
+   zip          : 30450
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bulloch County, GA

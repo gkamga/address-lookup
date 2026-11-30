@@ -1,0 +1,21 @@
+[probe] county: Charlton County, GA (charlton-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 127 parcel(s) (1 page(s))
+   0003 008  |  RAYMOND PAUL CRAWFORD & CAROL CRAWFORD SMITH  |  12422 HWY 185
+   0009A 013001  |  MICHAEL EUGENE PERRY C/O EVA SMITH-COOK  |  447 TURKEY RIDGE DR
+   0043D 002  |  NEIL & SMITH JURLDINE  |  52 FLICKER LN
+[probe] detail '0003 008' -> 3389B text, extracted:
+   owners       : RAYMOND PAUL CRAWFORD
+   address      : 12422 HWY 185
+   city/state   : IRON STATION, NC
+   zip          : 28080
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Charlton County, GA

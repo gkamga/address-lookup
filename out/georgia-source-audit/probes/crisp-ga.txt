@@ -1,0 +1,21 @@
+[probe] county: Crisp County, GA (crisp-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=778&LayerID=11814&PageTypeID=2&PageID=5669
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 247 parcel(s) (1 page(s))
+   001K 004  |  SMITH BRYAN L & SANDRA  |  107 CYPRESS HILL RD
+   001K 019  |  CRAWFORD ROLLAND M & JEANIE M SMITH  |  128 Cypress Hill RD
+   002Q 025  |  SMITH SHERRY L.  |  132 VALHALLA RD
+[probe] detail '001K 004' -> 2812B text, extracted:
+   owners       : SMITH BRYAN L & SANDRA
+   address      : 107 CYPRESS HILL RD
+   city/state   : CORDELE, GA
+   zip          : 31015
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Crisp County, GA

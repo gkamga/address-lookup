@@ -1,0 +1,21 @@
+[probe] county: Sumter County, GA (sumter-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=SumterCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 271 parcel(s) (1 page(s))
+   1 2 1  |  CHARLES E SMITH RENTALS LLC  |  131 W FORSYTH ST
+   1 2 9  |  CHARLES E SMITH RENTALS LLC  |  N JACKSON ST
+   13 1 4A  |  CHARLIE D SMITH & SMITH, ALICE H  |  721 MCGARRAH ST
+[probe] detail '1 2 1' -> 3433B text, extracted:
+   owners       : CHARLES E SMITH RENTALS LLC
+   address      : 131 W FORSYTH ST
+   city/state   : AMERICUS, GA
+   zip          : 31709
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Sumter County, GA

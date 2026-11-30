@@ -1,0 +1,675 @@
+Georgia DOR Property Records Online qPublic candidates; owner match required, then first detail with a location address.
+Source: https://dor.georgia.gov/property-records-online
+
+[probe] county: Bryan County, GA (bryan-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BryanCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 317 parcel(s) (1 page(s))
+   002 060  |  SMITH WILLIAM KELLY & SMITH RUTH ANN  |  7636 W HWY 280
+   006 001 02  |  SMITH JUANITA & GEIGER FERMAN  |  LILY GEIGER RD
+   010 004  |  SMITH WYMAN & TERESA  |  230 ELI RD
+[probe] detail '002 060' -> 4154B text, extracted:
+   owners       : SMITH WILLIAM KELLY & SMITH RUTH ANN
+   address      : 7636 W HWY 280
+   city/state   : PEMBROKE, GA
+   zip          : 31321
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bryan County, GA
+
+========================================================================
+[probe] county: Burke County, GA (burke-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BurkeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 256 parcel(s) (1 page(s))
+   001 001A  |  SMITH W CLINTON JR  |  
+   002 004  |  SMITH WYNDER C  |  229 ROBERT JOHNSON ROAD
+   006 013  |  SMITH PATRICIA R  |  
+[probe] detail '002 004' -> 5275B text, extracted:
+   owners       : SMITH WYNDER C
+   address      : 229 ROBERT JOHNSON ROAD
+   city/state   : WADLEY, GA
+   zip          : 30477
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Burke County, GA
+
+========================================================================
+[probe] county: Camden County, GA (camden-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CamdenCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   003 029  |  SMITH SHANE D & KAREN G  |  PETTYJOHN DR
+   003 030  |  SMITH SHANE D & KAREN G  |  PETTYJOHN DR
+   003 031  |  SMITH SHANE D & KAREN G  |  146 PETTYJOHN DR
+[probe] detail '003 029' -> 2550B text, extracted:
+   owners       : SMITH SHANE D & KAREN G
+   address      : PETTYJOHN DR
+   city/state   : WHITE OAK, GA
+   zip          : 31568
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Camden County, GA
+
+========================================================================
+[probe] county: Catoosa County, GA (catoosa-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CatoosaCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 446 parcel(s) (1 page(s))
+   0001A029  |  SMITH PAMELA E DAVIS & SMITH GARY W  |  56 EAST LAKEVIEW DRIVE
+   0001A054  |  GILL KAREN R & CHAMPION WANDA (EST) & SMITH ALEXIS L &  |  193 EAST CIRCLE DRIVE
+   0001A094  |  SMITH STEVEN CHARLES & SMITH, MELISSA DIANE (WF  |  778 CLAIRE STREET
+[probe] detail '0001A029' -> 3520B text, extracted:
+   owners       : SMITH PAMELA E DAVIS & SMITH GARY W
+   address      : 56 EAST LAKEVIEW DRIVE
+   city/state   : ROSSVILLE, GA
+   zip          : 30741
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Catoosa County, GA
+
+========================================================================
+[probe] county: Cherokee County, GA (cherokee-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=CherokeeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   02N01 001 D  |  SMITH CHERYL GWEN BLANKINSHIP  |  THOMAS RD
+   02N01 031 A  |  SMITH BRENT R SMITH MARGARET V  |  1272 THOMAS RD
+   02N01 036  |  SMITH COLLOM A JR SMITH LORETTA  |  1851 THOMAS RD
+[probe] detail '02N01 001 D' -> 2617B text, extracted:
+   owners       : SMITH CHERYL GWEN BLANKINSHIP
+   address      : THOMAS RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Cherokee County, GA
+
+========================================================================
+[probe] county: Clinch County, GA (clinch-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ClinchCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 205 parcel(s) (1 page(s))
+   001 005 MIN  |  SMITH SARAH FRANCES EXEMPT TRUST ET AL C/O HERITAGE TRUST CO OF N M  |  
+   006 003  |  SMITH D TERRY  |  
+   007 002  |  SMITH DANNY TERRY  |  
+[probe] detail '017 001' -> 3884B text, extracted:
+   owners       : WARREN & PATRICIA SMITH REVOC LIVING TR
+   address      : 76 BUCK RD
+   city/state   : YULEE, FL
+   zip          : 32097
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Clinch County, GA
+
+========================================================================
+[probe] county: Dougherty County, GA (dougherty-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DoughertyCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 437 parcel(s) (1 page(s))
+   00001/00008/008  |  SMITH MELVIN L & ANNIE  |  301 MITCHELL AVE
+   00001/00013/026  |  SMITH RICHARD L  |  908 DESOTA ST
+   00008/00016/003  |  JOHNSON AVIS & SMITH AUBREY  |  206 ELIZABETH AVE
+[probe] detail '00001/00008/008' -> 5493B text, extracted:
+   owners       : SMITH MELVIN L & ANNIE
+   address      : 301 MITCHELL AVE
+   city/state   : ALBANY, GA
+   zip          : 31705
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Dougherty County, GA
+
+========================================================================
+[probe] county: Douglas County, GA (douglas-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=DouglasCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   00010350019  |  SMITH, ANNETTE M. & PERKINS, KIM I.  |  RIVER RIDGE DR OFF
+   00020350003  |  SMITH, HOKE S. & SANDRA K  |  5710 HWY 166
+   00020350025  |  SMITH, ANNETTE M. & PERKINS, KIM I.  |  6190 RIVER RIDGE DR
+[probe] detail '00010350019' -> 2642B text, extracted:
+   owners       : Primary Owner; SMITH, ANNETTE M. & PERKINS, KIM I.
+   address      : RIVER RIDGE DR OFF
+   city/state   : DOUGLASVILLE, GA
+   zip          : 30135
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Douglas County, GA
+
+========================================================================
+[probe] county: Effingham County, GA (effingham-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=EffinghamCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl03_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl03$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   02190008  |  SMITH DAVID E AND TRICIA M  |  176 PRYOR RD
+   02290006  |  SMITH MOSES C AND SHIRLEY MAE AND  |  388 OLIVER KILDARE RD
+   02290006A00  |  SMITH RONALD O AND SYLVIA Y  |  392 OLIVER KILDARE RD
+[probe] detail '02190008' -> 3768B text, extracted:
+   owners       : SMITH DAVID E AND TRICIA M
+   address      : 176 PRYOR RD
+   city/state   : NEWINGTON, GA
+   zip          : 30446
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Effingham County, GA
+
+========================================================================
+[probe] county: Gordon County, GA (gordon-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GordonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 393 parcel(s) (1 page(s))
+   002 037  |  Smith William P Jr  |  702 W LINE ST
+   003 090  |  Smith Ricky Lee & Stacy S  |  239 DEERFIELD LN
+   003 095A  |  Smith Jonas  |  Pocket RD
+[probe] detail '002 037' -> 6059B text, extracted:
+   owners       : Smith William P Jr
+   address      : 702 W LINE ST
+   city/state   : Adairsville, GA
+   zip          : 30103
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Gordon County, GA
+
+========================================================================
+[probe] county: Heard County, GA (heard-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HeardCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 130 parcel(s) (1 page(s))
+   0001 0012  |  SMITH JULIAN C  |  25994 GA HWY 100
+   0001 0019  |  SMITH JULIAN C  |  25851 GA HWY 100
+   0001 0033  |  RODNEY & GAIL SMITH IRREVOCABLE FAMILY TRUST  |  262 YATES LN
+[probe] detail '0001 0012' -> 3390B text, extracted:
+   owners       : SMITH JULIAN C
+   address      : 25994 GA HWY 100
+   city/state   : BOWDON, GA
+   zip          : 30108
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Heard County, GA
+
+========================================================================
+[probe] county: Henry County, GA (henry-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HenryCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 1000 parcel(s) (1 page(s))
+   003-01002000  |  SMITH JASON B  |  1830 UPPER WOOLSEY RD
+   003B01009000  |  JACKSON ALICE M & SMITH DARREN SR & SMIT  |  117 PANHANDLE LN
+   005A01148000  |  SMITH COURTNEY D  |  653 TIPPERARY RD
+[probe] detail '003-01002000' -> 3645B text, extracted:
+   owners       : Property; Select export file format:; Address labels (5160); Excel (.xlsx); Comma Separated Values (.csv); Tab delimited Values (.tab); International mailing labels that exceed 5 lines are not supported on the Address labels (5160). For international addresses, please use the xlsx, csv or tab download formats.; Show All Owners; Show Parcel ID on Label; Skip Labels; Sketches
+   address      : 1830 UPPER WOOLSEY RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Lot / Block
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Henry County, GA
+
+========================================================================
+[probe] county: Jenkins County, GA (jenkins-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 41 parcel(s) (1 page(s))
+   001 038  |  SMITH WOODROW WILSON & CAROLINE R S CAMPBELL  |  2263 HWY 17/N HERNDON RD
+   004 081  |  ARCHER CRAIG PAUL & DAVID EARL SMITH III  |  ROGERS LANDING
+   005 141  |  SMITH J W JR & CARLYLE  |  4086 SONNY ALLEN ROAD
+[probe] detail '001 038' -> 3907B text, extracted:
+   owners       : SMITH WOODROW WILSON &
+   address      : 2263 HWY 17/N HERNDON RD
+   city/state   : MILLEN, GA
+   zip          : 30442
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Jenkins County, GA
+
+========================================================================
+[probe] county: Long County, GA (long-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LongCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 171 parcel(s) (1 page(s))
+   004 036 002  |  SMITH RICHARD C III & PETRA S  |  
+   004 042  |  SMITH RICHARD CHESTER III  |  14176 CECIL NOBLES HWY
+   004 046  |  SMITH RICHARD C III & PETRA S  |  
+[probe] detail '004 042' -> 2745B text, extracted:
+   owners       : SMITH RICHARD CHESTER III
+   address      : 14176 CECIL NOBLES HWY
+   city/state   : LUDOWICI, GA
+   zip          : 31316
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Long County, GA
+
+========================================================================
+[probe] county: McIntosh County, GA (mcintosh-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=McIntoshCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 197 parcel(s) (1 page(s))
+   0015 0002003  |  SMITH SHAWN & JACI THOMAS  |  1039 PARNELL RD SW
+   0015 0009007  |  SMITH STEPHEN C  |  1183 HOLLAND CEMETARY RD SW
+   0015 0009015  |  SMITH CYNTHIA L KIMURA  |  1117 BIG OAK RD SW
+[probe] detail '0015 0002003' -> 4252B text, extracted:
+   owners       : SMITH SHAWN & JACI THOMAS
+   address      : 1039 PARNELL RD SW
+   city/state   : TOWNSEND, GA
+   zip          : 31331
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — McIntosh County, GA
+
+========================================================================
+[probe] county: Mitchell County, GA (mitchell-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MitchellCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 185 parcel(s) (1 page(s))
+   00080006  |  POLLOCK TREAVER LEE JR ( SAMMY SMITH PROPERTY )  |  DELWOOD RD
+   00080007  |  SMITH WALTER TERRELLE  |  11987 DELWOOD RD
+   00080008  |  SMITH WALTER T  |  11983 DELWOOD RD
+[probe] detail '00080006' -> 3477B text, extracted:
+   owners       : POLLOCK TREAVER LEE JR
+   address      : DELWOOD RD
+   city/state   : CAMILLA, GA
+   zip          : 31730
+   subdivision  : TRACT 2
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Mitchell County, GA
+
+========================================================================
+[probe] county: Murray County, GA (murray-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MurrayCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 251 parcel(s) (1 page(s))
+   0010B 003  |  SMITH WILLARD H  |  286 HWY
+   0012B 077  |  SMITH VICKI & DAVID  |  4780 76 HWY
+   0012B 081  |  SMITH RAYMOND  |  91 RIDLEY RD
+[probe] detail '0010B 003' -> 3071B text, extracted:
+   owners       : SMITH WILLARD H
+   address      : 286 HWY
+   city/state   : CHATSWORTH, GA
+   zip          : 30705
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Murray County, GA
+
+========================================================================
+[probe] county: Pickens County, GA (pickens-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PickensCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 240 parcel(s) (1 page(s))
+   001 MIN038  |  SMITH W F MRS c%o THE GEORGIA MARBLE CO  |  
+   002 005  |  SMITH MARTHA SUE  |  JONES MOUNTAIN RD
+   002 005 001  |  SMITH MARTHA SUE BOBO KENNETH B  |  JONES MOUNTAIN RD
+[probe] detail '002 005' -> 2726B text, extracted:
+   owners       : SMITH MARTHA SUE
+   address      : JONES MOUNTAIN RD
+   city/state   : TALKING ROCK, GA
+   zip          : 30175
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pickens County, GA
+
+========================================================================
+[probe] county: Quitman County, GA (quitman-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=QuitmanCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtAddress
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Quitman County, GA
+
+========================================================================
+[probe] county: Randolph County, GA (randolph-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=RandolphCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtAddress
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 61 parcel(s) (1 page(s))
+   032 009  |  HALL BROOKSYE D JR & DOLORES HALL  |  407 SMITH ST
+   032 010 IN  |  SANDIFER MICHAEL  |  SMITH STREET
+   032 010 OUT  |  SANDIFER MICHAEL  |  SMITH STREET
+[probe] detail 'CU06 037' -> 2841B text, extracted:
+   owners       : This; information is password protected.; Click here for information on obtaining a user account.; Land; This; Land; information is password protected.; Click here for information on obtaining a user account.; Residential Improvement Information; This
+   address      : 159 SMITH ST
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] !! detail owner/address extraction incomplete — field layout may differ; extraction is defensive so nothing is invented, but review raw/ output
+
+[probe] VERDICT: FAIL — Randolph County, GA
+
+========================================================================
+[probe] county: Spalding County, GA (spalding-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=SpaldingCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 437 parcel(s) (1 page(s))
+   003C05002  |  SMITH BRITNEY C  |  118 ELLA ST
+   003C05015  |  SMITH SR ANDRIA  |  306 RILEY CIR
+   007 15005  |  SMITH DAWN  |  327 N 5TH ST
+[probe] detail '003C05002' -> 3305B text, extracted:
+   owners       : SMITH BRITNEY C
+   address      : 118 ELLA ST
+   city/state   : GRIFFIN, GA
+   zip          : 30223
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Spalding County, GA
+
+========================================================================
+[probe] county: Stewart County, GA (stewart-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 26 parcel(s) (1 page(s))
+   036 004  |  SMITH LESLIE D & HAROLD M  |  
+   040 018  |  SMITH G ANSLEY & WILLIAM C WEST III  |  491 PHILADELPHIA CHURCH RD
+   044 015C  |  SMITH GORDON  |  427 HITCHITEE CREEK RD
+[probe] detail '040 018' -> 3068B text, extracted:
+   owners       : SMITH G ANSLEY &
+   address      : 491 PHILADELPHIA CHURCH RD
+   city/state   : CAMILLA, GA
+   zip          : 31730
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Stewart County, GA
+
+========================================================================
+[probe] county: Sumter County, GA (sumter-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=SumterCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 271 parcel(s) (1 page(s))
+   1 2 1  |  CHARLES E SMITH RENTALS LLC  |  131 W FORSYTH ST
+   1 2 9  |  CHARLES E SMITH RENTALS LLC  |  N JACKSON ST
+   13 1 4A  |  CHARLIE D SMITH & SMITH, ALICE H  |  721 MCGARRAH ST
+[probe] detail '1 2 1' -> 3433B text, extracted:
+   owners       : CHARLES E SMITH RENTALS LLC
+   address      : 131 W FORSYTH ST
+   city/state   : AMERICUS, GA
+   zip          : 31709
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Sumter County, GA
+
+========================================================================
+[probe] county: Talbot County, GA (talbot-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TalbotCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 101 parcel(s) (1 page(s))
+   005 00348  |  SMITH ANGELA B & ETAL MICHAEL SMITH  |  7338 COLUMBUS HWY
+   005 00528 D02A  |  SMITHWICK STEVEN BLAKE  |  HARTDALE DR
+   005 00528 J  |  SMITHWICK STEVEN S  |  528 WAVERLY HALL ROAD
+[probe] detail '005 00348' -> 4292B text, extracted:
+   owners       : If an ownership transfer took place after January 1, the owner showing below reflects information for the upcoming year.All correspondence for the current year is only sent to the January 1 owner.; SMITH ANGELA B & ETAL
+   address      : 7338 COLUMBUS HWY
+   city/state   : POWDER SPRINGS, GA
+   zip          : 30127
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Talbot County, GA
+
+========================================================================
+[probe] county: Taliaferro County, GA (taliaferro-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TaliaferroCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtAddress
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 0 parcel(s) (1 page(s))
+[probe] !! no parcels returned — check the search URL (must be the Owner/Name search page) or try another test name
+
+[probe] VERDICT: FAIL — Taliaferro County, GA
+
+========================================================================
+[probe] county: Telfair County, GA (telfair-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TelfairCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 218 parcel(s) (1 page(s))
+   004 00 011  |  ELKINS CATHY SMITH  |  
+   005 00 004  |  ELKINS CATHY SMITH  |  
+   005 00 008  |  TOMBERLIN BRENT REGAN & SHELLEY SMITH  |  TELFAIR LINE RD
+[probe] detail '005 00 008' -> 3053B text, extracted:
+   owners       : TOMBERLIN BRENT REGAN & SHELLEY SMITH
+   address      : TELFAIR LINE RD
+   city/state   : RHINE, GA
+   zip          : 31077
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Telfair County, GA
+
+========================================================================
+[probe] county: Towns County, GA (towns-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TownsCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 168 parcel(s) (1 page(s))
+   0002 035  |  DAVIS CHERI LEE SMITH  |  
+   0007 010  |  SMITH EARL S  |  7738 GUMLOG RD
+   0007 037B  |  SMITH CONNIE  |  STHWY 66
+[probe] detail '0007 010' -> 3159B text, extracted:
+   owners       : SMITH EARL S
+   address      : 7738 GUMLOG RD
+   city/state   : YOUNG HARRIS, GA
+   zip          : 30582
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Towns County, GA
+
+========================================================================
+[probe] county: Turner County, GA (turner-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 84 parcel(s) (1 page(s))
+   001 019  |  SMITH WYNETTE O IRREVOCAB FAMILY TRUST  |  
+   002 002  |  SMITH LARRY J C\O LAURA GRAY  |  SHIVER RD
+   002 002T  |  SMITH LARRY C/O LAURA GRAY  |  1503 SHIVER RD
+[probe] detail '002 002' -> 2721B text, extracted:
+   owners       : SMITH LARRY J
+   address      : SHIVER RD
+   city/state   : TWIN CITY, GA
+   zip          : 30471
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Turner County, GA
+
+========================================================================
+[probe] county: Union County, GA (union-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=UnionCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 284 parcel(s) (1 page(s))
+   002 012  |  SMITH DAVID & KARLA  |  
+   002 012 A  |  SMITH DAVID & KARLA  |  214 MULL VALLEY RD
+   002 020 P  |  SMITH KATRINA K  |  212 MULL LN
+[probe] detail '002 012 A' -> 3418B text, extracted:
+   owners       : SMITH DAVID & KARLA
+   address      : 214 MULL VALLEY RD
+   city/state   : MORGANTON, GA
+   zip          : 30560
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Union County, GA
+
+========================================================================
+[probe] county: Wayne County, GA (wayne-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=WayneCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 250 parcel(s) (1 page(s))
+   100-44-3  |  SMITH GINGER A & JUDY A LANDON  |  
+   100-9  |  SMITH GINGER A & JUDY A LANDON  |  
+   10-11-1  |  SMITH JR BENNY ANTHONY  |  311 A B SMITH RD
+[probe] detail '10-11-1' -> 3254B text, extracted:
+   owners       : SMITH JR BENNY ANTHONY
+   address      : 311 A B SMITH RD
+   city/state   : ORANGE PARK, FL
+   zip          : 32065
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Wayne County, GA
+
+========================================================================

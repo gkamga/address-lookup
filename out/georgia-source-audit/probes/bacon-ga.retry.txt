@@ -1,0 +1,21 @@
+[probe] county: Bacon County, GA (bacon-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=BaconCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 195 parcel(s) (1 page(s))
+   001 070001  |  Glenda G Johnson  |  520 HAYESTOWN RD
+   001 070016  |  John R Johnson (John Jr)  |  607 HAYESTOWN RD
+   001 072011  |  Donald R Johnson & Jennifer Wildes Johnson (Donald Jr)  |  111 Wildes Community Rd
+[probe] detail '001 070001' -> 4123B text, extracted:
+   owners       : Glenda G Johnson
+   address      : 520 HAYESTOWN RD
+   city/state   : Nicholls, GA
+   zip          : 31554
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Bacon County, GA

@@ -1,0 +1,21 @@
+[probe] county: Houston County, GA (houston-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=HoustonCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   000060 069000  |  SMITH REGINALD TYLER SMITH KATIE ELAINE  |  322 DUKE RD
+   000080 004000  |  SMITH CYNTHIA MILLS (LIFE ESTATE)  |  742 TOOMER RD
+   000090 016000  |  SMITH OTHA LEE SMITH KIRCKLAND L ET AL  |  535 HODGE RD
+[probe] detail '000060 069000' -> 4658B text, extracted:
+   owners       : SMITH REGINALD TYLER; SMITH KATIE ELAINE
+   address      : 322 DUKE RD
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Houston County, GA

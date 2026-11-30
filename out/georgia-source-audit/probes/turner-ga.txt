@@ -1,0 +1,21 @@
+[probe] county: Turner County, GA (turner-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=TurnerCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 84 parcel(s) (1 page(s))
+   001 019  |  SMITH WYNETTE O IRREVOCAB FAMILY TRUST  |  
+   002 002  |  SMITH LARRY J C\O LAURA GRAY  |  SHIVER RD
+   002 002T  |  SMITH LARRY C/O LAURA GRAY  |  1503 SHIVER RD
+[probe] detail '002 002' -> 2721B text, extracted:
+   owners       : SMITH LARRY J
+   address      : SHIVER RD
+   city/state   : TWIN CITY, GA
+   zip          : 30471
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Turner County, GA

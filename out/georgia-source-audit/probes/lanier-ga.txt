@@ -1,0 +1,21 @@
+[probe] county: Lanier County, GA (lanier-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=LanierCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 64 parcel(s) (1 page(s))
+   001A0019022  |  SMITH ETHAN A  |  13 PALMETTO PINES LN
+   001B0017A121  |  SMITH DAIRY PROPERTIES LLC  |  3 SMITH DAIRY RD
+   001B1014  |  SMITH ROYCE  |  
+[probe] detail '001A0019022' -> 3565B text, extracted:
+   owners       : SMITH ETHAN A
+   address      : 13 PALMETTO PINES LN
+   city/state   : RAY CITY, GA
+   zip          : 31645
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Lanier County, GA

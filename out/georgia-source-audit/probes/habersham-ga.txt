@@ -1,0 +1,21 @@
+[probe] county: Habersham County, GA (habersham-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=1010&LayerID=20413&PageTypeID=2&PageID=8924
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 344 parcel(s) (1 page(s))
+   005 004  |  SMITH GRANDON & SMITH HELEN  |  167 LOST HABERSHAM VALLEY DR
+   005 048A  |  SMITH ARCHER  |  HEMLOCK CT
+   005 049  |  SMITH ARCHER D III & SMITH DORIS G  |  282 HEMLOCK CT
+[probe] detail '005 004' -> 3918B text, extracted:
+   owners       : SMITH GRANDON & SMITH HELEN
+   address      : 167 LOST HABERSHAM VALLEY DR
+   city/state   : Not shown on site, Not shown on site
+   zip          : Not shown on site
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Habersham County, GA

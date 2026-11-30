@@ -1,0 +1,21 @@
+[probe] county: Mitchell County, GA (mitchell-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=MitchellCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Johnson'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Johnson' -> 131 parcel(s) (1 page(s))
+   00210053  |  JOHNSON CLEVELAND  |  751 CHURCH RD
+   00210053D00  |  JOHNSON CLEVELAND  |  CHURCH RD
+   00220012  |  JOHNSON ULYSEES  |  
+[probe] detail '00210053' -> 2902B text, extracted:
+   owners       : JOHNSON CLEVELAND
+   address      : 751 CHURCH RD
+   city/state   : ATLANTA, GA
+   zip          : 30305
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Mitchell County, GA

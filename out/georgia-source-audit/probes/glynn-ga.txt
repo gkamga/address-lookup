@@ -1,0 +1,21 @@
+[probe] county: Glynn County, GA (glynn-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=GlynnCountyGA&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl02_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl02$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 698 parcel(s) (1 page(s))
+   01-00048  |  DEANNA MAE SMITH  |  4815 COLLEGE PARK DR
+   01-00323  |  SMITH BURTON C  |  417 NEWCASTLE ST
+   01-00341  |  SMITH CHARLES E  |  427 UNION ST
+[probe] detail '01-00048' -> 5209B text, extracted:
+   owners       : DEANNA MAE SMITH
+   address      : 4815 COLLEGE PARK DR
+   city/state   : BRUNSWICK, GA
+   zip          : 31520
+   subdivision  : COLLEGE PARK
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Glynn County, GA

@@ -1,0 +1,318 @@
+{
+  "brantley-ga": {
+    "name": "Brantley County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=BrantleyCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:01-05:00",
+    "transcript": "out/georgia-source-audit/probes/brantley-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=735&LayerID=11774&PageTypeID=4&PageID=5468&Q=114349526&KeyValue=0096H++002",
+    "record": {
+      "parcel_id": "0096H 002",
+      "owners": [
+        "LINVAL SMITH"
+      ],
+      "property_address": "2 SATILLA PLANTATION",
+      "city": "MIAMI",
+      "state": "FL",
+      "zip_code": "33147",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "charlton-ga": {
+    "name": "Charlton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=CharltonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:09-05:00",
+    "transcript": "out/georgia-source-audit/probes/charlton-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=728&LayerID=11769&PageTypeID=4&PageID=5443&Q=1445561080&KeyValue=0054++001",
+    "record": {
+      "parcel_id": "0054 001",
+      "owners": [
+        "CHAD K SMITH"
+      ],
+      "property_address": "2714 HAMP CHESSER RD",
+      "city": "JACKSONVILLE",
+      "state": "FL",
+      "zip_code": "32226",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "morgan-ga": {
+    "name": "Morgan County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=MorganCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:15-05:00",
+    "transcript": "out/georgia-source-audit/probes/morgan-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=697&LayerID=11400&PageTypeID=4&PageID=4848&Q=1834103924&KeyValue=007++++001",
+    "record": {
+      "parcel_id": "007 001",
+      "owners": [
+        "SMITH BESSIE L."
+      ],
+      "property_address": "1010 REHOBOTH RD",
+      "city": "BISHOP",
+      "state": "GA",
+      "zip_code": "30621",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "walton-ga": {
+    "name": "Walton County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=WaltonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:22-05:00",
+    "transcript": "out/georgia-source-audit/probes/walton-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=628&LayerID=11921&PageTypeID=4&PageID=5798&Q=356182663&KeyValue=C0060025",
+    "record": {
+      "parcel_id": "C0060025",
+      "owners": [
+        "SMITH KENNETH H"
+      ],
+      "property_address": "4229 MCCULLERS RD",
+      "city": "LOGANVILLE",
+      "state": "GA",
+      "zip_code": "30052",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "jefferson-ga": {
+    "name": "Jefferson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JeffersonCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:28-05:00",
+    "transcript": "out/georgia-source-audit/probes/jefferson-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=670&LayerID=11355&PageTypeID=4&PageID=4730&Q=307218584&KeyValue=0020+001",
+    "record": {
+      "parcel_id": "0020 001",
+      "owners": [
+        "SMITH JORJA SKY"
+      ],
+      "property_address": "1659 HADDEN POND RD",
+      "city": "AVERA",
+      "state": "GA",
+      "zip_code": "30803",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "lincoln-ga": {
+    "name": "Lincoln County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=LincolnCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:34-05:00",
+    "transcript": "out/georgia-source-audit/probes/lincoln-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=675&LayerID=11362&PageTypeID=4&PageID=4747&Q=646979879&KeyValue=05+++++015",
+    "record": {
+      "parcel_id": "05 015",
+      "owners": [
+        "Smith Richard O'Hara"
+      ],
+      "property_address": "1850 GILLS POINT Rd",
+      "city": "MARTINEZ",
+      "state": "GA",
+      "zip_code": "30907",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "atkinson-ga": {
+    "name": "Atkinson County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=2&PageID=4611",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:40-05:00",
+    "transcript": "out/georgia-source-audit/probes/atkinson-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=634&LayerID=11214&PageTypeID=4&PageID=4613&Q=1283537014&KeyValue=0006++016002",
+    "record": {
+      "parcel_id": "0006 016002",
+      "owners": [
+        "SMITH DEBORAH FLANDERS"
+      ],
+      "property_address": "240 COLONEL FLANDERS LN",
+      "city": "PEARSON",
+      "state": "GA",
+      "zip_code": "31642",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "dade-ga": {
+    "name": "Dade County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=DadeCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:46-05:00",
+    "transcript": "out/georgia-source-audit/probes/dade-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=789&LayerID=11821&PageTypeID=4&PageID=5703&Q=1585776713&KeyValue=002+00+004+01",
+    "record": {
+      "parcel_id": "002 00 004 01",
+      "owners": [
+        "Smith Matthew Kevin"
+      ],
+      "property_address": "1209 SMITH Rd",
+      "city": "Trenton",
+      "state": "GA",
+      "zip_code": "30752",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  },
+  "early-ga": {
+    "name": "Early County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=2&PageID=5489",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:21:56-05:00",
+    "transcript": "out/georgia-source-audit/probes/early-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=741&LayerID=11778&PageTypeID=4&PageID=5488&Q=751440636&KeyValue=0015+++008",
+    "record": {
+      "parcel_id": "0015 008",
+      "owners": [
+        "NANCE MARY JANE SMITH"
+      ],
+      "property_address": "4658 HIGHWAY 216",
+      "city": "JACKSONVILLE",
+      "state": "FL",
+      "zip_code": "32256",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "jenkins-ga": {
+    "name": "Jenkins County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=JenkinsCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:22:02-05:00",
+    "transcript": "out/georgia-source-audit/probes/jenkins-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=745&LayerID=11782&PageTypeID=4&PageID=5508&Q=679136827&KeyValue=011+271",
+    "record": {
+      "parcel_id": "011 271",
+      "owners": [
+        "SMITH LAWRENCE"
+      ],
+      "property_address": "4968 GILLESPIE ROAD",
+      "city": "BROOKLET",
+      "state": "GA",
+      "zip_code": "30415",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)",
+        "owner mailing address differs from the property location address; city/state/zip were taken from the mailing line as recorded"
+      ],
+      "source_url": ""
+    }
+  },
+  "stewart-ga": {
+    "name": "Stewart County, GA",
+    "search_url": "https://qpublic.schneidercorp.com/Application.aspx?App=StewartCountyGA&Layer=Parcels&PageType=Search",
+    "sample_name": "Smith",
+    "exit_code": 0,
+    "status": "passed",
+    "issues": [],
+    "selection_note": "Selected a single-owner parcel with a location address from the Smith result set; one detail fetched. Other parcels can use combined co-owner/mailing lines.",
+    "checked_at": "2026-11-29T23:22:07-05:00",
+    "transcript": "out/georgia-source-audit/probes/stewart-ga.reviewed.txt",
+    "detail_url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=767&LayerID=11803&PageTypeID=4&PageID=5613&Q=273643900&KeyValue=044++++015C",
+    "record": {
+      "parcel_id": "044 015C",
+      "owners": [
+        "SMITH GORDON"
+      ],
+      "property_address": "427 HITCHITEE CREEK RD",
+      "city": "CUSSETA",
+      "state": "GA",
+      "zip_code": "31805",
+      "subdivision": "Not shown on site",
+      "matched_names": [],
+      "notes": [
+        "Zip taken from the mailing line (not on Summary)"
+      ],
+      "source_url": ""
+    }
+  }
+}

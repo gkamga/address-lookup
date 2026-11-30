@@ -1,0 +1,21 @@
+[probe] county: Pulaski County, GA (pulaski-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=PulaskiCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 90 parcel(s) (1 page(s))
+   105E3520011  |  SMITH EMMA D  |  116 CANNON RD
+   120A0020006  |  SMITH WILLIAM LEE  |  60 EAST FRANKLIN AVE
+   1T330600002  |  SMITH JACK D  |  22 DEPOT RD
+[probe] detail '105E3520011' -> 2584B text, extracted:
+   owners       : SMITH EMMA D
+   address      : 116 CANNON RD
+   city/state   : HAWKINSVILLE, GA
+   zip          : 31036
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Pulaski County, GA

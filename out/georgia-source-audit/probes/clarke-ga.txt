@@ -1,0 +1,21 @@
+[probe] county: Clarke County, GA (clarke-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ClarkeCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl01_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl01$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 500 parcel(s) (1 page(s))
+   024 010  |  SMITH DANIEL A  |  145 PROSPECT CHURCH RD
+   034A1 A018  |  SANSING JOYCE A & RONALD C SMITH  |  202 DEERHILL DR
+   041 026  |  MT SINIA BAPTIST CHURCH C/O GARY WHITEHEAD/DANTE SMITH  |  224 FOWLER MILL RD
+[probe] detail '024 010' -> 2898B text, extracted:
+   owners       : SMITH DANIEL A
+   address      : 145 PROSPECT CHURCH RD
+   city/state   : SNELLVILLE, GA
+   zip          : 30078
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Clarke County, GA

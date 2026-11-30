@@ -1,0 +1,21 @@
+[probe] county: Elbert County, GA (elbert-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?App=ElbertCountyGA&Layer=Parcels&PageType=Search
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 264 parcel(s) (1 page(s))
+   001 017  |  SMITH BARKLEY WAYNE  |  2468 DOVE DRAKE RD
+   001 017B  |  SMITH BARKLEY WAYNE & TRACY L  |  2674 DOVE DRAKE RD
+   001 020A  |  SMITH BARKLEY W & TRACY L (JTWRS)  |  CORINTH CHURCH RD
+[probe] detail '001 017' -> 4168B text, extracted:
+   owners       : SMITH BARKLEY WAYNE
+   address      : 2468 DOVE DRAKE RD
+   city/state   : ROYSTON, GA
+   zip          : 30662
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Elbert County, GA

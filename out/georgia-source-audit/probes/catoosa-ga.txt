@@ -1,0 +1,21 @@
+[probe] county: Catoosa County, GA (catoosa-ga)
+[probe] search URL: https://qpublic.schneidercorp.com/Application.aspx?AppID=677&LayerID=11364&PageTypeID=2&PageID=4755
+[probe] test name: 'Smith'
+
+[probe] browser session ready (Cloudflare cleared, terms accepted)
+[probe] name input : ctlBodyPane_ctl00_ctl01_txtName
+[probe] search     : postback target `ctlBodyPane$ctl00$ctl01$btnSearch`
+[probe] results grid: (standard selector)
+[probe] search 'Smith' -> 446 parcel(s) (1 page(s))
+   0001A029  |  SMITH PAMELA E DAVIS & SMITH GARY W  |  56 EAST LAKEVIEW DRIVE
+   0001A054  |  GILL KAREN R & CHAMPION WANDA (EST) & SMITH ALEXIS L &  |  193 EAST CIRCLE DRIVE
+   0001A094  |  SMITH STEVEN CHARLES & SMITH, MELISSA DIANE (WF  |  778 CLAIRE STREET
+[probe] detail '0001A029' -> 3520B text, extracted:
+   owners       : SMITH PAMELA E DAVIS & SMITH GARY W
+   address      : 56 EAST LAKEVIEW DRIVE
+   city/state   : ROSSVILLE, GA
+   zip          : 30741
+   subdivision  : Not shown on site
+[probe] detail extraction OK
+
+[probe] VERDICT: PASS — Catoosa County, GA
