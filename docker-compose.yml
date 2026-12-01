@@ -9,6 +9,7 @@ services:
     ports:
       - "8000:8000"
     volumes:
+      - ./lookup:/app/lookup:ro # use current source for each CLI run / API restart
       - ./out:/app/out          # results land here on the host
       - ./data:/app/data        # result cache + checkpoint state
       - ./names.csv:/app/names.csv:ro

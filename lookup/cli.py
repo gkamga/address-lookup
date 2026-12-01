@@ -70,13 +70,22 @@ def cmd_run(args: argparse.Namespace) -> int:
     files = store.write_outputs(run_dir, records, outcomes, cfg,
                                 label=label, summary=summary)
 
+    for outcome in outcomes:
+        print(f"[lookup] {outcome.name}: {outcome.status} — "
+              f"{outcome.matched_count} matched, {len(outcome.parcel_ids)} exported")
+        if outcome.error:
+            print(f"[lookup] {outcome.name}: {outcome.error}")
+        for pid, error in list(outcome.parcel_errors.items())[:3]:
+            print(f"[lookup] parcel {pid}: {error}")
+        if len(outcome.parcel_errors) > 3:
+            print(f"[lookup] {len(outcome.parcel_errors) - 3} more parcel errors in {run_dir / 'run_log.md'}")
     print(f"[lookup] done in {summary['seconds']:.0f}s — address records found: "
           f"{summary['parcels']} "
           f"(ok {summary['ok']}, cached {summary['cached']}, "
-          f"zero {summary['zero']}, failed {summary['failed']})")
+          f"zero {summary['zero']}, partial {summary.get('partial', 0)}, failed {summary['failed']})")
     for f in files:
         print(f"  - {f}")
-    return 0 if summary["failed"] < len(outcomes) else 2
+    return 2 if summary["failed"] or summary.get("partial") else 0
 
 
 def cmd_serve(args: argparse.Namespace) -> int:

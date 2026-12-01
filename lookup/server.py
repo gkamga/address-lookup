@@ -54,7 +54,7 @@ def _job_worker(job_id: str, county_key: str | None, jobs_dir: str) -> None:
             try:
                 state = json.loads((job_dir / "state.json").read_text())
                 done = sum(1 for v in state.values()
-                           if v.get("status") in {"ok", "zero", "cached", "failed"})
+                           if v.get("status") in {"ok", "zero", "cached", "partial", "failed"})
                 records = json.loads((job_dir / "records.json").read_text())
                 _update_job(job_dir, names_done=done,
                             parcels_found=len({r["parcel_id"] for r in records}))
@@ -68,8 +68,11 @@ def _job_worker(job_id: str, county_key: str | None, jobs_dir: str) -> None:
         records, outcomes, summary = runner.run(entries)
         store.write_outputs(job_dir, records, outcomes, cfg,
                             label=job_id, summary=summary)
-        _update_job(job_dir, status="done", parcels_found=summary["parcels"],
-                    finished=_now_iso())
+        errors = [f"{outcome.name}: {outcome.error}" for outcome in outcomes
+                  if outcome.status in {"failed", "partial"}]
+        _update_job(job_dir, status="failed" if errors else "done",
+                    error="; ".join(errors) if errors else None,
+                    parcels_found=summary["parcels"], finished=_now_iso())
     except Exception as exc:
         err = f"{type(exc).__name__}: {exc}"
         (job_dir / "error.txt").write_text(

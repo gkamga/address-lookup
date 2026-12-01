@@ -37,8 +37,10 @@ class NameOutcome:
     name: str
     case_id: str | None = None
     candidates: list[str] = field(default_factory=list)
-    status: str = "pending"  # ok | zero | failed | cached
+    status: str = "pending"  # ok | zero | partial | failed | cached
     parcel_ids: list[str] = field(default_factory=list)
+    parcel_errors: dict[str, str] = field(default_factory=dict)
+    matched_count: int = 0
     per_candidate: dict[str, int] = field(default_factory=dict)
     error: str | None = None
     seconds: float = 0.0

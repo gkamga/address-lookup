@@ -6,7 +6,7 @@ and unit-testable against fixtures -- no browser required.
 
 Extraction rules (from the agreed spec):
 - Owner(s) as recorded: the name lines of the Owner card, verbatim, in order.
-- Property Address: Summary -> "Location Address".
+- Property Address: Summary (including "Composite Summary") -> address label.
 - City / State: the site has NO separate property city/state field; they come
   from the owner card mailing line, with or without a comma before the state.
   Differences vs the location address are recorded as notes.
@@ -24,30 +24,32 @@ from .models import NOT_SHOWN, ParcelRecord
 CITY_LINE_RE = re.compile(
     r"^(?P<city>(?!\d).+?)[,\s]+"
     r"(?P<state>[A-Za-z]{2})\s+(?P<zip>\d{5})"
-    r"(?:[-\s]*(?P<zip4>\d{4}))?$",
+    r"(?:[-\s]*(?P<zip4>\d{4})|[-\s]+(?P<invalid_zip_suffix>\d{1,3}|\d{5,}))?$",
     re.IGNORECASE,
 )
 
 OWNER_HEADER = "Owner"
-SUMMARY_HEADER = "Summary"
+SUMMARY_HEADERS = {"summary", "compositesummary", "summary-personalproperty"}
 
 # Lines that terminate the Summary label/value scan.
 SECTION_STOPS = {
     "untitledsection", "viewmap", "mytaxdollars", "accessoryinformation",
-    "land", "residentialimprovementinformation", "valuation",
-    "valuationinformation", "sales", "salesinformation", "print",
+    "map", "land", "residentialimprovementinformation", "valuation",
+    "valuationinformation", "sales", "salesinformation", "print", "owner",
 }
 
 # Summary labels we need (with alias spellings seen across qPublic counties),
 # and every known label (value capture stops at any known label, so an empty
 # value is never confused with the next label).
 WANTED_LABELS = {"parcelnumber", "parcelid", "locationaddress",
-                 "propertyaddress", "zipcode", "subdivision"}
+                 "propertyaddress", "zipcode", "subdivision",
+                 "subdivisionname"}
 KNOWN_LABELS = WANTED_LABELS | {
     "account/realkey", "account/realkey2", "parentpin", "legaldescription",
     "class", "zoning", "taxdistrict", "millagerate", "acres", "neighborhood",
     "homesteadexemption", "landlot/district/section", "landlot/district",
-    "section", "lot#",
+    "section", "lot#", "landsquarefootage", "accounttype", "realestatereference",
+    "naic", "accgrp", "vendor/businesslicense#", "boat/plane#",
 }
 
 # The Owner card sits before Summary on some counties and after it on others.
@@ -80,6 +82,7 @@ class ParsedDetail:
     mailing_street: str = ""
     mailing_city_line: str = ""
     warnings: list[str] = field(default_factory=list)
+    address_label_found: bool = False
 
 
 def _split_lines(text: str) -> list[str]:
@@ -87,7 +90,8 @@ def _split_lines(text: str) -> list[str]:
 
 
 def _find_summary_index(lines: list[str]) -> int | None:
-    return next((i for i, l in enumerate(lines) if l == SUMMARY_HEADER), None)
+    return next((i for i, line in enumerate(lines)
+                 if _squash(line) in SUMMARY_HEADERS), None)
 
 
 def _is_owner_section_end(line: str) -> bool:
@@ -139,7 +143,8 @@ def _location_address_line_index(block: list[str], location_address: str) -> int
 
 
 def _same_location_as_mailing(
-    mailing_street: str, location_address: str, mailing_city: str = ""
+    mailing_street: str, location_address: str, mailing_city: str = "",
+    mailing_locality: str = "",
 ) -> bool:
     """Compare street lines when a county appends city text to Location Address."""
     street = _address_tokens(mailing_street)
@@ -151,7 +156,8 @@ def _same_location_as_mailing(
     if location[:len(street)] != street:
         return False
     suffix = location[len(street):]
-    return bool(suffix and _address_tokens(mailing_city) == suffix)
+    return bool(suffix and suffix in (
+        _address_tokens(mailing_city), _address_tokens(mailing_locality)))
 
 
 def _find_owner_card(lines: list[str], summary_i: int | None,
@@ -234,8 +240,17 @@ def parse_summary(lines: list[str], summary_i: int) -> dict[str, str]:
                 nxt = lines[j]
                 if nxt and _squash(nxt) not in KNOWN_LABELS and _squash(nxt) not in SECTION_STOPS:
                     val = nxt
+                    if sq in {"locationaddress", "propertyaddress"}:
+                        k = j + 1
+                        while k < n and not lines[k]:
+                            k += 1
+                        if k < n and CITY_LINE_RE.match(lines[k]):
+                            val += " " + lines[k]
+                            j = k
             out[sq] = val
-            i = j
+            # An empty field can be followed immediately by another label.
+            # Revisit that label instead of skipping it.
+            i = j if val else j - 1
         i += 1
     return out
 
@@ -270,8 +285,10 @@ def parse_detail(text: str) -> ParsedDetail:
                        or summary.get("parcelid") or "")
     p.location_address = (summary.get("locationaddress")
                           or summary.get("propertyaddress") or "")
+    p.address_label_found = bool({"locationaddress", "propertyaddress"} & summary.keys())
     p.zip_code = summary.get("zipcode", "")
-    p.subdivision = summary.get("subdivision", "")
+    p.subdivision = (summary.get("subdivision")
+                     or summary.get("subdivisionname") or "")
     if sum_i is None:
         p.warnings.append("Summary section not found in detail text")
         return p
@@ -309,6 +326,11 @@ def build_record(
         city = m.group("city").strip()
         state = m.group("state").upper()
         mailing_zip = m.group("zip") + (f"-{m.group('zip4')}" if m.group("zip4") else "")
+        if m.group("invalid_zip_suffix"):
+            notes.append(
+                f"mailing line has a nonstandard ZIP extension "
+                f"({m.group('invalid_zip_suffix')}); five-digit ZIP "
+                f"({m.group('zip')}) retained without inventing an extension")
     else:
         notes.append(
             "city/state not found: no recognized city/state/ZIP line in the owner card")
@@ -327,7 +349,8 @@ def build_record(
     # Mailing vs location transparency note.
     if (parsed.mailing_street and parsed.location_address
             and not _same_location_as_mailing(
-                parsed.mailing_street, parsed.location_address, city)):
+                parsed.mailing_street, parsed.location_address, city,
+                parsed.mailing_city_line)):
         message = "owner mailing address differs from the property location address"
         if m:
             message += "; city/state/zip were taken from the mailing line as recorded"

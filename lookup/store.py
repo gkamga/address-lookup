@@ -10,6 +10,7 @@ from pathlib import Path
 
 from .config import Config
 from .models import NameOutcome, ParcelRecord
+from .validation import engine_version, records_valid, result_context
 
 BASE_COLUMNS = [
     "Queried Name(s)", "Owner(s) as recorded",
@@ -59,7 +60,8 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
         f"Retrieved {now}. Address records found: **{summary.get('parcels', len(records))}** "
         f"for **{summary.get('names_total', len(outcomes))}** queried name(s). "
         f"Statuses: ok {summary.get('ok', 0)} · cached {summary.get('cached', 0)} · "
-        f"zero {summary.get('zero', 0)} · failed {summary.get('failed', 0)}.",
+        f"zero {summary.get('zero', 0)} · partial {summary.get('partial', 0)} · "
+        f"failed {summary.get('failed', 0)}.",
         "",
         "Fields transcribed exactly as recorded on the site; \"Not shown on site\" "
         "means the field was absent. City/state come from the owner card mailing "
@@ -103,6 +105,8 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
         f"(max {cfg.typeahead_max})",
         f"- Cache TTL: {cfg.cache_ttl_hours}h · retries per request: "
         f"{cfg.request_retries}",
+        f"- Engine version: `{engine_version()}` · automatically removed cache entries: "
+        f"{summary.get('cache_removed', 0)}",
         "",
         "## Per-name results",
         "",
@@ -123,9 +127,13 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
         if o.per_candidate:
             counts = ", ".join(f"`{k}` → {v}" for k, v in o.per_candidate.items())
             log.append(f"- Address records per candidate: {counts}")
-        log.append(f"- Address records matched: {len(o.parcel_ids)}")
+        log.append(f"- Address records matched: {o.matched_count or len(o.parcel_ids)}")
+        log.append(f"- Address records exported: {len(o.parcel_ids)}")
+        log.append(f"- Selected parcels with errors: {len(o.parcel_errors)}")
         if o.error:
             log.append(f"- **Error:** {o.error}")
+        for pid, error in o.parcel_errors.items():
+            log.append(f"- **Parcel `{pid}`:** {_md_escape(error)}")
         log.append("")
     log_path.write_text("\n".join(log), encoding="utf-8")
     return [csv_path, md_path, log_path]
@@ -147,23 +155,53 @@ def cache_get(cfg: Config, name: str) -> dict | None:
     path = cache_path(cfg, name)
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-        if payload.get("county") not in (None, cfg.county_key):
-            return None  # safety: never serve another county's cache
-        age_h = (time.time() - payload.get("ts", 0)) / 3600.0
-        if age_h <= cfg.cache_ttl_hours:
+        if (_cache_valid(payload, cfg)
+                and payload.get("county") == cfg.county_key
+                and payload.get("context") == result_context(cfg)
+                and payload.get("name", "").casefold() == name.casefold()):
             return payload
     except Exception:
         pass
+    path.unlink(missing_ok=True)
     return None
+
+
+def _cache_valid(payload: dict, cfg: Config) -> bool:
+    try:
+        age_h = (time.time() - payload.get("ts", 0)) / 3600.0
+        return (payload.get("engine_version") == engine_version()
+                and 0 <= age_h <= cfg.cache_ttl_hours
+                and records_valid(payload["records"], payload["parcel_ids"]))
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return False
+
+
+def cache_prune(cfg: Config) -> int:
+    """Delete expired, corrupt and outdated caches for all counties at run start."""
+    removed = 0
+    for path in (Path(cfg.data_dir) / "cache").glob("*.json"):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            if _cache_valid(payload, cfg):
+                continue
+        except (OSError, ValueError):
+            pass
+        path.unlink(missing_ok=True)
+        removed += 1
+    return removed
 
 
 def cache_put(cfg: Config, name: str, parcel_ids: list[str],
               records: list[dict], per_candidate: dict[str, int],
               candidates: list[str]) -> None:
+    if not records_valid(records, parcel_ids):
+        raise ValueError("refusing to cache incomplete or invalid parcel records")
     path = cache_path(cfg, name)
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "ts": time.time(),
+        "engine_version": engine_version(),
+        "context": result_context(cfg),
         "county": cfg.county_key,
         "name": name,
         "parcel_ids": parcel_ids,

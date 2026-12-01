@@ -13,10 +13,11 @@ from __future__ import annotations
 
 import re
 import time
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 from .config import Config
 from .models import GridParcel
+from .validation import ExtractionError, parcel_key
 
 # qPublic-standard control IDs (verified on Paulding; the template is shared
 # by ~140 GA counties). Discovery overrides these per county.
@@ -62,6 +63,8 @@ async (p) => {
   const form = document.forms[0];
   if (!form) throw new Error('no form found');
   const fd = new FormData();
+  // Each new owner query starts from the search form. A no-results/report
+  // response has different WebForms state and cannot submit another search.
   for (const el of form.elements) {
     if (!el.name || el.disabled) continue;
     if (['checkbox', 'radio'].includes(el.type) && !el.checked) continue;
@@ -75,7 +78,14 @@ async (p) => {
   fd.set('__EVENTTARGET', p.event_target || '');
   fd.set('__EVENTARGUMENT', p.event_argument || '');
   const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
-  return await r.text();
+  if (!r.ok) throw new Error('search HTTP ' + r.status);
+  const html = await r.text();
+  const responseForm = new DOMParser().parseFromString(html, 'text/html').forms[0];
+  if (responseForm) window.__lookupFormValues = Array.from(responseForm.elements)
+    .filter(el => el.name && !el.disabled && !['submit', 'image', 'button'].includes(el.type)
+      && (!['checkbox', 'radio'].includes(el.type) || el.checked))
+    .map(el => [el.name, el.value]);
+  return html;
 }
 """
 
@@ -84,7 +94,9 @@ async (payload) => {
   const form = document.forms[0];
   if (!form) throw new Error('no form found');
   const fd = new FormData();
-  for (const el of form.elements) {
+  if (window.__lookupFormValues) {
+    for (const [name, value] of window.__lookupFormValues) fd.append(name, value);
+  } else for (const el of form.elements) {
     if (!el.name || el.disabled) continue;
     if (['checkbox', 'radio'].includes(el.type) && !el.checked) continue;
     if (['submit', 'image', 'button'].includes(el.type)) continue;
@@ -93,7 +105,14 @@ async (payload) => {
   fd.set('__EVENTTARGET', payload.target || '');
   fd.set('__EVENTARGUMENT', payload.argument || '');
   const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
-  return await r.text();
+  if (!r.ok) throw new Error('pagination HTTP ' + r.status);
+  const html = await r.text();
+  const responseForm = new DOMParser().parseFromString(html, 'text/html').forms[0];
+  if (responseForm) window.__lookupFormValues = Array.from(responseForm.elements)
+    .filter(el => el.name && !el.disabled && !['submit', 'image', 'button'].includes(el.type)
+      && (!['checkbox', 'radio'].includes(el.type) || el.checked))
+    .map(el => [el.name, el.value]);
+  return html;
 }
 """
 
@@ -103,13 +122,16 @@ PARSE_GRID_JS = r"""
   const doc = new DOMParser().parseFromString(html, 'text/html');
   const grid = doc.querySelector(p.gridSel || "[id*='gvwParcelResults'], [id*='gvwResults']");
   const out = {rows: [], links: [], pagers: [], zero: false};
-  if (!grid) { out.zero = /No [A-Za-z ]{0,30}Results/i.test(html); return out; }
-  const gridText = grid.innerText || '';
-  out.zero = /No [A-Za-z ]{0,30}Results/i.test(gridText) || /No [A-Za-z ]{0,30}Results/i.test(html);
+  // The navigation always contains "No Global Search Results Return".
+  // That message says nothing about the owner search we just submitted.
+  const resultText = (grid || doc.querySelector('#ctlBodyPane') || doc.body).textContent || '';
+  out.zero = /\bNo\s+(?:(?:matching|search)\s+)?(?:results|records|parcels)\s+(?:(?:were\s+)?(?:found|returned|to\s+display)|match\s+your\s+search\s+criteria)\b/i.test(resultText);
+  if (!grid) return out;
   grid.querySelectorAll('tr').forEach(tr => {
     const cells = Array.from(tr.querySelectorAll('td, th')).map(
-      c => (c.innerText || '').trim().replace(/\s+/g, ' '));
-    if (cells.some(c => c.length > 0)) out.rows.push(cells);
+      c => (c.textContent || '').trim().replace(/\s+/g, ' '));
+    const header = cells.some(c => /^(parcel\s*(id|number))$/i.test(c));
+    if (header || tr.querySelector("a[href*='PageTypeID=4']")) out.rows.push(cells);
   });
   grid.querySelectorAll("a[href*='PageTypeID=4']").forEach(a => {
     out.links.push({label: (a.innerText || '').trim(), href: a.getAttribute('href')});
@@ -131,9 +153,12 @@ async (url) => {
   const html = await r.text();
   const doc = new DOMParser().parseFromString(html, 'text/html');
   doc.querySelectorAll('script,style').forEach(s => s.remove());
+  // DOMParser documents are not rendered; innerText falls back to textContent
+  // and otherwise loses BR separators inside addresses and owner cards.
+  doc.querySelectorAll('br').forEach(br => br.replaceWith(doc.createTextNode('\n')));
   const body = doc.body ? doc.body.innerText : (doc.documentElement.textContent || '');
   const txt = body.replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').replace(/\n\s*\n/g, '\n');
-  return {html: html, text: txt};
+  return {html: html, text: txt, status: r.status};
 }
 """
 
@@ -157,8 +182,11 @@ GRID_COL_KEYS = {          # squashed header text -> GridParcel field
     "parcelid": "parcel_id",
     "parcelnumber": "parcel_id",
     "owner": "owner",
+    "ownername": "owner",
     "propertyaddress": "address",
+    "locationaddress": "address",
     "subdivision": "subdivision",
+    "subdivisionname": "subdivision",
 }
 # Fallback column positions when no header row is present. Verified against
 # the live grid (2026-11-28, td+th collected): blank, Parcel ID, Account,
@@ -241,13 +269,13 @@ def parse_grid_result(parsed: dict) -> list[GridParcel]:
         # Parcel IDs can be space-padded ("0006     017A"): grid text collapses
         # runs of spaces, hrefs carry them as '+' ("KeyValue=0006+++++017A").
         # Compare with all whitespace/+ removed so both forms match.
-        pid_key = re.sub(r"\s+", "", pid)
+        pid_key = parcel_key(pid)
         href = ""
         for lk in links:
             h = lk.get("href") or ""
-            compact = re.sub(r"[\s+]+", "", unquote(h))
-            if f"KeyValue={pid_key}" in compact or \
-                    _squash(lk.get("label", "")) == _squash(pid):
+            key_value = parse_qs(urlsplit(h).query).get("KeyValue", [""])[0]
+            if parcel_key(key_value) == pid_key or \
+                    parcel_key(lk.get("label", "")) == pid_key:
                 href = h
                 break
         parcels.append(GridParcel(
@@ -257,6 +285,24 @@ def parse_grid_result(parsed: dict) -> list[GridParcel]:
             subdivision=cell("subdivision", _FALLBACK_COLS["subdivision"]),
             detail_href=href,
         ))
+    return parcels
+
+
+def _validated_grid(parsed: dict) -> list[GridParcel]:
+    parcels = parse_grid_result(parsed)
+    if not parcels:
+        if not parsed.get("zero"):
+            raise ExtractionError("owner search returned neither parcel rows nor an explicit "
+                                  "no-results message; response layout may have changed")
+        return []
+    headers = [{_squash(cell) for cell in row} for row in parsed.get("rows", [])]
+    if not any(({"parcelid", "parcelnumber"} & row)
+               and ({"owner", "ownername"} & row) for row in headers):
+        raise ExtractionError("owner search grid headers were not recognized")
+    for parcel in parcels:
+        if not parcel.owner or not parcel.detail_href:
+            raise ExtractionError(f"parcel {parcel.parcel_id}: owner or detail link missing "
+                                  "from search grid")
     return parcels
 
 
@@ -317,6 +363,17 @@ def _search_payload(controls: dict, cand: str) -> dict:
     return p
 
 
+def _next_pager(parsed: dict, page_number: int, visited: set) -> dict | None:
+    available = [pager for pager in parsed.get("pagers", [])
+                 if (pager["target"], pager["argument"], pager["label"]) not in visited]
+    forward = [pager for pager in available
+               if pager["label"].isdigit() and int(pager["label"]) > page_number]
+    if forward:
+        return min(forward, key=lambda pager: int(pager["label"]))
+    return next((pager for pager in available
+                 if re.search(r"next|>>|\.\.\.", pager["label"], re.I)), None)
+
+
 def search_candidates(session, cand: str, cfg: Config,
                       controls: dict | None = None) -> tuple[list[GridParcel], int]:
     """Run one owner search (incl. pagination). Returns (parcels, pages)."""
@@ -325,13 +382,12 @@ def search_candidates(session, cand: str, cfg: Config,
     html = _postback_with_retry(session, SEARCH_POSTBACK_JS,
                                 _search_payload(controls, cand), cfg)
     parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
-    parcels = parse_grid_result(parsed)
+    parcels = _validated_grid(parsed)
     pages = 1
     visited: set[tuple[str, str, str]] = set()
 
     while pages < cfg.max_pages_per_search:
-        nxt = next((p for p in (parsed.get("pagers") or [])
-                    if (p["target"], p["argument"], p["label"]) not in visited), None)
+        nxt = _next_pager(parsed, pages, visited)
         if not nxt:
             break
         visited.add((nxt["target"], nxt["argument"], nxt["label"]))
@@ -340,10 +396,17 @@ def search_candidates(session, cand: str, cfg: Config,
                                     {"target": nxt["target"],
                                      "argument": nxt["argument"]}, cfg)
         parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
-        for p in parse_grid_result(parsed):
+        next_parcels = _validated_grid(parsed)
+        if not next_parcels or not any(p.parcel_id not in {q.parcel_id for q in parcels}
+                                       for p in next_parcels):
+            raise ExtractionError("pagination returned no new parcels; refusing an incomplete result")
+        for p in next_parcels:
             if p.parcel_id not in {q.parcel_id for q in parcels}:
                 parcels.append(p)
         pages += 1
+    if _next_pager(parsed, pages, visited):
+        raise ExtractionError(f"search exceeded the {cfg.max_pages_per_search}-page limit; "
+                              "refusing to cache an incomplete result")
     return parcels, pages
 
 
@@ -352,6 +415,8 @@ def fetch_detail(session, href: str, cfg: Config) -> dict:
     for attempt in range(cfg.request_retries + 1):
         data = session.eval(FETCH_DETAIL_JS, href)
         if data and not looks_like_challenge(data.get("html", "")):
+            if data.get("status", 200) != 200:
+                raise ExtractionError(f"detail HTTP {data['status']}: {href}")
             return data
         session.ensure_ready()
     raise RuntimeError(f"detail fetch kept returning challenge pages: {href}")

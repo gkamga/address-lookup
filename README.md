@@ -9,10 +9,10 @@ a list of owner names; it returns an address record for each matching property:
 | Field | Source on the site |
 |---|---|
 | Owner(s) as recorded | Owner card name lines, verbatim, in order |
-| Property Address | Summary → *Location Address* |
+| Property Address | Summary / Composite Summary / Summary - Personal Property → *Location Address* or *PropertyAddress* |
 | City / State | Owner card mailing line `CITY, ST ZIP` (the site has no separate property city/state field) |
 | Zip Code | Summary → *Zip Code* (cross-checked against the mailing line) |
-| Subdivision | Summary → *Subdivision* |
+| Subdivision | Summary → *Subdivision* or *SubdivisionName* |
 
 Parcel identifiers are kept internally for lookup and deduplication, but are
 omitted from result exports. Nothing is invented: a field the site doesn't
@@ -62,6 +62,11 @@ curl http://localhost:8000/counties             # registered counties
 curl http://localhost:8000/jobs/<id>            # status, parcels_found
 curl -o results.csv http://localhost:8000/jobs/<id>/results.csv
 ```
+
+Compose mounts `./lookup` into the container read-only, so each CLI run uses
+the current Python source. After updating code, restart the API with
+`docker compose up -d --force-recreate`. Rebuild the image when dependencies
+or the Dockerfile change. The engine version is recorded in each run log.
 
 ## Local (no Docker)
 
@@ -171,6 +176,7 @@ out/<label or job id>/
 ├─ run_log.md     # candidates tried per name, address-record counts, errors, timing, config
 ├─ raw/           # every fetched page saved as .html + .txt (audit trail)
 ├─ state.json     # checkpoint: per-name status
+├─ checkpoint.json # code/source version and checksums for safe resume
 └─ records.json   # checkpoint: extracted records
 ```
 
@@ -179,6 +185,30 @@ out/<label or job id>/
 - Zip codes are plain text (Excel may right-align them; the digits are intact).
 - `python -m lookup run --input names.csv` (resume enabled by default) continues an interrupted run:
   completed names are skipped, checkpoints reloaded.
+
+Cache cleanup is automatic at the start of every run, across all counties.
+Expired, corrupt, and older-code cache entries are deleted. Changes to the
+county URL, search controls, variants or limits invalidate the affected cache.
+Legacy checkpoints and checkpoints from different code or query settings are
+also discarded, so a resumed run cannot restore old extraction failures.
+
+Each fetched parcel must pass validation before its row is
+published: recognized summary/address labels, matching parcel ID,
+readable owner card, and no address/subdivision lost compared with the grid.
+An unknown search response is an error unless it contains an explicit
+no-results message. HTTP failures and unsupported detail layouts are reported
+per parcel with raw detail pages kept for diagnosis. Successfully validated
+rows are retained if another parcel fails; the name is marked `partial`,
+each failed parcel is listed in `run_log.md`, and the partial query is never
+cached as complete. Resuming retries failed parcels while reusing validated
+checkpoint rows. A CLI run exits with code 2 if any name fails or is partial;
+API jobs report `failed` and include the errors. The terminal prints matched
+and exported counts, errors, and the default 50-record limit when it applies.
+To raise that limit in Docker, use
+`docker compose run --rm -e LOOKUP_MAX_PARCELS_PER_NAME=2000 lookup python -m lookup run --input names.csv --county cobb-ga`.
+An optional field can still be `Not shown on site` when a recognized page
+omits it. Validation detects these failure modes; it cannot guarantee the
+correctness of county data or anticipate every future layout change.
 
 ## Configuration
 
@@ -213,7 +243,7 @@ Repeated names within the cache TTL cost zero site requests.
    reliable host is a normal residential/office connection.
 3. **The site can drift.** Parsing is defensive (label-based, tolerant of
    missing fields) and everything fetched is saved under `raw/`. Breakage shows
-   up as `failed` names in the run log — never silently wrong data. Fixes are
+   up as `failed` names in the run log when validation detects it. Fixes are
    usually a few lines in `lookup/search.py` / `lookup/extract.py`.
 4. **Be a polite client.** This is a county public-records service: delays are
    built in, batch sizes are modest, results are cached, and one browser

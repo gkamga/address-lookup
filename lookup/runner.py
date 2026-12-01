@@ -8,6 +8,7 @@ crashed or interrupted run can be resumed without re-searching anything.
 from __future__ import annotations
 
 import json
+import hashlib
 import time
 from pathlib import Path
 from urllib.parse import urljoin
@@ -18,6 +19,8 @@ from .io_input import NameEntry
 from .models import NameOutcome, ParcelRecord
 from .search import (default_controls, discover_controls, fetch_detail,
                      search_candidates, typeahead_variants)
+from .validation import (ExtractionError, engine_version, records_valid,
+                         result_context, validate_detail)
 
 _NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "md", "esq", "phd"}
 
@@ -68,6 +71,7 @@ class Runner:
         self._session = None
         self._controls: dict | None = None      # per-county page controls
         self.controls_info: dict = {}           # for the run log
+        self.cache_removed = 0
 
     # -- session ---------------------------------------------------------------
 
@@ -76,7 +80,11 @@ class Runner:
             from .session import BrowserSession  # lazy: needs playwright
 
             session = BrowserSession(self.cfg)
-            session.start()  # may raise; only cache on success
+            try:
+                session.start()
+            except Exception:
+                session.close(on_error=True)
+                raise
             self._session = session
         return self._session
 
@@ -106,32 +114,56 @@ class Runner:
     def _load_checkpoint(self) -> None:
         rec_file = self.run_dir / "records.json"
         state_file = self.run_dir / "state.json"
-        if self.resume:
-            try:
-                data = json.loads(rec_file.read_text(encoding="utf-8"))
-                self.records = [ParcelRecord.from_dict(d) for d in data]
-            except Exception:
-                self.records = []
-            try:
-                self.state = json.loads(state_file.read_text(encoding="utf-8"))
-            except Exception:
-                self.state = {}
-        else:
-            self.records, self.state = [], {}
+        self.records, self.state = [], {}
+        if not self.resume:
+            return
+        try:
+            meta = json.loads((self.run_dir / "checkpoint.json").read_text())
+            records_text = rec_file.read_text(encoding="utf-8")
+            state_text = state_file.read_text(encoding="utf-8")
+            age_h = (time.time() - meta.get("ts", 0)) / 3600
+            if (meta.get("engine_version") != engine_version()
+                    or meta.get("context") != result_context(self.cfg)
+                    or not 0 <= age_h <= self.cfg.cache_ttl_hours
+                    or meta.get("records_sha256") != _digest(records_text)
+                    or meta.get("state_sha256") != _digest(state_text)):
+                return
+            data = json.loads(records_text)
+            state = json.loads(state_text)
+            if not records_valid(data, [d["parcel_id"] for d in data]):
+                return
+            records = [ParcelRecord.from_dict(d) for d in data]
+            for name, done in state.items():
+                if done.get("status") in {"ok", "zero", "cached"}:
+                    expected = set(done["parcel_ids"])
+                    actual = {r.parcel_id for r in records if name in r.matched_names}
+                    if expected != actual:
+                        return
+            self.records, self.state = records, state
+        except (OSError, ValueError, TypeError, KeyError, AttributeError):
+            return  # Legacy, incomplete or corrupt checkpoints must be re-fetched.
 
     def _checkpoint(self) -> None:
         self.run_dir.mkdir(parents=True, exist_ok=True)
-        (self.run_dir / "records.json").write_text(
-            json.dumps([r.to_dict() for r in self.records], ensure_ascii=False),
-            encoding="utf-8")
-        (self.run_dir / "state.json").write_text(
-            json.dumps(self.state, ensure_ascii=False), encoding="utf-8")
+        records_text = json.dumps([r.to_dict() for r in self.records], ensure_ascii=False)
+        state_text = json.dumps(self.state, ensure_ascii=False)
+        (self.run_dir / "records.json").write_text(records_text, encoding="utf-8")
+        (self.run_dir / "state.json").write_text(state_text, encoding="utf-8")
+        # Written last: a crash between files cannot create a trusted checkpoint.
+        (self.run_dir / "checkpoint.json").write_text(json.dumps({
+            "ts": time.time(),
+            "engine_version": engine_version(), "context": result_context(self.cfg),
+            "records_sha256": _digest(records_text), "state_sha256": _digest(state_text),
+        }), encoding="utf-8")
 
     # -- main loop ---------------------------------------------------------------
 
     def run(self, entries: list[NameEntry]) -> tuple[list[ParcelRecord],
                                                      list[NameOutcome], dict]:
         t_start = time.time()
+        if self.live:
+            from .store import cache_prune
+            self.cache_removed = cache_prune(self.cfg)
         self._load_checkpoint()
         self.raw_dir.mkdir(parents=True, exist_ok=True)
         outcomes: list[NameOutcome] = []
@@ -148,7 +180,9 @@ class Runner:
             try:
                 self._process_name(entry, outcome)
             except Exception as exc:  # per-name isolation
-                outcome.status = "failed"
+                outcome.parcel_ids = [r.parcel_id for r in self.records
+                                      if entry.name in r.matched_names]
+                outcome.status = "partial" if outcome.parcel_ids else "failed"
                 outcome.error = f"{type(exc).__name__}: {exc}"
                 self._close_session(on_error=True)  # fresh session next name
             outcome.seconds = round(time.time() - t0, 1)
@@ -198,45 +232,71 @@ class Runner:
             time.sleep(cfg.page_delay)
 
         parcel_ids = list(found)[: cfg.max_parcels_per_name]
+        outcome.matched_count = len(found)
         if len(found) > cfg.max_parcels_per_name:
             outcome.error = (
                 f"capped at {cfg.max_parcels_per_name} parcels "
                 f"({len(found)} matched; raise LOOKUP_MAX_PARCELS_PER_NAME)"
             )
-        outcome.parcel_ids = parcel_ids
         outcome.status = "ok" if parcel_ids else "zero"
 
-        known = {r.parcel_id for r in self.records}
+        known = {r.parcel_id: r for r in self.records}
         for pid in parcel_ids:
             gp = found[pid]
             if pid in known:
-                rec = next(r for r in self.records if r.parcel_id == pid)
-                if entry.name not in rec.matched_names:
-                    rec.matched_names.append(entry.name)
-                continue
-            data = fetch_detail(session, gp.detail_href or cfg.search_url, cfg)
-            (self.raw_dir / f"{_safe(pid)}.html").write_text(
-                data.get("html", ""), encoding="utf-8")
-            (self.raw_dir / f"{_safe(pid)}.txt").write_text(
-                data.get("text", ""), encoding="utf-8")
-            parsed = parse_detail(data.get("text", ""))
-            rec = build_record(
-                parsed,
-                grid_owner=gp.owner,
-                source_url=urljoin(cfg.search_url, gp.detail_href) if gp.detail_href else "",
-                matched_names=[entry.name],
-                parcel_id=pid or parsed.parcel_number,
-            )
-            self.records.append(rec)
-            known.add(pid)
-            time.sleep(cfg.detail_delay)
+                rec = known[pid]
+            else:
+                try:
+                    rec = self._fetch_record(session, gp, entry.name)
+                except Exception as exc:
+                    outcome.parcel_errors[pid] = f"{type(exc).__name__}: {exc}"
+                    time.sleep(cfg.detail_delay)
+                    continue
+                self.records.append(rec)
+                known[pid] = rec
+                time.sleep(cfg.detail_delay)
+            if entry.name not in rec.matched_names:
+                rec.matched_names.append(entry.name)
+            outcome.parcel_ids.append(pid)
 
-        if self.live and self.use_cache and outcome.status in {"ok", "zero"}:
+        if outcome.parcel_errors:
+            outcome.status = "partial" if outcome.parcel_ids else "failed"
+            errors = f"{len(outcome.parcel_errors)} of {len(parcel_ids)} selected parcels failed"
+            outcome.error = f"{outcome.error}; {errors}" if outcome.error else errors
+
+        # A partial query must be retried, but its individually validated rows
+        # remain available in the output and checkpoint.
+        if self.live and self.use_cache and not outcome.error and outcome.status in {"ok", "zero"}:
             from .store import cache_put
             cache_put(cfg, entry.name, outcome.parcel_ids,
                       [r.to_dict() for r in self.records
                        if entry.name in r.matched_names],
                       outcome.per_candidate, outcome.candidates)
+
+    def _fetch_record(self, session, gp, name: str) -> ParcelRecord:
+        if not gp.detail_href:
+            raise ExtractionError(f"parcel {gp.parcel_id}: detail link is missing from search results")
+        for attempt in range(self.cfg.request_retries + 1):
+            try:
+                data = fetch_detail(session, gp.detail_href, self.cfg)
+                (self.raw_dir / f"{_safe(gp.parcel_id)}.html").write_text(
+                    data.get("html", ""), encoding="utf-8")
+                (self.raw_dir / f"{_safe(gp.parcel_id)}.txt").write_text(
+                    data.get("text", ""), encoding="utf-8")
+                parsed = parse_detail(data.get("text", ""))
+                validate_detail(parsed, gp)
+                return build_record(
+                    parsed, source_url=urljoin(self.cfg.search_url, gp.detail_href),
+                    matched_names=[name], parcel_id=gp.parcel_id)
+            except Exception:
+                if attempt == self.cfg.request_retries:
+                    raise
+                try:
+                    session.ensure_ready()
+                except Exception:
+                    pass
+                time.sleep(self.cfg.detail_delay)
+        raise AssertionError("detail retry loop ended without a result")
 
     def _cache_lookup(self, entry: NameEntry, outcome: NameOutcome) -> bool:
         from .store import cache_get
@@ -248,6 +308,7 @@ class Runner:
         outcome.candidates = hit.get("candidates", [])
         outcome.per_candidate = hit.get("per_candidate", {})
         outcome.parcel_ids = hit.get("parcel_ids", [])
+        outcome.matched_count = len(outcome.parcel_ids)
         known = {r.parcel_id for r in self.records}
         for d in hit.get("records", []):
             rec = ParcelRecord.from_dict(d)
@@ -263,13 +324,14 @@ class Runner:
 
     def _summary(self, outcomes: list[NameOutcome], seconds: float,
                  resumed: bool, total: int) -> dict:
-        by = {"ok": 0, "zero": 0, "failed": 0, "cached": 0}
+        by = {"ok": 0, "zero": 0, "partial": 0, "failed": 0, "cached": 0}
         for o in outcomes:
             by[o.status] = by.get(o.status, 0) + 1
         return {
             "names_total": total,
             "ok": by["ok"], "zero": by["zero"],
             "failed": by["failed"], "cached": by["cached"],
+            "partial": by["partial"],
             "parcels": len({r.parcel_id for r in self.records}),
             "seconds": seconds,
             "resumed": resumed,
@@ -277,8 +339,13 @@ class Runner:
             "county_name": self.cfg.county_name,
             "search_url": self.cfg.search_url,
             "controls": dict(self.controls_info) if self.controls_info else {},
+            "cache_removed": self.cache_removed,
         }
 
 
 def _safe(pid: str) -> str:
     return "".join(c if c.isalnum() or c in "._-" else "_" for c in pid) or "unknown"
+
+
+def _digest(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
