@@ -1,286 +1,199 @@
-"""HTTP API service: trigger runs with POST /jobs, poll status, fetch results.
-
-Only one lookup runs at a time (a single polite browser session); concurrent
-requests get HTTP 409. Jobs live under out/jobs/<id>/ with job.json status,
-the input names file, and the standard output files.
-
-Each job runs in its own PROCESS (multiprocessing spawn), not a thread: sync
-Playwright refuses to run inside the server's asyncio event loop, and a
-process also isolates browser crashes from the API. The worker writes
-job.json itself; the parent reaps jobs whose worker died.
-
-NOTE: no `from __future__ import annotations` here — FastAPI must resolve the
-Pydantic model annotation of the /jobs endpoint at route registration, and a
-locally-defined model (inside create_app) is invisible to get_type_hints.
-"""
+"""Private web interface/API; the separate worker consumes the durable queue."""
+import csv
+import io
 import json
-import multiprocessing
-import os
-import threading
-import traceback
-import uuid
-from datetime import datetime, timezone
+import shutil
 from pathlib import Path
 
+from fastapi import APIRouter, Depends, FastAPI, File, Form, HTTPException, Query, Request, UploadFile
+from fastapi.responses import FileResponse, JSONResponse, Response
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, ConfigDict
+
+from .auth import Authenticator, Identity, same_origin
 from .config import Config, load_config
-from .counties import apply_county, get_county, list_counties
-from .io_input import names_from_list
-from .runner import Runner
-from . import store
+from .counties import list_counties
+from .jobs import AppDraining, JobStore, QueueBusy, TERMINAL
+from .uploads import parse_upload
+from .validation import engine_version
 
 
-def _now_iso() -> str:
-    return datetime.now(timezone.utc).isoformat()
+class JobIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    preview_id: str | None = None
+    names: list[str] | None = None
+    county: str | None = None
 
 
-def _update_job(job_dir: Path, **updates) -> dict:
-    job_path = job_dir / "job.json"
-    job = json.loads(job_path.read_text(encoding="utf-8"))
-    job.update(updates)
-    job_path.write_text(json.dumps(job, indent=2), encoding="utf-8")
-    return job
+class BodyLimit:
+    """Bound bodies before multipart spooling, including chunked uploads."""
+    def __init__(self, app, limit):
+        self.app, self.limit = app, limit
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or scope["method"] not in {"POST", "PUT", "PATCH"}:
+            return await self.app(scope, receive, send)
+        body = bytearray()
+        while True:
+            message = await receive()
+            if message["type"] == "http.disconnect":
+                return
+            body.extend(message.get("body", b""))
+            if len(body) > self.limit:
+                return await JSONResponse({"detail": "The upload exceeds the configured size limit."}, status_code=413)(scope, receive, send)
+            if not message.get("more_body"):
+                break
+        consumed = False
+
+        async def replay():
+            nonlocal consumed
+            if not consumed:
+                consumed = True
+                return {"type": "http.request", "body": bytes(body), "more_body": False}
+            return await receive()
+
+        await self.app(scope, replay, send)
 
 
-def _job_worker(job_id: str, county_key: str | None, jobs_dir: str) -> None:
-    """Job entry point IN THE CHILD PROCESS: config -> runner -> outputs."""
-    job_dir = Path(jobs_dir) / job_id
-    try:
-        cfg = load_config()
-        if county_key and county_key != cfg.county_key:
-            apply_county(cfg, get_county(county_key, cfg.data_dir))
+def create_app(cfg: Config | None = None, authenticator=None):
+    cfg = cfg or load_config()
+    store, auth = JobStore(cfg), authenticator or Authenticator(cfg)
+    app = FastAPI(title="Address Lookup", version="3.0.0")
+    app.state.store, app.state.auth = store, auth
+    app.add_middleware(BodyLimit, limit=cfg.upload_max_bytes + 64 * 1024)
 
-        def progress(name: str, outcome) -> None:
-            """Refresh job.json counts after each name (best effort)."""
-            try:
-                state = json.loads((job_dir / "state.json").read_text())
-                done = sum(1 for v in state.values()
-                           if v.get("status") in {"ok", "zero", "cached", "partial", "failed"})
-                records = json.loads((job_dir / "records.json").read_text())
-                _update_job(job_dir, names_done=done,
-                            parcels_found=len({r["parcel_id"] for r in records}))
-            except Exception:
-                pass
-
-        runner = Runner(cfg, run_dir=job_dir, live=True, use_cache=True,
-                        resume=True, progress_cb=progress)
-        entries = names_from_list(
-            (job_dir / "names.csv").read_text().splitlines()[1:], cfg.max_names)
-        records, outcomes, summary = runner.run(entries)
-        store.write_outputs(job_dir, records, outcomes, cfg,
-                            label=job_id, summary=summary)
-        errors = [f"{outcome.name}: {outcome.error}" for outcome in outcomes
-                  if outcome.status in {"failed", "partial"}]
-        _update_job(job_dir, status="failed" if errors else "done",
-                    error="; ".join(errors) if errors else None,
-                    parcels_found=summary["parcels"], finished=_now_iso())
-    except Exception as exc:
-        err = f"{type(exc).__name__}: {exc}"
-        (job_dir / "error.txt").write_text(
-            err + "\n\n" + traceback.format_exc(), encoding="utf-8")
+    @app.middleware("http")
+    async def headers(request, call_next):
         try:
-            _update_job(job_dir, status="failed", error=err, finished=_now_iso())
-        except Exception:
-            pass
+            same_origin(request)
+        except HTTPException as exc:
+            return JSONResponse({"detail": exc.detail}, status_code=exc.status_code)
+        response = await call_next(request)
+        response.headers.update({"Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin",
+            "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"})
+        return response
 
+    @app.exception_handler(KeyError)
+    async def missing(_request, _exc):
+        return JSONResponse({"detail": "Job not found."}, status_code=404)
 
-class JobManager:
-    def __init__(self, cfg: Config | None = None):
-        self.cfg = cfg or Config()
-        self.jobs_dir = Path(self.cfg.out_dir) / "jobs"
-        self.jobs_dir.mkdir(parents=True, exist_ok=True)
-        self._lock = threading.Lock()
-        self._active: str | None = None
+    @app.exception_handler(AppDraining)
+    async def draining(_request, exc):
+        return JSONResponse({"detail": str(exc)}, status_code=503)
 
-    # -- job bookkeeping -------------------------------------------------------
+    @app.exception_handler(QueueBusy)
+    async def busy(_request, exc):
+        return JSONResponse({"detail": str(exc)}, status_code=429)
 
-    def _job_dir(self, job_id: str) -> Path:
-        return self.jobs_dir / job_id
+    @app.exception_handler(ValueError)
+    async def invalid(_request, exc):
+        return JSONResponse({"detail": str(exc)}, status_code=422)
 
-    def _job_path(self, job_id: str) -> Path:
-        return self._job_dir(job_id) / "job.json"
+    def identity(request: Request):
+        return auth.identity(request)
 
-    def _read(self, job_id: str) -> dict:
-        job = json.loads(self._job_path(job_id).read_text(encoding="utf-8"))
-        return self._reap(job_id, job)
+    api = APIRouter()
 
-    def _reap(self, job_id: str, job: dict) -> dict:
-        """Mark a 'running' job failed if its worker process died."""
-        if job.get("status") == "running" and job.get("pid"):
-            try:
-                os.kill(int(job["pid"]), 0)  # alive check (no signal sent)
-            except ProcessLookupError:
-                job = _update_job(self._job_dir(job_id), status="failed",
-                                  error="worker process died unexpectedly",
-                                  finished=_now_iso())
-            except (ValueError, OverflowError):
-                pass
-        return job
+    @api.get("/me")
+    def me(user: Identity = Depends(identity)):
+        return {"email": user.email, "mode": cfg.auth_mode, "max_names": cfg.max_names,
+                "record_limit": cfg.max_parcels_per_name, "upload_max_bytes": cfg.upload_max_bytes,
+                "engine_version": engine_version(), "worker": store.worker_status()}
 
-    def _brief(self, job: dict) -> dict:
-        keys = ("id", "status", "county", "names_count", "names_done",
-                "parcels_found", "created", "started", "finished", "error",
-                "label")
-        return {k: job.get(k) for k in keys}
+    @api.get("/counties")
+    def counties(user: Identity = Depends(identity)):
+        return [{"key": county.key, "name": county.name,
+                 "verification_status": county.verification_status} for county in list_counties(cfg.data_dir)]
 
-    # -- API surface ------------------------------------------------------------
+    @api.get("/template.csv")
+    def template(user: Identity = Depends(identity)):
+        return Response("owner_name\r\nKoffi\r\nSmith\r\n", media_type="text/csv",
+                        headers={"Content-Disposition": 'attachment; filename="names-template.csv"'})
 
-    def create(self, names: list[str], label: str | None = None,
-               county: str | None = None) -> dict:
-        entries = names_from_list(names, self.cfg.max_names)  # validates count
-        county_key = self.cfg.county_key
-        if county:
-            if get_county(county, self.cfg.data_dir) is None:
-                raise ValueError(f"unknown county {county!r} — GET /counties lists "
-                                 f"registered counties")
-            county_key = county
-        with self._lock:
-            if self._active is not None:
-                active_job = self._read(self._active)
-                if active_job.get("status") in {"done", "failed"}:
-                    self._active = None  # worker finished; slot free again
-                else:
-                    raise BusyError(f"job {self._active} is already running")
-            stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
-            job_id = f"{stamp}-{uuid.uuid4().hex[:6]}"
-            job_dir = self._job_dir(job_id)
-            job_dir.mkdir(parents=True)
-            (job_dir / "names.csv").write_text(
-                "owner_name\n" + "\n".join(e.name for e in entries) + "\n",
-                encoding="utf-8")
-            job = {
-                "id": job_id,
-                "status": "queued",
-                "county": county_key,
-                "label": label or job_id,
-                "names_count": len(entries),
-                "names_done": 0,
-                "parcels_found": 0,
-                "created": _now_iso(),
-                "started": None,
-                "finished": None,
-                "error": None,
-                "pid": None,
-            }
-            self._job_path(job_id).write_text(json.dumps(job, indent=2),
-                                              encoding="utf-8")
-            self._active = job_id
+    @api.post("/uploads", status_code=201)
+    async def upload(county: str = Form(...), file: UploadFile = File(...), user: Identity = Depends(identity)):
+        if not file.filename or not file.filename.lower().endswith(".csv"):
+            raise ValueError("Upload a .csv file containing an owner_name column.")
+        data = await file.read(cfg.upload_max_bytes + 1)
+        await file.close()
+        entries, stats = parse_upload(data, cfg.max_names, cfg.upload_max_bytes)
+        return store.preview(user.owner, county, file.filename, entries, stats, data)
 
-        ctx = multiprocessing.get_context("spawn")
-        proc = ctx.Process(target=_job_worker,
-                           args=(job_id, county_key, str(self.jobs_dir)),
-                           daemon=True)
-        proc.start()
-        _update_job(job_dir, status="running", started=_now_iso(), pid=proc.pid)
-        return self._brief(_read_json(self._job_path(job_id)))
+    @api.post("/jobs", status_code=202)
+    def submit(body: JobIn, user: Identity = Depends(identity)):
+        if body.preview_id and body.names is not None:
+            raise ValueError("Submit a preview identifier or names, not both.")
+        if body.preview_id:
+            return store.submit(body.preview_id, user.owner)
+        if not body.names:
+            raise ValueError("Upload and review a CSV before starting a lookup.")
+        buffer = io.StringIO(newline="")
+        writer = csv.writer(buffer)
+        writer.writerow(["owner_name"])
+        writer.writerows([[name] for name in body.names])
+        data = buffer.getvalue().encode("utf-8")
+        entries, stats = parse_upload(data, cfg.max_names, cfg.upload_max_bytes)
+        preview = store.preview(user.owner, body.county or cfg.county_key, "names.csv", entries, stats, data)
+        return store.submit(preview["id"], user.owner)
 
-    def list_jobs(self) -> list[dict]:
-        return [self._brief(self._read(d.name))
-                for d in sorted(self.jobs_dir.iterdir())
-                if (d / "job.json").exists()]
+    @api.get("/jobs")
+    def jobs(user: Identity = Depends(identity)):
+        return store.list(user.owner)
 
-    def get_job(self, job_id: str) -> dict:
-        if not self._job_path(job_id).exists():
-            raise KeyError(job_id)
-        return self._read(job_id)
+    @api.get("/jobs/{job_id}")
+    def job(job_id: str, user: Identity = Depends(identity)):
+        return store.get(job_id, user.owner)
 
-    def result_file(self, job_id: str, filename: str) -> Path:
-        path = self._job_dir(job_id) / filename
+    @api.post("/jobs/{job_id}/resume", status_code=202)
+    def resume(job_id: str, user: Identity = Depends(identity)):
+        return store.resume(job_id, user.owner)
+
+    @api.get("/jobs/{job_id}/records")
+    def records(job_id: str, limit: int = Query(10, ge=1, le=50), user: Identity = Depends(identity)):
+        store.get(job_id, user.owner)
+        with store.connection() as db:
+            return [json.loads(row[0]) for row in db.execute("SELECT record FROM parcels WHERE job_id=? ORDER BY parcel_id LIMIT ?", (job_id, limit))]
+
+    @api.get("/jobs/{job_id}/results.csv")
+    def download(job_id: str, user: Identity = Depends(identity)):
+        job = store.get(job_id, user.owner)
+        if not job["download_ready"]:
+            raise HTTPException(409, "The CSV will be available after processing or a safe pause.")
+        path = store.folder(job_id) / "results.csv"
         if not path.exists():
-            raise KeyError(f"{job_id}/{filename}")
-        return path
+            raise HTTPException(409, "The saved records are safe. Resume the job to regenerate its CSV.")
+        return Response(path.read_bytes(), media_type="text/csv",
+            headers={"Content-Disposition": f'attachment; filename="{job["county"]}-{job_id[:8]}-results.csv"'})
 
+    @api.delete("/jobs/{job_id}", status_code=204)
+    def delete(job_id: str, user: Identity = Depends(identity)):
+        with store.connection() as db:
+            db.execute("BEGIN IMMEDIATE")
+            job = store._owned(db, job_id, user.owner)
+            if job["status"] not in TERMINAL | {"draft"}:
+                raise HTTPException(409, "Wait for the job to finish or pause before deleting it.")
+            db.execute("DELETE FROM jobs WHERE id=?", (job_id,))
+        shutil.rmtree(store.folder(job_id), ignore_errors=True)
+        return Response(status_code=204)
 
-def _read_json(path: Path) -> dict:
-    return json.loads(path.read_text(encoding="utf-8"))
+    app.include_router(api, prefix="/api")
+    app.include_router(api, include_in_schema=False)
+    assets = Path(__file__).parent / "web"
+    app.mount("/assets", StaticFiles(directory=assets), name="assets")
 
-
-class BusyError(RuntimeError):
-    pass
-
-
-def create_app(cfg: Config | None = None):
-    """Build the FastAPI app (lazy imports keep CLI/selftest dependency-free)."""
-    from fastapi import FastAPI, HTTPException
-    from fastapi.responses import FileResponse
-    from pydantic import BaseModel, field_validator
-
-    cfg = cfg or Config()
-    mgr = JobManager(cfg)
-
-    class JobIn(BaseModel):
-        names: list[str] | None = None
-        label: str | None = None
-        county: str | None = None  # registry key; default county if omitted
-
-        @field_validator("names")
-        @classmethod
-        def _names_valid(cls, v):
-            if v is not None:
-                cleaned = [n.strip() for n in v if n and n.strip()]
-                if not cleaned:
-                    raise ValueError("names[] is empty")
-                if any(len(n) < 2 for n in cleaned):
-                    raise ValueError("every name must be at least 2 characters")
-            return v
-
-    app = FastAPI(
-        title="address-lookup",
-        description="Batch owner-name lookup on qPublic county sites "
-                    "(default: Paulding County GA; multi-county via /counties)",
-        version="2.0.0")
-
-    @app.post("/jobs", status_code=202)
-    def post_job(job: JobIn):
-        if not job.names:
-            raise HTTPException(422, "provide a non-empty 'names' array")
-        try:
-            return mgr.create(job.names, label=job.label, county=job.county)
-        except BusyError as e:
-            raise HTTPException(409, str(e))
-        except ValueError as e:
-            raise HTTPException(422, str(e))
-
-    @app.get("/counties")
-    def get_counties():
-        return [{"key": c.key, "name": c.name, "search_url": c.search_url,
-                 "source": c.source}
-                for c in list_counties(mgr.cfg.data_dir)]
-
-    @app.get("/jobs")
-    def list_jobs():
-        return mgr.list_jobs()
-
-    @app.get("/jobs/{job_id}")
-    def get_job(job_id: str):
-        try:
-            return mgr.get_job(job_id)
-        except KeyError:
-            raise HTTPException(404, f"unknown job {job_id}")
-
-    @app.get("/jobs/{job_id}/results.csv")
-    def get_results_csv(job_id: str):
-        try:
-            return FileResponse(mgr.result_file(job_id, "results.csv"),
-                                media_type="text/csv")
-        except KeyError:
-            raise HTTPException(404, "results.csv not available for this job yet")
-
-    @app.get("/jobs/{job_id}/results.md")
-    def get_results_md(job_id: str):
-        try:
-            return FileResponse(mgr.result_file(job_id, "results.md"),
-                                media_type="text/markdown")
-        except KeyError:
-            raise HTTPException(404, "results.md not available for this job yet")
+    @app.get("/", include_in_schema=False)
+    def index():
+        return FileResponse(assets / "index.html")
 
     @app.get("/health")
     def health():
-        return {"ok": True}
+        return {"ok": True, "engine_version": engine_version(), "auth_mode": cfg.auth_mode,
+                "worker": store.worker_status()}
 
     return app
 
 
 def serve(cfg: Config) -> None:
     import uvicorn
-
     uvicorn.run(create_app(cfg), host=cfg.host, port=cfg.port, log_level="info")

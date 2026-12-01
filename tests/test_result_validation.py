@@ -284,13 +284,19 @@ def test_cli_partial_status_returns_nonzero_and_prints_failed_parcel(tmp_path, m
 
 
 def test_api_job_reports_extraction_errors(tmp_path, monkeypatch):
-    from lookup import server
-    job_dir = tmp_path / "job"
-    job_dir.mkdir()
-    (job_dir / "names.csv").write_text("owner_name\nKoffi\nNobody\n")
-    (job_dir / "job.json").write_text(json.dumps({"status": "running"}))
+    import threading
+    from lookup.jobs import JobStore
+    from lookup.worker import run_job
+    cfg = Config(data_dir=str(tmp_path))
+    store = JobStore(cfg)
+    preview = store.preview("owner", "cobb-ga", "names.csv", [NameEntry("Koffi"), NameEntry("Nobody")], {}, b"owner_name\nKoffi\nNobody\n")
+    store.submit(preview["id"], "owner")
+    row = store.claim()
     monkeypatch.setattr(Runner, "run", lambda *args: _partial_failure())
-    server._job_worker("job", None, str(tmp_path))
-    job = json.loads((job_dir / "job.json").read_text())
+    run_job(store, row, threading.Event())
+    job = store.get(row["id"], "owner")
     assert job["status"] == "failed"
-    assert "Koffi: Unsupported detail layout" in job["error"]
+    assert "Retry unfinished work" in job["error"]
+    with store.connection() as db:
+        raw_error = db.execute("SELECT error FROM jobs WHERE id=?", (row["id"],)).fetchone()[0]
+    assert "Koffi: Unsupported detail layout" in raw_error

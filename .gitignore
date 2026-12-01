@@ -3,4 +3,8 @@
 __pycache__/
 .pytest_cache/
 /data/cache/
+/data/app/
+/secrets/
+/output/
+.playwright-cli/
 /out/

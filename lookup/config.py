@@ -48,11 +48,21 @@ class Config:
     viewport_w: int = 1280
     viewport_h: int = 800
     # Server
-    host: str = "0.0.0.0"
+    host: str = "127.0.0.1"
     port: int = 8000
     # Directories (container defaults set via env in Dockerfile)
     out_dir: str = "out"
     data_dir: str = "data"
+    # Web app: local owner by default; public sharing requires verified Access JWTs.
+    auth_mode: str = "local"
+    cf_team_domain: str = ""
+    cf_audience: str = ""
+    allowed_emails: str = ""
+    public_hostname: str = ""
+    web_port: int = 8080
+    upload_max_bytes: int = 1024 * 1024
+    queued_jobs_per_user: int = 3
+    request_timeout_s: int = 45
 
 
 def load_config() -> Config:
@@ -80,6 +90,15 @@ def load_config() -> Config:
         port=int(env("LOOKUP_PORT", Config.port)),
         out_dir=env("LOOKUP_OUT_DIR", Config.out_dir),
         data_dir=env("LOOKUP_DATA_DIR", Config.data_dir),
+        auth_mode=env("LOOKUP_AUTH_MODE", Config.auth_mode),
+        cf_team_domain=env("LOOKUP_CF_TEAM_DOMAIN", ""),
+        cf_audience=env("LOOKUP_CF_AUDIENCE", ""),
+        allowed_emails=env("LOOKUP_ALLOWED_EMAILS", ""),
+        public_hostname=env("LOOKUP_PUBLIC_HOSTNAME", ""),
+        web_port=int(env("LOOKUP_WEB_PORT", Config.web_port)),
+        upload_max_bytes=int(env("LOOKUP_UPLOAD_MAX_BYTES", Config.upload_max_bytes)),
+        queued_jobs_per_user=int(env("LOOKUP_QUEUED_JOBS_PER_USER", Config.queued_jobs_per_user)),
+        request_timeout_s=int(env("LOOKUP_REQUEST_TIMEOUT_S", Config.request_timeout_s)),
     )
     # County resolution: LOOKUP_COUNTY env (an explicit LOOKUP_SEARCH_URL wins).
     county_key = env("LOOKUP_COUNTY", "")

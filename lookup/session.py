@@ -11,15 +11,17 @@ import time
 from pathlib import Path
 
 from .config import Config
+from .cancellation import LookupPaused
 
 
 class BrowserSession:
-    def __init__(self, cfg: Config):
+    def __init__(self, cfg: Config, should_stop=None):
         self.cfg = cfg
         self._pw = None
         self._browser = None
         self._context = None
         self._page = None
+        self.should_stop = should_stop or (lambda: False)
 
     # -- lifecycle -----------------------------------------------------------
 
@@ -45,7 +47,7 @@ class BrowserSession:
         self._context.set_default_timeout(15000)
         self._page = self._context.new_page()
         self._page.goto(self.cfg.search_url, wait_until="domcontentloaded",
-                        timeout=90_000)
+                        timeout=self.cfg.request_timeout_s * 1000)
         self.wait_until_ready()
         self.accept_terms()
 
@@ -83,6 +85,8 @@ class BrowserSession:
         timeout_s = timeout_s or self.cfg.challenge_timeout_s
         deadline = time.time() + timeout_s
         while time.time() < deadline:
+            if self.should_stop():
+                raise LookupPaused()
             if not self.is_challenged():
                 return True
             self._try_clear_turnstile()
@@ -95,6 +99,8 @@ class BrowserSession:
 
     def ensure_ready(self) -> None:
         """Call before any in-page fetch; re-clears a challenge if one appeared."""
+        if self.should_stop():
+            raise LookupPaused()
         if self.is_challenged():
             self.wait_until_ready()
         self.accept_terms()
@@ -153,6 +159,8 @@ class BrowserSession:
     # -- JS bridge -------------------------------------------------------------
 
     def eval(self, script: str, arg=None):
+        if self.should_stop():
+            raise LookupPaused()
         return self._page.evaluate(script, arg)
 
     # -- debugging -------------------------------------------------------------

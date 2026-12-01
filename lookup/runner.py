@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 from .config import Config
+from .cancellation import LookupPaused
 from .extract import build_record, parse_detail
 from .io_input import NameEntry
 from .models import NameOutcome, ParcelRecord
@@ -58,7 +59,8 @@ def make_candidates(raw: str) -> list[str]:
 class Runner:
     def __init__(self, cfg: Config, run_dir: Path | str, live: bool = True,
                  use_cache: bool = True, resume: bool = True,
-                 progress_cb=None):
+                 progress_cb=None, checkpoint_backend=None, should_stop=None,
+                 detail_progress_cb=None):
         self.cfg = cfg
         self.run_dir = Path(run_dir)
         self.raw_dir = self.run_dir / "raw"
@@ -66,6 +68,10 @@ class Runner:
         self.use_cache = use_cache
         self.resume = resume
         self.progress_cb = progress_cb
+        self.checkpoint_backend = checkpoint_backend
+        self.should_stop = should_stop or (lambda: False)
+        self.detail_progress_cb = detail_progress_cb
+        self.paused = False
         self.records: list[ParcelRecord] = []
         self.state: dict[str, dict] = {}
         self._session = None
@@ -79,7 +85,7 @@ class Runner:
         if self._session is None:
             from .session import BrowserSession  # lazy: needs playwright
 
-            session = BrowserSession(self.cfg)
+            session = BrowserSession(self.cfg, should_stop=self.should_stop)
             try:
                 session.start()
             except Exception:
@@ -117,6 +123,19 @@ class Runner:
         self.records, self.state = [], {}
         if not self.resume:
             return
+        if self.checkpoint_backend is not None:
+            data = self.checkpoint_backend.load()
+            if not data:
+                return
+            if (data.get("engine_version") != engine_version()
+                    or data.get("context") != result_context(self.cfg)
+                    or not 0 <= (time.time() - data.get("ts", 0)) / 3600 <= self.cfg.cache_ttl_hours):
+                return
+            records = data.get("records", [])
+            if records_valid(records, [record["parcel_id"] for record in records]):
+                self.records = [ParcelRecord.from_dict(record) for record in records]
+                self.state = data.get("state", {})
+            return
         try:
             meta = json.loads((self.run_dir / "checkpoint.json").read_text())
             records_text = rec_file.read_text(encoding="utf-8")
@@ -144,6 +163,9 @@ class Runner:
             return  # Legacy, incomplete or corrupt checkpoints must be re-fetched.
 
     def _checkpoint(self) -> None:
+        if self.checkpoint_backend is not None:
+            self.checkpoint_backend.save(self.cfg, self.records, self.state)
+            return
         self.run_dir.mkdir(parents=True, exist_ok=True)
         records_text = json.dumps([r.to_dict() for r in self.records], ensure_ascii=False)
         state_text = json.dumps(self.state, ensure_ascii=False)
@@ -166,10 +188,14 @@ class Runner:
             self.cache_removed = cache_prune(self.cfg)
         self._load_checkpoint()
         self.raw_dir.mkdir(parents=True, exist_ok=True)
+        self._checkpoint()
         outcomes: list[NameOutcome] = []
         resumed = bool(self.state)
 
         for entry in entries:
+            if self.should_stop():
+                self.paused = True
+                break
             done = self.state.get(entry.name, {})
             if self.resume and done.get("status") in {"ok", "zero", "cached"}:
                 outcomes.append(NameOutcome.from_dict(done))
@@ -179,6 +205,10 @@ class Runner:
             outcome = NameOutcome(name=entry.name, case_id=entry.case_id)
             try:
                 self._process_name(entry, outcome)
+            except LookupPaused:
+                outcome.parcel_ids = [r.parcel_id for r in self.records if entry.name in r.matched_names]
+                outcome.status = "paused"
+                self.paused = True
             except Exception as exc:  # per-name isolation
                 outcome.parcel_ids = [r.parcel_id for r in self.records
                                       if entry.name in r.matched_names]
@@ -191,15 +221,41 @@ class Runner:
             outcomes.append(outcome)
             if self.progress_cb:
                 self.progress_cb(entry.name, outcome)
-            time.sleep(self.cfg.name_delay)
+            if self.paused:
+                break
+            self._sleep(self.cfg.name_delay)
 
         self._close_session()
         summary = self._summary(outcomes, seconds=time.time() - t_start,
                                 resumed=resumed, total=len(entries))
         return self.records, outcomes, summary
 
+    def _check_stop(self):
+        if self.should_stop():
+            raise LookupPaused()
+
+    def _sleep(self, seconds):
+        if self.detail_progress_cb is None and self.checkpoint_backend is None:
+            time.sleep(seconds)
+            return
+        deadline = time.monotonic() + seconds
+        while time.monotonic() < deadline and not self.should_stop():
+            time.sleep(min(.2, max(0, deadline - time.monotonic())))
+
+    def _save_parcel_progress(self, entry, outcome):
+        current = outcome.to_dict()
+        current["status"] = "running"
+        self.state[entry.name] = current
+        self._checkpoint()
+
+    def _activity(self, name, stage):
+        if self.detail_progress_cb:
+            self.detail_progress_cb(name, stage)
+
     def _process_name(self, entry: NameEntry, outcome: NameOutcome) -> None:
         cfg = self.cfg
+        self._check_stop()
+        self._activity(entry.name, "Searching owner records")
 
         # Cached result? (live runs only)
         if self.live and self.use_cache:
@@ -213,6 +269,8 @@ class Runner:
                 session = self._get_session()
                 for cand in candidates[:2]:  # variants from the strongest queries
                     candidates += typeahead_variants(session, cand, cfg)
+            except LookupPaused:
+                raise
             except Exception:
                 pass  # variant discovery is best-effort
         # dedupe, preserve order, cap
@@ -225,11 +283,12 @@ class Runner:
         session = self._get_session()
         controls = self._get_controls()
         for cand in candidates:
+            self._check_stop()
             parcels, pages = search_candidates(session, cand, cfg, controls)
             outcome.per_candidate[cand] = len(parcels)
             for p in parcels:
                 found.setdefault(p.parcel_id, p)
-            time.sleep(cfg.page_delay)
+            self._sleep(cfg.page_delay)
 
         parcel_ids = list(found)[: cfg.max_parcels_per_name]
         outcome.matched_count = len(found)
@@ -242,22 +301,28 @@ class Runner:
 
         known = {r.parcel_id: r for r in self.records}
         for pid in parcel_ids:
+            self._check_stop()
+            self._activity(entry.name, f"Reading parcel {len(outcome.parcel_ids) + 1} of {len(parcel_ids)}")
             gp = found[pid]
             if pid in known:
                 rec = known[pid]
             else:
                 try:
                     rec = self._fetch_record(session, gp, entry.name)
+                except LookupPaused:
+                    raise
                 except Exception as exc:
                     outcome.parcel_errors[pid] = f"{type(exc).__name__}: {exc}"
-                    time.sleep(cfg.detail_delay)
+                    self._save_parcel_progress(entry, outcome)
+                    self._sleep(cfg.detail_delay)
                     continue
                 self.records.append(rec)
                 known[pid] = rec
-                time.sleep(cfg.detail_delay)
             if entry.name not in rec.matched_names:
                 rec.matched_names.append(entry.name)
             outcome.parcel_ids.append(pid)
+            self._save_parcel_progress(entry, outcome)
+            self._sleep(cfg.detail_delay)
 
         if outcome.parcel_errors:
             outcome.status = "partial" if outcome.parcel_ids else "failed"
@@ -277,6 +342,7 @@ class Runner:
         if not gp.detail_href:
             raise ExtractionError(f"parcel {gp.parcel_id}: detail link is missing from search results")
         for attempt in range(self.cfg.request_retries + 1):
+            self._check_stop()
             try:
                 data = fetch_detail(session, gp.detail_href, self.cfg)
                 (self.raw_dir / f"{_safe(gp.parcel_id)}.html").write_text(
@@ -288,14 +354,17 @@ class Runner:
                 return build_record(
                     parsed, source_url=urljoin(self.cfg.search_url, gp.detail_href),
                     matched_names=[name], parcel_id=gp.parcel_id)
+            except LookupPaused:
+                raise
             except Exception:
+                self._check_stop()
                 if attempt == self.cfg.request_retries:
                     raise
                 try:
                     session.ensure_ready()
                 except Exception:
                     pass
-                time.sleep(self.cfg.detail_delay)
+                self._sleep(self.cfg.detail_delay)
         raise AssertionError("detail retry loop ended without a result")
 
     def _cache_lookup(self, entry: NameEntry, outcome: NameOutcome) -> bool:
@@ -340,6 +409,7 @@ class Runner:
             "search_url": self.cfg.search_url,
             "controls": dict(self.controls_info) if self.controls_info else {},
             "cache_removed": self.cache_removed,
+            "paused": self.paused,
         }
 
 

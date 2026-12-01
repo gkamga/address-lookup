@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Upload owner names, search county property records, and download your results.">
+  <title>Address Lookup</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/app.css"><script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#new"><img src="/assets/mark.svg" width="36" height="36" alt=""><span>Address Lookup<small>COUNTY PROPERTY RECORDS</small></span></a>
+    <nav aria-label="Main"><a href="#new" id="nav-new">New lookup</a><a href="#jobs" id="nav-jobs">My jobs <span id="job-count">0</span></a></nav>
+    <span class="account" id="account">Connecting…</span>
+  </div></header>
+  <main id="main" class="shell" tabindex="-1">
+    <div id="global-error" class="notice error" role="alert" hidden></div>
+    <div id="service-note" class="notice" role="status" hidden></div>
+    <section id="new-view">
+      <div class="page-heading"><div><p class="eyebrow">OWNER SEARCH</p><h1>Find the property.<br>Start with a name.</h1><p class="lede">Search county records and bring the results into one CSV.</p></div><span class="session-label">Available on demand</span></div>
+      <div class="workspace">
+        <section class="card upload-card" aria-labelledby="lookup-title">
+          <div class="card-heading"><div><h2 id="lookup-title">New lookup</h2><p>Select a county, then add your list of owner names.</p></div><span class="format-tag">CSV</span></div>
+          <form id="upload-form">
+            <label for="county-input"><span class="step">1</span> Select a county</label>
+            <input id="county-input" name="county" type="search" list="county-options" placeholder="Search counties, e.g. Cobb County, GA" autocomplete="off" required aria-describedby="county-note">
+            <datalist id="county-options"></datalist><p class="field-note" id="county-note">Choose a county from the available list.</p>
+            <label for="csv-file" class="file-heading"><span class="step">2</span> Upload owner names</label>
+            <div id="dropzone" class="dropzone">
+              <svg aria-hidden="true" viewBox="0 0 40 40" width="40" height="40"><path d="M24 5H11a3 3 0 0 0-3 3v24a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V13L24 5Z M23 5v9h9 M20 29V19 M16 23l4-4 4 4"/></svg>
+              <strong id="file-name">Drop your CSV here</strong><span id="file-hint">or click to choose a file</span><small id="upload-limit">CSV files up to 1 MB</small>
+              <input id="csv-file" name="file" type="file" accept=".csv,text/csv" required aria-label="Choose names CSV">
+            </div>
+            <div class="upload-help"><span>Required column: <code>owner_name</code></span><a href="/api/template.csv" download>Download template</a></div>
+            <div id="upload-error" class="notice error" role="alert" hidden></div>
+            <button class="button primary full" id="review-button" type="submit">Review file</button>
+          </form>
+          <section id="preview" class="preview" aria-labelledby="preview-title" hidden>
+            <div class="review-heading"><h3 id="preview-title">Your file is ready</h3><span class="badge completed">Validated</span></div>
+            <p id="preview-summary"></p><ul id="preview-names" class="name-list"></ul>
+            <p id="preview-limit" class="field-note"></p>
+            <button class="button primary full" id="start-button" type="button">Start lookup</button>
+          </section>
+        </section>
+        <aside class="sidebar">
+          <section class="card guide"><p class="eyebrow">A SIMPLE WORKFLOW</p><h2>A list in.<br>A spreadsheet out.</h2><ol><li><strong>Choose your source</strong><span>One county per lookup.</span></li><li><strong>Add your names</strong><span>Upload a CSV like names.csv.</span></li><li><strong>Download your results</strong><span>Owner, address, ZIP, subdivision, and source links.</span></li></ol></section>
+          <section class="card limits"><h3>Before you start</h3><p id="limits-copy">Checking lookup limits…</p><p>Large searches can take time. You can close this page and return to My jobs.</p><p class="small-copy">This app runs when its owner turns it on. Saved results remain available the next time it starts.</p></section>
+        </aside>
+      </div>
+    </section>
+    <section id="jobs-view" hidden><div class="page-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h1>My jobs</h1><p class="lede">Your lookups, saved progress, and downloads.</p></div><a href="#new" class="button primary">New lookup</a></div><div id="jobs-list"></div></section>
+    <section id="detail-view" hidden>
+      <a href="#jobs" class="back-link">My jobs</a>
+      <div id="job-detail" aria-live="polite"></div>
+    </section>
+    <footer><span>Address Lookup</span><p>City and state come from the owner’s mailing address as recorded by the county. Differences are noted in the CSV.</p></footer>
+  </main>
+</body></html>

@@ -1,6 +1,8 @@
 out/
 data/cache/
 data/jobs/
+data/app/
+secrets/
 .env
 .venv/
 **/__pycache__/

@@ -1,18 +1,61 @@
+x-app: &app
+  build: .
+  image: address-lookup:latest
+  init: true
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    LOOKUP_HOST: 0.0.0.0
+    LOOKUP_AUTH_MODE: ${LOOKUP_AUTH_MODE:-local}
+    LOOKUP_WEB_PORT: ${LOOKUP_WEB_PORT:-8080}
+  volumes:
+    - ./lookup:/app/lookup:ro
+    - ./out:/app/out
+    - ./data:/app/data
+    - ./names.csv:/app/names.csv:ro
+  shm_size: 1gb
+  stop_grace_period: 180s
+  restart: "no"
+
 services:
   lookup:
-    build: .
-    image: address-lookup:latest
-    container_name: address-lookup
-    env_file:
-      - path: .env
-        required: false
+    <<: *app
     ports:
-      - "8000:8000"
-    volumes:
-      - ./lookup:/app/lookup:ro # use current source for each CLI run / API restart
-      - ./out:/app/out          # results land here on the host
-      - ./data:/app/data        # result cache + checkpoint state
-      - ./names.csv:/app/names.csv:ro
-    # Chromium needs a decent /dev/shm
-    shm_size: "1gb"
-    restart: unless-stopped
+      - "127.0.0.1:${LOOKUP_WEB_PORT:-8080}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+      start_period: 5s
+  worker:
+    <<: *app
+    command: ["python", "-m", "lookup.worker"]
+    depends_on:
+      lookup:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "from lookup.config import load_config; from lookup.jobs import JobStore; raise SystemExit(0 if JobStore(load_config()).worker_status()['online'] else 1)"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+      start_period: 5s
+  tunnel:
+    image: ${CLOUDFLARED_IMAGE:-cloudflare/cloudflared:latest}
+    profiles: [share]
+    init: true
+    restart: "no"
+    command: ["tunnel", "--no-autoupdate", "--metrics", "0.0.0.0:20241", "run", "--token-file", "/run/secrets/tunnel_token"]
+    secrets:
+      - tunnel_token
+    stop_grace_period: 15s
+    depends_on:
+      lookup:
+        condition: service_healthy
+      worker:
+        condition: service_healthy
+
+secrets:
+  tunnel_token:
+    file: ./secrets/cloudflare-tunnel-token

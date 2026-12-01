@@ -77,7 +77,7 @@ async (p) => {
   if (p.submit_name) fd.set(p.submit_name, p.submit_value || 'Search');
   fd.set('__EVENTTARGET', p.event_target || '');
   fd.set('__EVENTARGUMENT', p.event_argument || '');
-  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
+  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin', signal: AbortSignal.timeout(p.timeout_ms || 45000)});
   if (!r.ok) throw new Error('search HTTP ' + r.status);
   const html = await r.text();
   const responseForm = new DOMParser().parseFromString(html, 'text/html').forms[0];
@@ -104,7 +104,7 @@ async (payload) => {
   }
   fd.set('__EVENTTARGET', payload.target || '');
   fd.set('__EVENTARGUMENT', payload.argument || '');
-  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin'});
+  const r = await fetch(window.location.href, {method: 'POST', body: fd, credentials: 'same-origin', signal: AbortSignal.timeout(payload.timeout_ms || 45000)});
   if (!r.ok) throw new Error('pagination HTTP ' + r.status);
   const html = await r.text();
   const responseForm = new DOMParser().parseFromString(html, 'text/html').forms[0];
@@ -148,8 +148,8 @@ PARSE_GRID_JS = r"""
 """
 
 FETCH_DETAIL_JS = r"""
-async (url) => {
-  const r = await fetch(url, {credentials: 'same-origin'});
+async (payload) => {
+  const r = await fetch(payload.url, {credentials: 'same-origin', signal: AbortSignal.timeout(payload.timeout_ms || 45000)});
   const html = await r.text();
   const doc = new DOMParser().parseFromString(html, 'text/html');
   doc.querySelectorAll('script,style').forEach(s => s.remove());
@@ -164,7 +164,7 @@ async (url) => {
 
 FETCH_JSON_JS = r"""
 async (url) => {
-  const r = await fetch(url, {credentials: 'same-origin'});
+  const r = await fetch(url, {credentials: 'same-origin', signal: AbortSignal.timeout(45000)});
   return await r.json();
 }
 """
@@ -380,7 +380,7 @@ def search_candidates(session, cand: str, cfg: Config,
     controls = controls or default_controls(cfg)
     grid_arg = lambda html: {"html": html, "gridSel": controls.get("grid_sel")}
     html = _postback_with_retry(session, SEARCH_POSTBACK_JS,
-                                _search_payload(controls, cand), cfg)
+                                {**_search_payload(controls, cand), "timeout_ms": cfg.request_timeout_s * 1000}, cfg)
     parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
     parcels = _validated_grid(parsed)
     pages = 1
@@ -394,7 +394,8 @@ def search_candidates(session, cand: str, cfg: Config,
         time.sleep(cfg.page_delay)
         html = _postback_with_retry(session, POSTBACK_GENERIC_JS,
                                     {"target": nxt["target"],
-                                     "argument": nxt["argument"]}, cfg)
+                                     "argument": nxt["argument"],
+                                     "timeout_ms": cfg.request_timeout_s * 1000}, cfg)
         parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
         next_parcels = _validated_grid(parsed)
         if not next_parcels or not any(p.parcel_id not in {q.parcel_id for q in parcels}
@@ -413,7 +414,7 @@ def search_candidates(session, cand: str, cfg: Config,
 def fetch_detail(session, href: str, cfg: Config) -> dict:
     """Fetch one detail page in-page. Returns {'html': str, 'text': str}."""
     for attempt in range(cfg.request_retries + 1):
-        data = session.eval(FETCH_DETAIL_JS, href)
+        data = session.eval(FETCH_DETAIL_JS, {"url": href, "timeout_ms": cfg.request_timeout_s * 1000})
         if data and not looks_like_challenge(data.get("html", "")):
             if data.get("status", 200) != 200:
                 raise ExtractionError(f"detail HTTP {data['status']}: {href}")

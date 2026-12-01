@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import io
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,6 +12,7 @@ from pathlib import Path
 from .config import Config
 from .models import NameOutcome, ParcelRecord
 from .validation import engine_version, records_valid, result_context
+from .files import atomic_write
 
 BASE_COLUMNS = [
     "Queried Name(s)", "Owner(s) as recorded",
@@ -25,7 +27,7 @@ def _md_escape(s: str) -> str:
 
 def write_outputs(run_dir: Path, records: list[ParcelRecord],
                   outcomes: list[NameOutcome], cfg: Config, label: str,
-                  summary: dict) -> list[Path]:
+                  summary: dict, spreadsheet_safe: bool = False) -> list[Path]:
     run_dir = Path(run_dir)
     run_dir.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -34,7 +36,8 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
 
     # --- results.csv ---------------------------------------------------------
     csv_path = run_dir / "results.csv"
-    with csv_path.open("w", newline="", encoding="utf-8-sig") as fh:
+    buffer = io.StringIO(newline="")
+    with buffer as fh:
         w = csv.writer(fh)
         w.writerow(columns)
         for rec in records:
@@ -49,7 +52,10 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
                 " | ".join(rec.notes),
                 rec.source_url,
             ]
+            if spreadsheet_safe:
+                row = ["'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value for value in row]
             w.writerow(row)
+        atomic_write(csv_path, fh.getvalue(), encoding="utf-8-sig")
 
     # --- results.md ----------------------------------------------------------
     md_path = run_dir / "results.md"
@@ -83,7 +89,7 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
             _md_escape(rec.source_url),
         ]
         lines.append("| " + " | ".join(row) + " |")
-    md_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    atomic_write(md_path, "\n".join(lines) + "\n")
 
     # --- run_log.md ----------------------------------------------------------
     log_path = run_dir / "run_log.md"
@@ -135,7 +141,7 @@ def write_outputs(run_dir: Path, records: list[ParcelRecord],
         for pid, error in o.parcel_errors.items():
             log.append(f"- **Parcel `{pid}`:** {_md_escape(error)}")
         log.append("")
-    log_path.write_text("\n".join(log), encoding="utf-8")
+    atomic_write(log_path, "\n".join(log))
     return [csv_path, md_path, log_path]
 
 
@@ -209,4 +215,4 @@ def cache_put(cfg: Config, name: str, parcel_ids: list[str],
         "per_candidate": per_candidate,
         "candidates": candidates,
     }
-    path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    atomic_write(path, json.dumps(payload, ensure_ascii=False))

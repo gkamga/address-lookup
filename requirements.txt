@@ -3,5 +3,8 @@ playwright>=1.49
 fastapi>=0.115
 uvicorn>=0.30
 openpyxl>=3.1
+python-multipart>=0.0.20,<1
+PyJWT[crypto]>=2.10,<3
 # tests
 pytest>=8.0
+httpx>=0.28,<1
