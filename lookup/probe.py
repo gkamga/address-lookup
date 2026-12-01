@@ -79,7 +79,7 @@ def run_probe(cfg: Config, county: County, probe_name: str | None = None,
             candidates = matching or parcels
             p0 = next((p for p in candidates if p.address), candidates[0])
             data = fetch_detail(session, p0.detail_href or cfg.search_url, cfg)
-            parsed = parse_detail(data.get("text", ""))
+            parsed = parse_detail(data.get("text", ""), html=data.get("html", ""))
             rec = build_record(parsed, grid_owner=p0.owner,
                                parcel_id=p0.parcel_id)
             print(f"[probe] detail '{p0.parcel_id}' -> "

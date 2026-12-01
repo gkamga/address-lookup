@@ -11,7 +11,7 @@ from lookup.extract import build_record, parse_detail
 from lookup.io_input import NameEntry
 from lookup.models import GridParcel
 from lookup.runner import Runner
-from lookup.search import _next_pager, _validated_grid, parse_grid_result
+from lookup.search import _next_pager, _validated_grid, parse_grid_result, search_candidates
 from lookup.validation import ExtractionError, validate_detail
 
 FIXTURES = Path(__file__).resolve().parent.parent / "lookup" / "fixtures"
@@ -42,6 +42,71 @@ def test_nonstandard_zip_suffix_does_not_hide_owner_or_discard_valid_postal_fiel
     assert (record.city, record.state, record.zip_code) == ("MARIETTA", "GA", "30068")
     assert parsed.mailing_city_line == "MARIETTA GA 30068 0"
     assert any("nonstandard ZIP extension (0)" in note for note in record.notes)
+
+
+def test_gwinnett_primary_owner_and_grid_without_subdivision():
+    grid = _validated_grid({"rows": [
+        ["", "Parcel ID", "Alt Id", "Owner", "Property Address", "Acres", "Map", "B_RawParcelID"],
+        ["", "R5117 419", "3393678", "BAH AMADOU", "165 CLAIRIDGE LN", "0.13", "Map", "R5117 419"],
+    ], "links": [{"href": "Application.aspx?PageTypeID=4&KeyValue=R5117+419"}]})[0]
+    assert grid.subdivision == ""
+    parsed = parse_detail((FIXTURES / "detail_gwinnett.txt").read_text())
+    validate_detail(parsed, grid)
+    record = build_record(parsed)
+    assert record.owners == ["BAH AMADOU"]
+    assert record.property_address == "165 CLAIRIDGE LN LAWRENCEVILLE, GA 30046"
+    assert (record.city, record.state, record.zip_code) == ("LAWRENCEVILLE", "GA", "30046-7730")
+    assert record.subdivision == "Not shown on site"
+    assert not any("mailing address differs" in note for note in record.notes)
+
+
+def test_gwinnett_single_match_preserves_all_owners_and_incomplete_zip_extension():
+    parsed = parse_detail((FIXTURES / "detail_gwinnett_single.txt").read_text(),
+                          html=(FIXTURES / "ownership_gwinnett.html").read_text())
+    validate_detail(parsed, GridParcel("R7024 368"))
+    record = build_record(parsed)
+    assert record.owners == ["DOUMBOUYA OUMAR", "SOW MARIAME SHERAZAD"]
+    assert (record.city, record.state, record.zip_code) == ("LAWRENCEVILLE", "GA", "30043")
+    assert any("empty ZIP extension" in note for note in record.notes)
+    assert not any("mailing address differs" in note for note in record.notes)
+
+
+@pytest.mark.parametrize("html", [
+    '<table id="other_gvwOwners"><tr><th>Owner Name</th></tr><tr><td>WRONG OWNER</td></tr></table>',
+    '<table id="other_gvwOwners"><tr><th>Owner Name</th><th>Percent Interest</th></tr><tr><td></td><td>100%</td></tr></table>',
+])
+def test_ownership_table_disagreement_or_missing_name_is_rejected(html):
+    parsed = parse_detail((FIXTURES / "detail_gwinnett_single.txt").read_text(), html=html)
+    with pytest.raises(ExtractionError, match="ownership table"):
+        validate_detail(parsed, GridParcel("R7024 368"))
+
+
+@pytest.mark.parametrize("wrong_id", [False, True])
+def test_search_accepts_only_validated_single_match_reports(monkeypatch, wrong_id):
+    from lookup import search as module
+
+    class Session:
+        def eval(self, script, arg=None):
+            if script == module.SEARCH_POSTBACK_JS:
+                return "<html>captured report</html>"
+            assert script == module.PARSE_GRID_JS
+            return {"rows": [], "zero": False, "detail": {
+                "href": "https://qpublic.schneidercorp.com/Application.aspx?PageTypeID=4&KeyValue=R7024+368",
+                "parcel_id": "wrong" if wrong_id else "R7024 368",
+            }}
+
+    monkeypatch.setattr(module, "fetch_detail", lambda *args: {
+        "text": (FIXTURES / "detail_gwinnett_single.txt").read_text(),
+        "html": (FIXTURES / "ownership_gwinnett.html").read_text(),
+    })
+    if wrong_id:
+        with pytest.raises(ExtractionError, match="does not match"):
+            search_candidates(Session(), "Oumar", Config())
+    else:
+        parcels, pages = search_candidates(Session(), "Oumar", Config())
+        assert pages == 1 and len(parcels) == 1
+        assert parcels[0].parcel_id == "R7024 368"
+        assert parcels[0].owner == "DOUMBOUYA OUMAR; SOW MARIAME SHERAZAD"
 
 
 def test_blank_summary_value_does_not_swallow_next_label():

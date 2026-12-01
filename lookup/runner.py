@@ -349,7 +349,7 @@ class Runner:
                     data.get("html", ""), encoding="utf-8")
                 (self.raw_dir / f"{_safe(gp.parcel_id)}.txt").write_text(
                     data.get("text", ""), encoding="utf-8")
-                parsed = parse_detail(data.get("text", ""))
+                parsed = parse_detail(data.get("text", ""), html=data.get("html", ""))
                 validate_detail(parsed, gp)
                 return build_record(
                     parsed, source_url=urljoin(self.cfg.search_url, gp.detail_href),

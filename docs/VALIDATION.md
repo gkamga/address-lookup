@@ -5,7 +5,7 @@ activated; no domain, Access application or connector token was supplied.
 
 ## Automated checks
 
-- 72 pytest cases cover the existing lookup engine and the web/worker workflow.
+- 78 pytest cases cover the existing lookup engine and the web/worker workflow.
 - 16 CLI self-checks pass.
 - CSV validation covers headers, empty/malformed/non-UTF-8 input, quoted commas,
   BOM/CRLF, duplicate names, blank rows, optional case IDs and upload/name limits.
@@ -20,6 +20,10 @@ activated; no domain, Access application or connector token was supplied.
   Local mode rejects public hosts and spoofed Cloudflare identity headers.
 - Public API errors conceal private paths/diagnostics; raw diagnostics stay local.
 - Browser shutdown prevents starting another browser operation after a stop request.
+- Gwinnett regressions cover Primary Owner cards, explicit co-owner tables, empty
+  ZIP extensions, grids without a subdivision column and single-match report
+  redirects. Mismatched parcel IDs and incomplete/disagreeing ownership tables
+  remain validation failures.
 - Shell syntax and whitespace checks pass.
 
 ## Live browser and county checks
@@ -47,6 +51,26 @@ not fixture data. Test artifacts are in ignored `output/playwright/`.
 
 The development Mac's port 8000 is used by an unrelated application. The app
 therefore defaults to 8080 and leaves that application untouched.
+
+## Gwinnett repair verification — December 1, 2026
+
+The existing failed job `bc82d2d4c2e344149ea9c9d75385b3b9` exposed three source
+assumptions: Primary Owner headings were not recognized, a missing subdivision
+grid column borrowed the raw parcel-ID value, and a single match redirected to
+a report rather than displaying a search grid. The Oumar report also contained
+an empty ZIP+4 extension and a separate co-owner table.
+
+After the fixes, the original job was retried against the live county source.
+It completed with Amadou 6 parcels, Oumar 1, Kamga 2 and a confirmed zero for
+Koudjo. All nine records were downloaded and their parcel IDs were unique;
+there were no failed names or parcels. Parcel `R5117 419` now has BAH AMADOU,
+165 CLAIRIDGE LN LAWRENCEVILLE, GA 30046, and mailing ZIP 30046-7730.
+Subdivision is correctly absent on that page. Both recorded owners were verified
+for `R7024 368`, with its incomplete ZIP extension explicitly noted.
+
+The local app was restored on its existing host port, 8001. Captured response
+debugging artifacts and the repaired CSV are in ignored
+`out/gwinnett-response-debug/`; focused parser fixtures are in `lookup/fixtures/`.
 
 ## Remaining pilot gates
 

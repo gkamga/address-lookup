@@ -126,7 +126,19 @@ PARSE_GRID_JS = r"""
   // That message says nothing about the owner search we just submitted.
   const resultText = (grid || doc.querySelector('#ctlBodyPane') || doc.body).textContent || '';
   out.zero = /\bNo\s+(?:(?:matching|search)\s+)?(?:results|records|parcels)\s+(?:(?:were\s+)?(?:found|returned|to\s+display)|match\s+your\s+search\s+criteria)\b/i.test(resultText);
-  if (!grid) return out;
+  if (!grid) {
+    // A unique owner match can redirect straight to a report instead of a grid.
+    const action = doc.forms[0]?.getAttribute('action');
+    if (action) {
+      const url = new URL(action, window.location.href);
+      const query = url.searchParams;
+      if (url.origin === window.location.origin && query.get('PageTypeID') === '4'
+          && query.get('KeyValue')) {
+        out.detail = {href: url.href, parcel_id: query.get('KeyValue')};
+      }
+    }
+    return out;
+  }
   grid.querySelectorAll('tr').forEach(tr => {
     const cells = Array.from(tr.querySelectorAll('td, th')).map(
       c => (c.textContent || '').trim().replace(/\s+/g, ' '));
@@ -260,6 +272,10 @@ def parse_grid_result(parsed: dict) -> list[GridParcel]:
     seen: set[str] = set()
     for cells in data_rows:
         def cell(field: str, fallback: int) -> str:
+            # A recognized header is authoritative: an omitted optional column
+            # cannot borrow a positional value such as Map or B_RawParcelID.
+            if header_i is not None and field not in colmap:
+                return ""
             idx = colmap.get(field, fallback)
             return cells[idx].strip() if idx < len(cells) else ""
         pid = cell("parcel_id", _FALLBACK_COLS["parcel_id"])
@@ -382,6 +398,8 @@ def search_candidates(session, cand: str, cfg: Config,
     html = _postback_with_retry(session, SEARCH_POSTBACK_JS,
                                 {**_search_payload(controls, cand), "timeout_ms": cfg.request_timeout_s * 1000}, cfg)
     parsed = session.eval(PARSE_GRID_JS, grid_arg(html))
+    if parsed.get("detail"):
+        return [_single_result_parcel(session, parsed["detail"], cfg)], 1
     parcels = _validated_grid(parsed)
     pages = 1
     visited: set[tuple[str, str, str]] = set()
@@ -409,6 +427,24 @@ def search_candidates(session, cand: str, cfg: Config,
         raise ExtractionError(f"search exceeded the {cfg.max_pages_per_search}-page limit; "
                               "refusing to cache an incomplete result")
     return parcels, pages
+
+
+def _single_result_parcel(session, detail: dict, cfg: Config) -> GridParcel:
+    """Validate a redirected report before treating it as a one-parcel search."""
+    from .extract import parse_detail
+    from .validation import validate_detail
+
+    href, pid = detail.get("href", ""), detail.get("parcel_id", "")
+    if not href or not pid or urlsplit(href).netloc != urlsplit(cfg.search_url).netloc:
+        raise ExtractionError("single-result report has an invalid parcel link")
+    data = fetch_detail(session, href, cfg)
+    parsed = parse_detail(data.get("text", ""), html=data.get("html", ""))
+    parcel = GridParcel(pid, detail_href=href)
+    validate_detail(parsed, parcel)
+    parcel.owner = "; ".join(parsed.owner_lines)
+    parcel.address = parsed.location_address
+    parcel.subdivision = parsed.subdivision
+    return parcel
 
 
 def fetch_detail(session, href: str, cfg: Config) -> dict:

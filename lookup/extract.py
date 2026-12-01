@@ -18,25 +18,29 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from html.parser import HTMLParser
 
 from .models import NOT_SHOWN, ParcelRecord
 
 CITY_LINE_RE = re.compile(
     r"^(?P<city>(?!\d).+?)[,\s]+"
     r"(?P<state>[A-Za-z]{2})\s+(?P<zip>\d{5})"
-    r"(?:[-\s]*(?P<zip4>\d{4})|[-\s]+(?P<invalid_zip_suffix>\d{1,3}|\d{5,}))?$",
+    r"(?:[-\s]*(?P<zip4>\d{4})|[-\s]+(?P<invalid_zip_suffix>\d{1,3}|\d{5,})"
+    r"|(?P<empty_zip_suffix>\s*-))?$",
     re.IGNORECASE,
 )
 
-OWNER_HEADER = "Owner"
+OWNER_HEADERS = {"owner", "primaryowner"}
 SUMMARY_HEADERS = {"summary", "compositesummary", "summary-personalproperty"}
 
 # Lines that terminate the Summary label/value scan.
 SECTION_STOPS = {
     "untitledsection", "viewmap", "mytaxdollars", "accessoryinformation",
     "map", "land", "residentialimprovementinformation", "valuation",
-    "valuationinformation", "sales", "salesinformation", "print", "owner",
+    "valuationinformation", "sales", "salesinformation", "print",
+    "ownershipinformation", "changeofmailingaddress",
 }
+SECTION_STOPS |= OWNER_HEADERS
 
 # Summary labels we need (with alias spellings seen across qPublic counties),
 # and every known label (value capture stops at any known label, so an empty
@@ -156,8 +160,12 @@ def _same_location_as_mailing(
     if location[:len(street)] != street:
         return False
     suffix = location[len(street):]
-    return bool(suffix and suffix in (
-        _address_tokens(mailing_city), _address_tokens(mailing_locality)))
+    localities = [_address_tokens(mailing_city), _address_tokens(mailing_locality)]
+    mailing = CITY_LINE_RE.match(mailing_locality)
+    if mailing:
+        localities.append(_address_tokens(
+            f"{mailing.group('city')} {mailing.group('state')} {mailing.group('zip')}"))
+    return bool(suffix and suffix in localities)
 
 
 def _find_owner_card(lines: list[str], summary_i: int | None,
@@ -174,9 +182,9 @@ def _find_owner_card(lines: list[str], summary_i: int | None,
         return [], "", "", ["Summary section not found in detail text"]
     n = len(lines)
     before = next((i for i in range(summary_i - 1, -1, -1)
-                   if lines[i] == OWNER_HEADER), None)
+                   if _squash(lines[i]) in OWNER_HEADERS), None)
     after = next((i for i in range(summary_i + 1, n)
-                  if lines[i] == OWNER_HEADER), None)
+                  if _squash(lines[i]) in OWNER_HEADERS), None)
     fallback_blocks: list[list[str]] = []
 
     for own_i in (before, after):
@@ -276,7 +284,63 @@ def split_owner_block(
     return owners, mailing_street, city_line
 
 
-def parse_detail(text: str) -> ParsedDetail:
+class _OwnershipTable(HTMLParser):
+    """Read explicit ownership rows without inferring names from joined page text."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0
+        self.rows = []
+        self.row = []
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "table":
+            if self.depth:
+                self.depth += 1
+            elif re.search(r"(?:^|_)gvwOwners$", attrs.get("id", ""), re.I):
+                self.depth = 1
+        if self.depth != 1:
+            return
+        if tag == "tr":
+            self.row = []
+        elif tag in {"td", "th"}:
+            self.cell = []
+        elif tag == "br" and self.cell is not None:
+            self.cell.append(" ")
+
+    def handle_data(self, data):
+        if self.depth == 1 and self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if self.depth == 1:
+            if tag in {"td", "th"} and self.cell is not None:
+                self.row.append(" ".join("".join(self.cell).split()))
+                self.cell = None
+            elif tag == "tr" and any(self.row):
+                self.rows.append(self.row)
+        if tag == "table" and self.depth:
+            self.depth -= 1
+
+
+def _ownership_names(html: str) -> tuple[list[str], bool]:
+    parser = _OwnershipTable()
+    parser.feed(html)
+    owner_i, owners, incomplete = None, [], False
+    for row in parser.rows:
+        header = [_squash(cell) for cell in row]
+        if "ownername" in header:
+            owner_i = header.index("ownername")
+        elif owner_i is not None:
+            if len(row) <= owner_i or not row[owner_i]:
+                incomplete = True
+            else:
+                owners.append(row[owner_i])
+    return _owner_names(owners), incomplete
+
+
+def parse_detail(text: str, html: str = "") -> ParsedDetail:
     lines = _split_lines(text)
     p = ParsedDetail()
     sum_i = _find_summary_index(lines)
@@ -295,6 +359,15 @@ def parse_detail(text: str) -> ParsedDetail:
     p.owner_lines, p.mailing_street, p.mailing_city_line, warn = _find_owner_card(
         lines, sum_i, p.location_address)
     p.warnings.extend(warn)
+    if html:
+        ownership, incomplete = _ownership_names(html)
+        if incomplete:
+            p.warnings.append("ownership table contains an unreadable owner name")
+        if ownership:
+            if not p.owner_lines or not {_squash(name) for name in p.owner_lines} <= {_squash(name) for name in ownership}:
+                p.warnings.append("primary owner disagrees with the ownership table")
+            else:
+                p.owner_lines = ownership
     if not p.parcel_number:
         p.warnings.append("Parcel Number not found in Summary")
     return p
@@ -330,6 +403,10 @@ def build_record(
             notes.append(
                 f"mailing line has a nonstandard ZIP extension "
                 f"({m.group('invalid_zip_suffix')}); five-digit ZIP "
+                f"({m.group('zip')}) retained without inventing an extension")
+        elif m.group("empty_zip_suffix"):
+            notes.append(
+                "mailing line has an empty ZIP extension; five-digit ZIP "
                 f"({m.group('zip')}) retained without inventing an extension")
     else:
         notes.append(

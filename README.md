@@ -55,9 +55,10 @@ geocoding or address enrichment.
 Missing fields on otherwise recognized records use `Not shown on site`.
 Unrecognized layouts and extraction failures are reported as errors rather than
 published as rows containing only owner names. Recognized layouts include
-Summary, Composite Summary and Summary - Personal Property, with owner cards
-before or after the summary. Postal parsing handles ZIP+4 and flags nonstandard
-numeric suffixes without inventing an extension.
+Summary, Composite Summary and Summary - Personal Property, with Owner or Primary
+Owner cards before or after the summary. Explicit Ownership Information tables
+include co-owners and are checked against the owner card. Postal parsing handles
+ZIP+4 and flags empty/nonstandard extensions without inventing an extension.
 
 Parcel IDs are retained internally for validation/deduplication. They are not
 separate result columns, although Source URLs can contain them. Optional input
@@ -279,7 +280,8 @@ The engine:
 3. Starts/reuses headed Chromium, handles available terms/challenge screens,
    discovers controls and submits searches inside the browser session.
 4. Parses grid headers/detail links, follows forward pagination and deduplicates
-   parcels across candidate searches.
+   parcels across candidate searches. A unique-match redirect to a detail report
+   is validated and processed as a single parcel.
 5. Fetches selected details, extracts recognized fields, validates against the
    requested parcel/grid and checkpoints valid records.
 6. Writes exports/outcomes and caches eligible complete query results.
@@ -623,8 +625,8 @@ python -m lookup selftest
 python -m pytest -q tests
 ```
 
-The current suite has **72 passing pytest cases** and **16 self-test checks**.
-Coverage includes captured Paulding/Walker/Cobb layouts, owner-card/ZIP edge cases,
+The current suite has **78 passing pytest cases** and **16 self-test checks**.
+Coverage includes captured Paulding/Walker/Cobb/Gwinnett layouts, owner-card/ZIP edge cases,
 grid/link matching, registry integrity, cache invalidation, partial results, retry,
 CLI exit behavior, CSV/API validation, ownership, queue locking, signed JWT checks,
 pause/resume and forced-process-exit SQLite recovery. It does not establish that
