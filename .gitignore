@@ -8,3 +8,4 @@ __pycache__/
 /output/
 .playwright-cli/
 /out/
+secrets/
